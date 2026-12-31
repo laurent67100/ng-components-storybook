@@ -1,0 +1,21 @@
+{
+  "components": {
+    "theming-overview": {
+      "id": "theming-overview",
+      "name": "Overview",
+      "path": "./projects/ui/src/lib/theming/overview.stories.ts",
+      "stories": {
+        "theming-overview--overview": {
+          "id": "theming-overview--overview",
+          "name": "Overview"
+        },
+        "theming-overview--own-shapes": {
+          "id": "theming-overview--own-shapes",
+          "name": "Own Shapes",
+          "description": "The same page with every shape Token set, as a **Feel** does. The switch and the slider stay round."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

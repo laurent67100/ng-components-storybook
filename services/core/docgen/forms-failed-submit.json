@@ -1,0 +1,53 @@
+{
+  "components": {
+    "forms-failed-submit": {
+      "id": "forms-failed-submit",
+      "path": "./projects/ui/forms/src/error-summary/error-summary.component.stories.ts",
+      "name": "LvErrorSummary",
+      "description": "The list of every **Error message** after a failed submit, each a \"Label: message\" link that\nmoves focus to its field. Place it inside a `form[lvFocusOnInvalid]`, usually at the top: it\ntakes no space until a submit fails, then shows and takes focus in place of the first invalid\nfield. It follows the form: a fixed error leaves the list, and it disappears with the last one.\n\nIts title is the **Library text** \"3 errors to fix\" (`errorsToFix`), which also names\nit for screen readers.\n\nTokens: `--lv-text`, `--lv-danger`, `--lv-accent` (focus), `--lv-surface-sunken`,\n`--lv-radius`, `--lv-font`, `--lv-font-heading`, `--lv-font-weight-heading`.\n\nIts text sizes and spacing are the steps that every component shares, such as `--lv-font-size-md`.",
+      "jsDocTags": {
+        "example": [
+          "```html\n<form [lvFocusOnInvalid]=\"contact\" (submit)=\"send($event)\">\n  <lv-error-summary />\n  <lv-form-field>…</lv-form-field>\n</form>\n```"
+        ]
+      },
+      "argTypes": {
+        "texts": {
+          "name": "texts",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "{ text: <K extends keyof LvFormUiTexts>(key: K) => LvFormUiTexts[K]; message: (error: ValidationError) => string; }"
+            },
+            "defaultValue": {}
+          }
+        },
+        "titleId": {
+          "name": "titleId",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        }
+      },
+      "angularComponentMeta": {
+        "name": "LvErrorSummary",
+        "selector": "lv-error-summary",
+        "standalone": true,
+        "inputs": [],
+        "outputs": [],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

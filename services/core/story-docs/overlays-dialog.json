@@ -1,0 +1,237 @@
+{
+  "components": {
+    "overlays-dialog": {
+      "id": "overlays-dialog",
+      "name": "LvDialog",
+      "path": "./projects/ui/overlays/src/dialog/dialog.component.stories.ts",
+      "stories": {
+        "overlays-dialog--edit-album": {
+          "id": "overlays-dialog--edit-album",
+          "name": "Edit Album",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvDialog } from './dialog.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvDialog],\n  template: `<lv-edit-album-story [title]=\"title\" [size]=\"size\" [closeable]=\"closeable\" />`,\n})\nexport class DemoComponent {\n  title = 'Edit album';\n  size = 'md';\n  closeable = true;\n}",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvDialog } from './dialog.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvDialog],\n  template: `<lv-edit-album-story [title]=\"title\" [size]=\"size\" [closeable]=\"closeable\" />`,\n})\nexport class DemoComponent {\n  title = ",
+            {
+              "kind": "field",
+              "arg": "title",
+              "text": "'Edit album'"
+            },
+            ";\n  size = ",
+            {
+              "kind": "field",
+              "arg": "size",
+              "text": "'md'"
+            },
+            ";\n  closeable = ",
+            {
+              "kind": "field",
+              "arg": "closeable",
+              "text": "true"
+            },
+            ";\n}"
+          ],
+          "description": "Opened by a button of the page. The first field has the focus."
+        },
+        "overlays-dialog--invalid-field": {
+          "id": "overlays-dialog--invalid-field",
+          "name": "Invalid Field",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvDialog } from './dialog.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvDialog],\n  template: `<lv-edit-album-story [title]=\"title\" [size]=\"size\" [closeable]=\"closeable\" />`,\n})\nexport class DemoComponent {\n  title = 'Edit album';\n  size = 'md';\n  closeable = true;\n}",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvDialog } from './dialog.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvDialog],\n  template: `<lv-edit-album-story [title]=\"title\" [size]=\"size\" [closeable]=\"closeable\" />`,\n})\nexport class DemoComponent {\n  title = ",
+            {
+              "kind": "field",
+              "arg": "title",
+              "text": "'Edit album'"
+            },
+            ";\n  size = ",
+            {
+              "kind": "field",
+              "arg": "size",
+              "text": "'md'"
+            },
+            ";\n  closeable = ",
+            {
+              "kind": "field",
+              "arg": "closeable",
+              "text": "true"
+            },
+            ";\n}"
+          ],
+          "description": "A failed submit moves the focus to the first invalid field, as on a page."
+        },
+        "overlays-dialog--long-form": {
+          "id": "overlays-dialog--long-form",
+          "name": "Long Form",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvDialog } from './dialog.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvDialog],\n  template: `<lv-plan-trip-story />`,\n})\nexport class DemoComponent {}",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvDialog } from './dialog.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvDialog],\n  template: `<lv-plan-trip-story />`,\n})\nexport class DemoComponent {}"
+          ],
+          "description": "The title and the buttons stay in place while a long content scrolls."
+        },
+        "overlays-dialog--wide": {
+          "id": "overlays-dialog--wide",
+          "name": "Wide",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvDialog } from './dialog.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvDialog],\n  template: `<lv-edit-album-story [title]=\"title\" [size]=\"size\" [closeable]=\"closeable\" />`,\n})\nexport class DemoComponent {\n  title = 'Edit album';\n  size = 'lg';\n  closeable = true;\n}",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvDialog } from './dialog.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvDialog],\n  template: `<lv-edit-album-story [title]=\"title\" [size]=\"size\" [closeable]=\"closeable\" />`,\n})\nexport class DemoComponent {\n  title = ",
+            {
+              "kind": "field",
+              "arg": "title",
+              "text": "'Edit album'"
+            },
+            ";\n  size = ",
+            {
+              "kind": "field",
+              "arg": "size",
+              "text": "'lg'"
+            },
+            ";\n  closeable = ",
+            {
+              "kind": "field",
+              "arg": "closeable",
+              "text": "true"
+            },
+            ";\n}"
+          ],
+          "description": "The widest one, `size=\"lg\"`."
+        },
+        "overlays-dialog--on-a-phone": {
+          "id": "overlays-dialog--on-a-phone",
+          "name": "On A Phone",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvDialog } from './dialog.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvDialog],\n  template: `<lv-edit-album-story [title]=\"title\" [size]=\"size\" [closeable]=\"closeable\" />`,\n})\nexport class DemoComponent {\n  title = 'Edit album';\n  size = 'md';\n  closeable = true;\n}",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvDialog } from './dialog.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvDialog],\n  template: `<lv-edit-album-story [title]=\"title\" [size]=\"size\" [closeable]=\"closeable\" />`,\n})\nexport class DemoComponent {\n  title = ",
+            {
+              "kind": "field",
+              "arg": "title",
+              "text": "'Edit album'"
+            },
+            ";\n  size = ",
+            {
+              "kind": "field",
+              "arg": "size",
+              "text": "'md'"
+            },
+            ";\n  closeable = ",
+            {
+              "kind": "field",
+              "arg": "closeable",
+              "text": "true"
+            },
+            ";\n}"
+          ],
+          "description": "On a phone, a dialog fills the screen."
+        },
+        "overlays-dialog--message-on-a-phone": {
+          "id": "overlays-dialog--message-on-a-phone",
+          "name": "Message On A Phone",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvDialog } from './dialog.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvDialog],\n  template: `<lv-remove-album-story />`,\n})\nexport class DemoComponent {}",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvDialog } from './dialog.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvDialog],\n  template: `<lv-remove-album-story />`,\n})\nexport class DemoComponent {}"
+          ],
+          "description": "On a phone, a message with `size=\"sm\"` stays a small card."
+        },
+        "overlays-dialog--not-closeable": {
+          "id": "overlays-dialog--not-closeable",
+          "name": "Not Closeable",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvDialog } from './dialog.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvDialog],\n  template: `<lv-edit-album-story [title]=\"title\" [size]=\"size\" [closeable]=\"closeable\" />`,\n})\nexport class DemoComponent {\n  title = 'Edit album';\n  size = 'md';\n  closeable = false;\n}",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvDialog } from './dialog.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvDialog],\n  template: `<lv-edit-album-story [title]=\"title\" [size]=\"size\" [closeable]=\"closeable\" />`,\n})\nexport class DemoComponent {\n  title = ",
+            {
+              "kind": "field",
+              "arg": "title",
+              "text": "'Edit album'"
+            },
+            ";\n  size = ",
+            {
+              "kind": "field",
+              "arg": "size",
+              "text": "'md'"
+            },
+            ";\n  closeable = ",
+            {
+              "kind": "field",
+              "arg": "closeable",
+              "text": "false"
+            },
+            ";\n}"
+          ],
+          "description": "With `closeable` false, as while saving, Escape and the close button do nothing."
+        },
+        "overlays-dialog--message": {
+          "id": "overlays-dialog--message",
+          "name": "Message",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvDialog } from './dialog.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvDialog],\n  template: `<lv-remove-album-story />`,\n})\nexport class DemoComponent {}",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvDialog } from './dialog.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvDialog],\n  template: `<lv-remove-album-story />`,\n})\nexport class DemoComponent {}"
+          ],
+          "description": "A message, `size=\"sm\"`. Without a field, the close button has the focus."
+        },
+        "overlays-dialog--two-dialogs": {
+          "id": "overlays-dialog--two-dialogs",
+          "name": "Two Dialogs",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvDialog } from './dialog.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvDialog],\n  template: `<lv-remove-album-story />`,\n})\nexport class DemoComponent {}",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvDialog } from './dialog.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvDialog],\n  template: `<lv-remove-album-story />`,\n})\nexport class DemoComponent {}"
+          ],
+          "description": "A dialog may open another one. Each gives the focus back to the button that opened it."
+        },
+        "overlays-dialog--long-title": {
+          "id": "overlays-dialog--long-title",
+          "name": "Long Title",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvDialog } from './dialog.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvDialog],\n  template: `<lv-edit-album-story [title]=\"title\" [size]=\"size\" [closeable]=\"closeable\" />`,\n})\nexport class DemoComponent {\n  title = 'Edit the album of our summer by the sea, with the photos of everyone who came along and a-very-long-word-without-a-break';\n  size = 'md';\n  closeable = true;\n}",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvDialog } from './dialog.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvDialog],\n  template: `<lv-edit-album-story [title]=\"title\" [size]=\"size\" [closeable]=\"closeable\" />`,\n})\nexport class DemoComponent {\n  title = ",
+            {
+              "kind": "field",
+              "arg": "title",
+              "text": "'Edit the album of our summer by the sea, with the photos of everyone who came along and a-very-long-word-without-a-break'"
+            },
+            ";\n  size = ",
+            {
+              "kind": "field",
+              "arg": "size",
+              "text": "'md'"
+            },
+            ";\n  closeable = ",
+            {
+              "kind": "field",
+              "arg": "closeable",
+              "text": "true"
+            },
+            ";\n}"
+          ],
+          "description": "A long title wraps, never cut off."
+        },
+        "overlays-dialog--french-texts": {
+          "id": "overlays-dialog--french-texts",
+          "name": "French Texts",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvDialog } from './dialog.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvDialog],\n  template: `<lv-edit-album-story [title]=\"title\" [size]=\"size\" [closeable]=\"closeable\" />`,\n})\nexport class DemoComponent {\n  title = 'Edit album';\n  size = 'md';\n  closeable = true;\n}",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvDialog } from './dialog.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvDialog],\n  template: `<lv-edit-album-story [title]=\"title\" [size]=\"size\" [closeable]=\"closeable\" />`,\n})\nexport class DemoComponent {\n  title = ",
+            {
+              "kind": "field",
+              "arg": "title",
+              "text": "'Edit album'"
+            },
+            ";\n  size = ",
+            {
+              "kind": "field",
+              "arg": "size",
+              "text": "'md'"
+            },
+            ";\n  closeable = ",
+            {
+              "kind": "field",
+              "arg": "closeable",
+              "text": "true"
+            },
+            ";\n}"
+          ],
+          "description": "The French texts (`lvOverlaysFr`) given to `provideLvOverlayTexts`: they name the close button."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

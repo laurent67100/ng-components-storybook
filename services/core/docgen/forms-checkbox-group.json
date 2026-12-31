@@ -1,0 +1,248 @@
+{
+  "components": {
+    "forms-checkbox-group": {
+      "id": "forms-checkbox-group",
+      "path": "./projects/ui/forms/src/checkbox-group/checkbox-group.component.stories.ts",
+      "name": "LvCheckboxGroup",
+      "description": "Several checkboxes that edit one list: a **Custom control** whose value is a `T[]`, empty\n`[]`. Checking an item adds its value at the end, unchecking removes it, and values that match\nno item are kept, so stored data survives a changed item list.\n\nBind it with `[formField]` inside an `lv-form-field`, whose `lv-label` names the group; or use\nit alone with `[(value)]` or `[formField]` and an `aria-label`. For a list that must not be\nempty, use `requiredItems()` in the schema: Angular's `required()` accepts an empty list.\n\n`role=\"group\"` supports neither `aria-required` nor `aria-invalid`, so \"required\" is part of\nthe group's name (its description without an `lv-label`), and the form field marks each\ncheckbox invalid, described by the error message, while that message shows. The field is\ntouched once focus leaves the whole group. A hint describes the group and its first enabled\ncheckbox, because NVDA's browse mode doesn't read a group's own description; \"read-only\"\ndescribes each enabled checkbox while the group is read-only.\n\nTokens: those of `lv-checkbox`.",
+      "jsDocTags": {
+        "example": [
+          "```html\n<lv-form-field hint=\"Pick at least one\">\n  <lv-label>Topics</lv-label>\n  <lv-checkbox-group\n    [items]=\"[{ value: 'news', label: 'News' }, { value: 'offers', label: 'Offers' }]\"\n    [formField]=\"form.topics\"\n  />\n</lv-form-field>\n```"
+        ]
+      },
+      "argTypes": {
+        "describeRequired": {
+          "name": "describeRequired",
+          "description": "With no `lv-label` to say it, \"required\" goes in the group's description.",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "Signal<boolean>"
+            },
+            "defaultValue": {}
+          }
+        },
+        "requiredId": {
+          "name": "requiredId",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        },
+        "texts": {
+          "name": "texts",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "{ text: <K extends keyof LvFormUiTexts>(key: K) => LvFormUiTexts[K]; message: (error: ValidationError) => string; }"
+            },
+            "defaultValue": {}
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "Set by `[formField]`, like the inputs below; set it yourself only without one.",
+          "type": {
+            "name": "boolean"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": false
+            }
+          }
+        },
+        "items": {
+          "name": "items",
+          "description": "The checkboxes, in order.",
+          "type": {
+            "name": "other",
+            "value": "empty-enum",
+            "required": true
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "readonly LvCheckboxGroupItem<T>[]"
+            },
+            "defaultValue": {}
+          }
+        },
+        "readonly": {
+          "name": "readonly",
+          "description": "Refuses every change; the options stay focusable, and read-only is announced.",
+          "type": {
+            "name": "boolean"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": false
+            }
+          }
+        },
+        "required": {
+          "name": "required",
+          "description": "Announces the group as required; it checks nothing itself.",
+          "type": {
+            "name": "boolean"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": false
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "The checked items' values, and any value that matches no item. To refuse a change,\naccept it first, then set your own list back after the next render (`afterNextRender`): if you\nset the same list back at once, Angular doesn't pass it down.",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "T[]"
+            },
+            "defaultValue": {
+              "summary": "[]"
+            }
+          }
+        },
+        "touch": {
+          "name": "touch",
+          "description": "Emits when focus leaves the whole group.",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "action": "touch",
+          "table": {
+            "category": "outputs",
+            "type": {
+              "summary": "void"
+            },
+            "defaultValue": {}
+          }
+        },
+        "valueChange": {
+          "name": "valueChange",
+          "description": "The checked items' values, and any value that matches no item. To refuse a change,\naccept it first, then set your own list back after the next render (`afterNextRender`): if you\nset the same list back at once, Angular doesn't pass it down.",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "action": "valueChange",
+          "table": {
+            "category": "outputs",
+            "type": {
+              "summary": "(e: T[]) => void"
+            }
+          }
+        },
+        "focus": {
+          "name": "focus",
+          "description": "Focuses the first enabled checkbox.",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "table": {
+            "category": "methods",
+            "type": {
+              "summary": "(options?: FocusOptions) => void"
+            },
+            "defaultValue": {}
+          }
+        },
+        "keepFocus": {
+          "name": "keepFocus",
+          "description": "Pressing an option leaves focus where it is; the click then moves it (`focusClicked`).",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "table": {
+            "category": "methods",
+            "type": {
+              "summary": "(event: Event) => void"
+            },
+            "defaultValue": {}
+          }
+        },
+        "toggle": {
+          "name": "toggle",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "table": {
+            "category": "methods",
+            "type": {
+              "summary": "(value: T, checked: boolean) => void"
+            },
+            "defaultValue": {}
+          }
+        },
+        "touchOnLeave": {
+          "name": "touchOnLeave",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "table": {
+            "category": "methods",
+            "type": {
+              "summary": "({ relatedTarget }: FocusEvent) => void"
+            },
+            "defaultValue": {}
+          }
+        }
+      },
+      "apiDescription": "## Inputs\n\n```\nexport type LvCheckboxGroupInputs = {\n  /**\n   * Set by `[formField]`, like the inputs below; set it yourself only without one.\n   *\n   * @default false\n   */\n  disabled?: boolean;\n  /** The checkboxes, in order. */\n  items: readonly LvCheckboxGroupItem<T>[];\n  /**\n   * Refuses every change; the options stay focusable, and read-only is announced.\n   *\n   * @default false\n   */\n  readonly?: boolean;\n  /**\n   * Announces the group as required; it checks nothing itself.\n   *\n   * @default false\n   */\n  required?: boolean;\n  /**\n   * The checked items' values, and any value that matches no item. To refuse a change,\n   * accept it first, then set your own list back after the next render (`afterNextRender`): if you\n   * set the same list back at once, Angular doesn't pass it down.\n   *\n   * @default []\n   */\n  value?: T[]; // two-way: [(value)]\n}\n```\n\n## Outputs\n\n```\nexport type LvCheckboxGroupOutputs = {\n  /** Emits when focus leaves the whole group. */\n  touch: void;\n  /**\n   * The checked items' values, and any value that matches no item. To refuse a change,\n   * accept it first, then set your own list back after the next render (`afterNextRender`): if you\n   * set the same list back at once, Angular doesn't pass it down.\n   */\n  valueChange: (e: T[]) => void;\n}\n```",
+      "angularComponentMeta": {
+        "name": "LvCheckboxGroup",
+        "selector": "lv-checkbox-group",
+        "standalone": true,
+        "inputs": [
+          "disabled",
+          "items",
+          "readonly",
+          "required",
+          "value"
+        ],
+        "outputs": [
+          "touch",
+          "valueChange"
+        ],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

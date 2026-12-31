@@ -1,0 +1,662 @@
+{
+  "components": {
+    "forms-select": {
+      "id": "forms-select",
+      "path": "./projects/ui/forms/src/select/select.component.stories.ts",
+      "name": "LvSelect",
+      "description": "A choice from a list that opens in a popup: a **Custom control** whose value is the chosen\n`lv-option`'s `[value]`, or `null`. With `multi` it is a list, `T[]`, in the order picked,\nshown as chips that can each be removed. They stay on one line: a \"+N\" counts those that don't\nfit. `V` is the type of the whole value: `T | null` or `T[]`. A value that matches no option is\nkept, and shown once its option arrives.\n\nBind it with `[formField]` inside an `lv-form-field`, whose `lv-label` names it; or use it\nalone with `[(value)]` or `[formField]` and an `aria-label`. For a `multi` select that must not\nbe empty, use `requiredItems()` in the schema: Angular's `required()` accepts an empty list.\n\nIt is one tab stop. Enter, Space or the down arrow opens the list, the arrows and typing move\nin it, and Enter or Space picks. Unless the select is required, Delete clears it, as its clear\nbutton does. Backspace clears a single select too, and takes a `multi` one's last pick back.\n\nTokens: `--lv-text`, `--lv-text-muted`, `--lv-surface`, `--lv-surface-sunken`, `--lv-border`,\n`--lv-border-strong`, `--lv-accent`, `--lv-accent-soft`, `--lv-radius`, `--lv-font`,\n`--lv-shadow-hover`,\n`--lv-field-height`, `--lv-field-padding`, `--lv-surface-opacity`, `--lv-surface-blur`,\n`--lv-depth`, `--lv-outline-width`, `--lv-shadow-offset`, `--lv-field-underline`, `--lv-glow`,\n`--lv-glow-strength`, `--lv-glow-strength-rest`, `--lv-glow-hue-spread`.\n\nIts text sizes, spacing and motion are the steps that every component shares, such as `--lv-font-size-md`.",
+      "jsDocTags": {
+        "example": [
+          "```html\n<lv-form-field>\n  <lv-label>Country</lv-label>\n  <lv-select [formField]=\"form.country\">"
+        ],
+        "for": [
+          "(country of countries(); track country.code) {\n <lv-option [value]=\"country.code\" [label]=\"country.name\" />\n}\n</lv-select>\n</lv-form-field>\n```"
+        ]
+      },
+      "argTypes": {
+        "arrowIcon": {
+          "name": "arrowIcon",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        },
+        "checkIcon": {
+          "name": "checkIcon",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        },
+        "clearable": {
+          "name": "clearable",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "Signal<boolean>"
+            },
+            "defaultValue": {}
+          }
+        },
+        "closeIcon": {
+          "name": "closeIcon",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        },
+        "editable": {
+          "name": "editable",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "Signal<boolean>"
+            },
+            "defaultValue": {}
+          }
+        },
+        "expanded": {
+          "name": "expanded",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "WritableSignal<boolean>"
+            },
+            "defaultValue": {}
+          }
+        },
+        "field": {
+          "name": "field",
+          "description": "The form field around it, if any.",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "LvFormFieldContext | null"
+            },
+            "defaultValue": {}
+          }
+        },
+        "fitting": {
+          "name": "fitting",
+          "description": "How many chips fit on the line beside the count; `null` until they are measured.",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "WritableSignal<number | null>"
+            },
+            "defaultValue": {}
+          }
+        },
+        "listLabelledby": {
+          "name": "listLabelledby",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "Signal<string | null>"
+            },
+            "defaultValue": {}
+          }
+        },
+        "options": {
+          "name": "options",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "Signal<readonly LvOption<unknown>[]>"
+            },
+            "defaultValue": {}
+          }
+        },
+        "origin": {
+          "name": "origin",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "Signal<HTMLElement>"
+            },
+            "defaultValue": {}
+          }
+        },
+        "picked": {
+          "name": "picked",
+          "description": "The chosen options, in the value's order; a value without an option is left out.",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "Signal<LvOption<unknown>[]>"
+            },
+            "defaultValue": {}
+          }
+        },
+        "pickedText": {
+          "name": "pickedText",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "Signal<string>"
+            },
+            "defaultValue": {}
+          }
+        },
+        "pickedValues": {
+          "name": "pickedValues",
+          "description": "What Aria's listbox is given: only values it can show, because it drops the others.",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "Signal<unknown[]>"
+            },
+            "defaultValue": {}
+          }
+        },
+        "readonlyId": {
+          "name": "readonlyId",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        },
+        "shownChips": {
+          "name": "shownChips",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "Signal<number>"
+            },
+            "defaultValue": {}
+          }
+        },
+        "showReadonly": {
+          "name": "showReadonly",
+          "description": "As in the form field, disabled goes before read-only.",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "Signal<boolean>"
+            },
+            "defaultValue": {}
+          }
+        },
+        "texts": {
+          "name": "texts",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "{ text: <K extends keyof LvFormUiTexts>(key: K) => LvFormUiTexts[K]; message: (error: ValidationError) => string; }"
+            },
+            "defaultValue": {}
+          }
+        },
+        "typeaheadDelay": {
+          "name": "typeaheadDelay",
+          "type": {
+            "name": "number"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {}
+          }
+        },
+        "aria-describedby": {
+          "name": "aria-describedby",
+          "description": "Ids of your own that describe the select, besides the form field's.",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string | null"
+            },
+            "defaultValue": {
+              "summary": null
+            }
+          }
+        },
+        "aria-label": {
+          "name": "aria-label",
+          "description": "Names the select outside a form field.",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string | null"
+            },
+            "defaultValue": {
+              "summary": null
+            }
+          }
+        },
+        "aria-labelledby": {
+          "name": "aria-labelledby",
+          "description": "Names the select by other elements' ids, outside a form field.",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string | null"
+            },
+            "defaultValue": {
+              "summary": null
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "Set by `[formField]`, like the inputs below; set it yourself only without one.",
+          "type": {
+            "name": "boolean"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": false
+            }
+          }
+        },
+        "multi": {
+          "name": "multi",
+          "description": "Several choices, shown as chips: the value is then a list, empty `[]`.",
+          "type": {
+            "name": "boolean"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": false
+            }
+          }
+        },
+        "readonly": {
+          "name": "readonly",
+          "description": "Refuses every change; the select stays focusable, and read-only is announced.",
+          "type": {
+            "name": "boolean"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": false
+            }
+          }
+        },
+        "required": {
+          "name": "required",
+          "description": "Announces the select as required and hides its clear button; it checks nothing itself.",
+          "type": {
+            "name": "boolean"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": false
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "The chosen option's value or `null`; with `multi`, the list of chosen values. Clearing writes\n`null` (or a list without the shown picks), so give a single select's field a `T | null`.\nTo refuse a choice, accept it first, then set your own value back after the next render\n(`afterNextRender`): if you set it back at once, Angular doesn't pass it down.",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "V"
+            },
+            "defaultValue": {
+              "summary": null
+            }
+          }
+        },
+        "touch": {
+          "name": "touch",
+          "description": "Emits when focus leaves the whole select.",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "action": "touch",
+          "table": {
+            "category": "outputs",
+            "type": {
+              "summary": "void"
+            },
+            "defaultValue": {}
+          }
+        },
+        "valueChange": {
+          "name": "valueChange",
+          "description": "The chosen option's value or `null`; with `multi`, the list of chosen values. Clearing writes\n`null` (or a list without the shown picks), so give a single select's field a `T | null`.\nTo refuse a choice, accept it first, then set your own value back after the next render\n(`afterNextRender`): if you set it back at once, Angular doesn't pass it down.",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "action": "valueChange",
+          "table": {
+            "category": "outputs",
+            "type": {
+              "summary": "(e: V) => void"
+            }
+          }
+        },
+        "clear": {
+          "name": "clear",
+          "description": "Clears what is shown: a list's values with no option are kept.",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "table": {
+            "category": "methods",
+            "type": {
+              "summary": "() => void"
+            },
+            "defaultValue": {}
+          }
+        },
+        "focus": {
+          "name": "focus",
+          "description": "Focuses the select.",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "table": {
+            "category": "methods",
+            "type": {
+              "summary": "(options?: FocusOptions) => void"
+            },
+            "defaultValue": {}
+          }
+        },
+        "keepFocus": {
+          "name": "keepFocus",
+          "description": "Pressing a button leaves focus where it is, so it never looks like leaving the select.",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "table": {
+            "category": "methods",
+            "type": {
+              "summary": "(event: Event) => void"
+            },
+            "defaultValue": {}
+          }
+        },
+        "pickByKey": {
+          "name": "pickByKey",
+          "description": "The combobox passes the keys on to the list.",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "table": {
+            "category": "methods",
+            "type": {
+              "summary": "({ key, timeStamp }: KeyboardEvent) => void"
+            },
+            "defaultValue": {}
+          }
+        },
+        "pickClicked": {
+          "name": "pickClicked",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "table": {
+            "category": "methods",
+            "type": {
+              "summary": "({ target }: Event) => void"
+            },
+            "defaultValue": {}
+          }
+        },
+        "remove": {
+          "name": "remove",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "table": {
+            "category": "methods",
+            "type": {
+              "summary": "(option: LvOption<unknown>) => void"
+            },
+            "defaultValue": {}
+          }
+        },
+        "removeOrClear": {
+          "name": "removeOrClear",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "table": {
+            "category": "methods",
+            "type": {
+              "summary": "(event: KeyboardEvent) => void"
+            },
+            "defaultValue": {}
+          }
+        },
+        "touchOnLeave": {
+          "name": "touchOnLeave",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "table": {
+            "category": "methods",
+            "type": {
+              "summary": "({ relatedTarget }: FocusEvent) => void"
+            },
+            "defaultValue": {}
+          }
+        },
+        "updatePicks": {
+          "name": "updatePicks",
+          "description": "Aria writes a `multi` list's picks; values with no option to show are kept.",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "table": {
+            "category": "methods",
+            "type": {
+              "summary": "(shown: readonly unknown[]) => void"
+            },
+            "defaultValue": {}
+          }
+        }
+      },
+      "apiDescription": "## Inputs\n\n```\nexport type LvSelectInputs = {\n  /**\n   * Ids of your own that describe the select, besides the form field's.\n   *\n   * @default null\n   */\n  \"aria-describedby\"?: string | null;\n  /**\n   * Names the select outside a form field.\n   *\n   * @default null\n   */\n  \"aria-label\"?: string | null;\n  /**\n   * Names the select by other elements' ids, outside a form field.\n   *\n   * @default null\n   */\n  \"aria-labelledby\"?: string | null;\n  /**\n   * Set by `[formField]`, like the inputs below; set it yourself only without one.\n   *\n   * @default false\n   */\n  disabled?: boolean;\n  /**\n   * Several choices, shown as chips: the value is then a list, empty `[]`.\n   *\n   * @default false\n   */\n  multi?: boolean;\n  /**\n   * Refuses every change; the select stays focusable, and read-only is announced.\n   *\n   * @default false\n   */\n  readonly?: boolean;\n  /**\n   * Announces the select as required and hides its clear button; it checks nothing itself.\n   *\n   * @default false\n   */\n  required?: boolean;\n  /**\n   * The chosen option's value or `null`; with `multi`, the list of chosen values. Clearing writes\n   * `null` (or a list without the shown picks), so give a single select's field a `T | null`.\n   * To refuse a choice, accept it first, then set your own value back after the next render\n   * (`afterNextRender`): if you set it back at once, Angular doesn't pass it down.\n   *\n   * @default null\n   */\n  value?: V; // two-way: [(value)]\n}\n```\n\n## Outputs\n\n```\nexport type LvSelectOutputs = {\n  /** Emits when focus leaves the whole select. */\n  touch: void;\n  /**\n   * The chosen option's value or `null`; with `multi`, the list of chosen values. Clearing writes\n   * `null` (or a list without the shown picks), so give a single select's field a `T | null`.\n   * To refuse a choice, accept it first, then set your own value back after the next render\n   * (`afterNextRender`): if you set it back at once, Angular doesn't pass it down.\n   */\n  valueChange: (e: V) => void;\n}\n```",
+      "angularComponentMeta": {
+        "name": "LvSelect",
+        "selector": "lv-select",
+        "standalone": true,
+        "inputs": [
+          "aria-describedby",
+          "aria-label",
+          "aria-labelledby",
+          "disabled",
+          "multi",
+          "readonly",
+          "required",
+          "value"
+        ],
+        "outputs": [
+          "touch",
+          "valueChange"
+        ],
+        "enums": []
+      },
+      "renderer": "angular",
+      "subcomponents": {
+        "LvOption": {
+          "name": "LvOption",
+          "description": "One option of an `lv-select`, declared inside it. It renders nothing itself: the select reads\nits value and label, and draws the row when its list opens.",
+          "jsDocTags": {
+            "example": [
+              "```html\n<lv-option [value]=\"country.code\" [label]=\"country.name\" [disabled]=\"country.closed\" />\n```"
+            ]
+          },
+          "argTypes": {
+            "disabled": {
+              "name": "disabled",
+              "description": "Keeps this option from being chosen; already chosen, it stays the value until replaced or removed.",
+              "type": {
+                "name": "boolean"
+              },
+              "table": {
+                "category": "inputs",
+                "type": {
+                  "summary": "boolean"
+                },
+                "defaultValue": {
+                  "summary": false
+                }
+              }
+            },
+            "label": {
+              "name": "label",
+              "description": "The option's text, in the list and in the closed select.",
+              "type": {
+                "name": "string",
+                "required": true
+              },
+              "table": {
+                "category": "inputs",
+                "type": {
+                  "summary": "string"
+                },
+                "defaultValue": {}
+              }
+            },
+            "value": {
+              "name": "value",
+              "description": "What the select's value holds while this option is chosen, compared by identity (`===`).",
+              "type": {
+                "name": "other",
+                "value": "empty-enum",
+                "required": true
+              },
+              "table": {
+                "category": "inputs",
+                "type": {
+                  "summary": "T"
+                },
+                "defaultValue": {}
+              }
+            }
+          },
+          "apiDescription": "## Inputs\n\n```\nexport type LvOptionInputs = {\n  /**\n   * Keeps this option from being chosen; already chosen, it stays the value until replaced or removed.\n   *\n   * @default false\n   */\n  disabled?: boolean;\n  /** The option's text, in the list and in the closed select. */\n  label: string;\n  /** What the select's value holds while this option is chosen, compared by identity (`===`). */\n  value: T;\n}\n```",
+          "path": "./projects/ui/forms/src/select/option.component.ts",
+          "renderer": "angular"
+        }
+      }
+    }
+  }
+}

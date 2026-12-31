@@ -1,0 +1,312 @@
+{
+  "components": {
+    "display-card": {
+      "id": "display-card",
+      "name": "Card",
+      "path": "./projects/ui/src/lib/card/card.component.stories.ts",
+      "stories": {
+        "display-card--header-and-footer": {
+          "id": "display-card--header-and-footer",
+          "name": "Header And Footer",
+          "snippet": "import { Component } from '@angular/core';\nimport { Card } from './card.component';\nimport { Tag } from '../tag/tag.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Card, Tag],\n  template: `\n    <lv-card class=\"card\" [padded]=\"padded\" [interactive]=\"interactive\">\n      @if (header) {\n      <h3 card-header>{{ title }}</h3>\n      }\n      <p class=\"body\">{{ body }}</p>\n      @if (footer) {\n      <div card-footer class=\"tags\">\n        <lv-tag tone=\"accent\">Hiking</lv-tag>\n        <lv-tag>4 hours</lv-tag>\n      </div>\n      }\n    </lv-card>`,\n})\nexport class DemoComponent {\n  padded = true;\n  interactive = false;\n  header = true;\n  footer = true;\n  title = 'North ridge';\n  body = 'A half-day walk with views over three valleys.';\n}",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Card } from './card.component';\nimport { Tag } from '../tag/tag.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Card, Tag],\n  template: `\n    <lv-card class=\"card\" [padded]=\"padded\" [interactive]=\"interactive\">\n      @if (header) {\n      <h3 card-header>{{ title }}</h3>\n      }\n      <p class=\"body\">{{ body }}</p>\n      @if (footer) {\n      <div card-footer class=\"tags\">\n        <lv-tag tone=\"accent\">Hiking</lv-tag>\n        <lv-tag>4 hours</lv-tag>\n      </div>\n      }\n    </lv-card>`,\n})\nexport class DemoComponent {\n  padded = ",
+            {
+              "kind": "field",
+              "arg": "padded",
+              "text": "true"
+            },
+            ";\n  interactive = ",
+            {
+              "kind": "field",
+              "arg": "interactive",
+              "text": "false"
+            },
+            ";\n  header = ",
+            {
+              "kind": "field",
+              "arg": "header",
+              "text": "true"
+            },
+            ";\n  footer = ",
+            {
+              "kind": "field",
+              "arg": "footer",
+              "text": "true"
+            },
+            ";\n  title = ",
+            {
+              "kind": "field",
+              "arg": "title",
+              "text": "'North ridge'"
+            },
+            ";\n  body = ",
+            {
+              "kind": "field",
+              "arg": "body",
+              "text": "'A half-day walk with views over three valleys.'"
+            },
+            ";\n}"
+          ],
+          "description": "A header, a body and a footer: `card-header` and `card-footer` mark the elements to place."
+        },
+        "display-card--header-only": {
+          "id": "display-card--header-only",
+          "name": "Header Only",
+          "snippet": "import { Component } from '@angular/core';\nimport { Card } from './card.component';\nimport { Tag } from '../tag/tag.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Card, Tag],\n  template: `\n    <lv-card class=\"card\" [padded]=\"padded\" [interactive]=\"interactive\">\n      @if (header) {\n      <h3 card-header>{{ title }}</h3>\n      }\n      <p class=\"body\">{{ body }}</p>\n      @if (footer) {\n      <div card-footer class=\"tags\">\n        <lv-tag tone=\"accent\">Hiking</lv-tag>\n        <lv-tag>4 hours</lv-tag>\n      </div>\n      }\n    </lv-card>`,\n})\nexport class DemoComponent {\n  padded = true;\n  interactive = false;\n  header = true;\n  footer = false;\n  title = 'North ridge';\n  body = 'A half-day walk with views over three valleys.';\n}",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Card } from './card.component';\nimport { Tag } from '../tag/tag.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Card, Tag],\n  template: `\n    <lv-card class=\"card\" [padded]=\"padded\" [interactive]=\"interactive\">\n      @if (header) {\n      <h3 card-header>{{ title }}</h3>\n      }\n      <p class=\"body\">{{ body }}</p>\n      @if (footer) {\n      <div card-footer class=\"tags\">\n        <lv-tag tone=\"accent\">Hiking</lv-tag>\n        <lv-tag>4 hours</lv-tag>\n      </div>\n      }\n    </lv-card>`,\n})\nexport class DemoComponent {\n  padded = ",
+            {
+              "kind": "field",
+              "arg": "padded",
+              "text": "true"
+            },
+            ";\n  interactive = ",
+            {
+              "kind": "field",
+              "arg": "interactive",
+              "text": "false"
+            },
+            ";\n  header = ",
+            {
+              "kind": "field",
+              "arg": "header",
+              "text": "true"
+            },
+            ";\n  footer = ",
+            {
+              "kind": "field",
+              "arg": "footer",
+              "text": "false"
+            },
+            ";\n  title = ",
+            {
+              "kind": "field",
+              "arg": "title",
+              "text": "'North ridge'"
+            },
+            ";\n  body = ",
+            {
+              "kind": "field",
+              "arg": "body",
+              "text": "'A half-day walk with views over three valleys.'"
+            },
+            ";\n}"
+          ]
+        },
+        "display-card--footer-only": {
+          "id": "display-card--footer-only",
+          "name": "Footer Only",
+          "snippet": "import { Component } from '@angular/core';\nimport { Card } from './card.component';\nimport { Tag } from '../tag/tag.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Card, Tag],\n  template: `\n    <lv-card class=\"card\" [padded]=\"padded\" [interactive]=\"interactive\">\n      @if (header) {\n      <h3 card-header>{{ title }}</h3>\n      }\n      <p class=\"body\">{{ body }}</p>\n      @if (footer) {\n      <div card-footer class=\"tags\">\n        <lv-tag tone=\"accent\">Hiking</lv-tag>\n        <lv-tag>4 hours</lv-tag>\n      </div>\n      }\n    </lv-card>`,\n})\nexport class DemoComponent {\n  padded = true;\n  interactive = false;\n  header = false;\n  footer = true;\n  title = 'North ridge';\n  body = 'A half-day walk with views over three valleys.';\n}",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Card } from './card.component';\nimport { Tag } from '../tag/tag.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Card, Tag],\n  template: `\n    <lv-card class=\"card\" [padded]=\"padded\" [interactive]=\"interactive\">\n      @if (header) {\n      <h3 card-header>{{ title }}</h3>\n      }\n      <p class=\"body\">{{ body }}</p>\n      @if (footer) {\n      <div card-footer class=\"tags\">\n        <lv-tag tone=\"accent\">Hiking</lv-tag>\n        <lv-tag>4 hours</lv-tag>\n      </div>\n      }\n    </lv-card>`,\n})\nexport class DemoComponent {\n  padded = ",
+            {
+              "kind": "field",
+              "arg": "padded",
+              "text": "true"
+            },
+            ";\n  interactive = ",
+            {
+              "kind": "field",
+              "arg": "interactive",
+              "text": "false"
+            },
+            ";\n  header = ",
+            {
+              "kind": "field",
+              "arg": "header",
+              "text": "false"
+            },
+            ";\n  footer = ",
+            {
+              "kind": "field",
+              "arg": "footer",
+              "text": "true"
+            },
+            ";\n  title = ",
+            {
+              "kind": "field",
+              "arg": "title",
+              "text": "'North ridge'"
+            },
+            ";\n  body = ",
+            {
+              "kind": "field",
+              "arg": "body",
+              "text": "'A half-day walk with views over three valleys.'"
+            },
+            ";\n}"
+          ]
+        },
+        "display-card--body-only": {
+          "id": "display-card--body-only",
+          "name": "Body Only",
+          "snippet": "import { Component } from '@angular/core';\nimport { Card } from './card.component';\nimport { Tag } from '../tag/tag.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Card, Tag],\n  template: `\n    <lv-card class=\"card\" [padded]=\"padded\" [interactive]=\"interactive\">\n      @if (header) {\n      <h3 card-header>{{ title }}</h3>\n      }\n      <p class=\"body\">{{ body }}</p>\n      @if (footer) {\n      <div card-footer class=\"tags\">\n        <lv-tag tone=\"accent\">Hiking</lv-tag>\n        <lv-tag>4 hours</lv-tag>\n      </div>\n      }\n    </lv-card>`,\n})\nexport class DemoComponent {\n  padded = true;\n  interactive = false;\n  header = false;\n  footer = false;\n  title = 'North ridge';\n  body = 'A half-day walk with views over three valleys.';\n}",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Card } from './card.component';\nimport { Tag } from '../tag/tag.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Card, Tag],\n  template: `\n    <lv-card class=\"card\" [padded]=\"padded\" [interactive]=\"interactive\">\n      @if (header) {\n      <h3 card-header>{{ title }}</h3>\n      }\n      <p class=\"body\">{{ body }}</p>\n      @if (footer) {\n      <div card-footer class=\"tags\">\n        <lv-tag tone=\"accent\">Hiking</lv-tag>\n        <lv-tag>4 hours</lv-tag>\n      </div>\n      }\n    </lv-card>`,\n})\nexport class DemoComponent {\n  padded = ",
+            {
+              "kind": "field",
+              "arg": "padded",
+              "text": "true"
+            },
+            ";\n  interactive = ",
+            {
+              "kind": "field",
+              "arg": "interactive",
+              "text": "false"
+            },
+            ";\n  header = ",
+            {
+              "kind": "field",
+              "arg": "header",
+              "text": "false"
+            },
+            ";\n  footer = ",
+            {
+              "kind": "field",
+              "arg": "footer",
+              "text": "false"
+            },
+            ";\n  title = ",
+            {
+              "kind": "field",
+              "arg": "title",
+              "text": "'North ridge'"
+            },
+            ";\n  body = ",
+            {
+              "kind": "field",
+              "arg": "body",
+              "text": "'A half-day walk with views over three valleys.'"
+            },
+            ";\n}"
+          ]
+        },
+        "display-card--interactive": {
+          "id": "display-card--interactive",
+          "name": "Interactive",
+          "snippet": "import { Component } from '@angular/core';\nimport { Card } from './card.component';\nimport { Tag } from '../tag/tag.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Card, Tag],\n  template: `\n    <lv-card class=\"card\" [padded]=\"padded\" [interactive]=\"interactive\">\n      @if (header) {\n      <h3 card-header>{{ title }}</h3>\n      }\n      <p class=\"body\">{{ body }}</p>\n      @if (footer) {\n      <div card-footer class=\"tags\">\n        <lv-tag tone=\"accent\">Hiking</lv-tag>\n        <lv-tag>4 hours</lv-tag>\n      </div>\n      }\n    </lv-card>`,\n})\nexport class DemoComponent {\n  padded = true;\n  interactive = true;\n  header = true;\n  footer = true;\n  title = 'North ridge';\n  body = 'A half-day walk with views over three valleys.';\n}",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Card } from './card.component';\nimport { Tag } from '../tag/tag.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Card, Tag],\n  template: `\n    <lv-card class=\"card\" [padded]=\"padded\" [interactive]=\"interactive\">\n      @if (header) {\n      <h3 card-header>{{ title }}</h3>\n      }\n      <p class=\"body\">{{ body }}</p>\n      @if (footer) {\n      <div card-footer class=\"tags\">\n        <lv-tag tone=\"accent\">Hiking</lv-tag>\n        <lv-tag>4 hours</lv-tag>\n      </div>\n      }\n    </lv-card>`,\n})\nexport class DemoComponent {\n  padded = ",
+            {
+              "kind": "field",
+              "arg": "padded",
+              "text": "true"
+            },
+            ";\n  interactive = ",
+            {
+              "kind": "field",
+              "arg": "interactive",
+              "text": "true"
+            },
+            ";\n  header = ",
+            {
+              "kind": "field",
+              "arg": "header",
+              "text": "true"
+            },
+            ";\n  footer = ",
+            {
+              "kind": "field",
+              "arg": "footer",
+              "text": "true"
+            },
+            ";\n  title = ",
+            {
+              "kind": "field",
+              "arg": "title",
+              "text": "'North ridge'"
+            },
+            ";\n  body = ",
+            {
+              "kind": "field",
+              "arg": "body",
+              "text": "'A half-day walk with views over three valleys.'"
+            },
+            ";\n}"
+          ],
+          "description": "Point at the card: it gets a ring in the accent colour."
+        },
+        "display-card--unpadded": {
+          "id": "display-card--unpadded",
+          "name": "Unpadded",
+          "snippet": "import { Component } from '@angular/core';\nimport { Card } from './card.component';\nimport { Tag } from '../tag/tag.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Card, Tag],\n  template: `\n    <lv-card class=\"card\" [padded]=\"padded\" [interactive]=\"interactive\">\n      <img\n        card-header\n        [src]=\"photo\"\n        alt=\"Snowy peaks above a pine forest\"\n        class=\"photo\"\n      />\n      <div class=\"text\">\n        <h3 class=\"title\">{{ title }}</h3>\n        <p class=\"body\">{{ body }}</p>\n      </div>\n    </lv-card>`,\n})\nexport class DemoComponent {\n  padded = false;\n  interactive = false;\n  title = 'North ridge';\n  body = 'A half-day walk with views over three valleys.';\n}",
+          "warning": "Incomplete snippet: `photo` could not be provided, since the story declares no such arg.\nIncomplete snippet: `header`, `footer` could not be bound, since Card declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Card } from './card.component';\nimport { Tag } from '../tag/tag.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Card, Tag],\n  template: `\n    <lv-card class=\"card\" [padded]=\"padded\" [interactive]=\"interactive\">\n      <img\n        card-header\n        [src]=\"photo\"\n        alt=\"Snowy peaks above a pine forest\"\n        class=\"photo\"\n      />\n      <div class=\"text\">\n        <h3 class=\"title\">{{ title }}</h3>\n        <p class=\"body\">{{ body }}</p>\n      </div>\n    </lv-card>`,\n})\nexport class DemoComponent {\n  padded = ",
+            {
+              "kind": "field",
+              "arg": "padded",
+              "text": "false"
+            },
+            ";\n  interactive = ",
+            {
+              "kind": "field",
+              "arg": "interactive",
+              "text": "false"
+            },
+            ";\n  title = ",
+            {
+              "kind": "field",
+              "arg": "title",
+              "text": "'North ridge'"
+            },
+            ";\n  body = ",
+            {
+              "kind": "field",
+              "arg": "body",
+              "text": "'A half-day walk with views over three valleys.'"
+            },
+            ";\n}"
+          ],
+          "description": "Without padding, a picture reaches the card's edges and the text brings its own padding. Marked\n`card-header` or `card-footer`, the picture takes the card's rounded corners there. The card\ndoesn't clip what it holds, so the focus ring of a link that fills it stays whole."
+        },
+        "display-card--long-content": {
+          "id": "display-card--long-content",
+          "name": "Long Content",
+          "snippet": "import { Component } from '@angular/core';\nimport { Card } from './card.component';\nimport { Tag } from '../tag/tag.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Card, Tag],\n  template: `\n    <lv-card class=\"card\" [padded]=\"padded\" [interactive]=\"interactive\">\n      @if (header) {\n      <h3 card-header>{{ title }}</h3>\n      }\n      <p class=\"body\">{{ body }}</p>\n      @if (footer) {\n      <div card-footer class=\"tags\">\n        <lv-tag tone=\"accent\">Hiking</lv-tag>\n        <lv-tag>4 hours</lv-tag>\n      </div>\n      }\n    </lv-card>`,\n})\nexport class DemoComponent {\n  padded = true;\n  interactive = false;\n  header = true;\n  footer = true;\n  title = 'North ridge from the village, over the pass and back along the river';\n  body = 'The path leaves the village behind the old mill and climbs through beech woods for an hour. Above the trees it follows a dry stone wall, then crosses two streams that can run high after rain. The hut at the pass is open from June to September, and the last water is at the second stream. From there the ridge is easy to follow in clear weather, with three short steps to climb by hand.';\n}",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Card } from './card.component';\nimport { Tag } from '../tag/tag.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Card, Tag],\n  template: `\n    <lv-card class=\"card\" [padded]=\"padded\" [interactive]=\"interactive\">\n      @if (header) {\n      <h3 card-header>{{ title }}</h3>\n      }\n      <p class=\"body\">{{ body }}</p>\n      @if (footer) {\n      <div card-footer class=\"tags\">\n        <lv-tag tone=\"accent\">Hiking</lv-tag>\n        <lv-tag>4 hours</lv-tag>\n      </div>\n      }\n    </lv-card>`,\n})\nexport class DemoComponent {\n  padded = ",
+            {
+              "kind": "field",
+              "arg": "padded",
+              "text": "true"
+            },
+            ";\n  interactive = ",
+            {
+              "kind": "field",
+              "arg": "interactive",
+              "text": "false"
+            },
+            ";\n  header = ",
+            {
+              "kind": "field",
+              "arg": "header",
+              "text": "true"
+            },
+            ";\n  footer = ",
+            {
+              "kind": "field",
+              "arg": "footer",
+              "text": "true"
+            },
+            ";\n  title = ",
+            {
+              "kind": "field",
+              "arg": "title",
+              "text": "'North ridge from the village, over the pass and back along the river'"
+            },
+            ";\n  body = ",
+            {
+              "kind": "field",
+              "arg": "body",
+              "text": "'The path leaves the village behind the old mill and climbs through beech woods for an hour. Above the trees it follows a dry stone wall, then crosses two streams that can run high after rain. The hut at the pass is open from June to September, and the last water is at the second stream. From there the ridge is easy to follow in clear weather, with three short steps to climb by hand.'"
+            },
+            ";\n}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

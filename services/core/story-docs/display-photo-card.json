@@ -1,0 +1,336 @@
+{
+  "components": {
+    "display-photo-card": {
+      "id": "display-photo-card",
+      "name": "PhotoCard",
+      "path": "./projects/ui/src/lib/photo-card/photo-card.component.stories.ts",
+      "stories": {
+        "display-photo-card--caption-and-meta": {
+          "id": "display-photo-card--caption-and-meta",
+          "name": "Caption And Meta",
+          "snippet": "import { Component } from '@angular/core';\nimport { PhotoCard } from './photo-card.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [PhotoCard],\n  template: `\n    <lv-photo-card\n      class=\"card\"\n      [src]=\"src\"\n      [alt]=\"alt\"\n      [caption]=\"caption\"\n      [meta]=\"meta\"\n      [aspectRatio]=\"aspectRatio\"\n      sizes=\"18rem\"\n      [priority]=\"false\"\n    />`,\n})\nexport class DemoComponent {\n  src = 'lake';\n  alt = 'Sun setting over a violet lake';\n  caption = 'Evening lake';\n  meta = '4.2 MB';\n  aspectRatio = '1 / 1';\n}",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { PhotoCard } from './photo-card.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [PhotoCard],\n  template: `\n    <lv-photo-card\n      class=\"card\"\n      [src]=\"src\"\n      [alt]=\"alt\"\n      [caption]=\"caption\"\n      [meta]=\"meta\"\n      [aspectRatio]=\"aspectRatio\"\n      sizes=\"",
+            {
+              "kind": "text",
+              "arg": "sizes",
+              "text": "18rem"
+            },
+            "\"\n      [priority]=\"",
+            {
+              "kind": "text",
+              "arg": "priority",
+              "text": "false"
+            },
+            "\"\n    />`,\n})\nexport class DemoComponent {\n  src = ",
+            {
+              "kind": "field",
+              "arg": "src",
+              "text": "'lake'"
+            },
+            ";\n  alt = ",
+            {
+              "kind": "field",
+              "arg": "alt",
+              "text": "'Sun setting over a violet lake'"
+            },
+            ";\n  caption = ",
+            {
+              "kind": "field",
+              "arg": "caption",
+              "text": "'Evening lake'"
+            },
+            ";\n  meta = ",
+            {
+              "kind": "field",
+              "arg": "meta",
+              "text": "'4.2 MB'"
+            },
+            ";\n  aspectRatio = ",
+            {
+              "kind": "field",
+              "arg": "aspectRatio",
+              "text": "'1 / 1'"
+            },
+            ";\n}"
+          ],
+          "description": "These stories provide a stub image loader, which turns the photo id in `src` into a drawing that\nis part of this site. Your app provides its own `IMAGE_LOADER`."
+        },
+        "display-photo-card--caption-only": {
+          "id": "display-photo-card--caption-only",
+          "name": "Caption Only",
+          "snippet": "import { Component } from '@angular/core';\nimport { PhotoCard } from './photo-card.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [PhotoCard],\n  template: `\n    <lv-photo-card\n      class=\"card\"\n      [src]=\"src\"\n      [alt]=\"alt\"\n      [caption]=\"caption\"\n      [meta]=\"meta\"\n      [aspectRatio]=\"aspectRatio\"\n      sizes=\"18rem\"\n      [priority]=\"false\"\n    />`,\n})\nexport class DemoComponent {\n  src = 'lake';\n  alt = 'Sun setting over a violet lake';\n  caption = 'Evening lake';\n  meta = '';\n  aspectRatio = '1 / 1';\n}",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { PhotoCard } from './photo-card.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [PhotoCard],\n  template: `\n    <lv-photo-card\n      class=\"card\"\n      [src]=\"src\"\n      [alt]=\"alt\"\n      [caption]=\"caption\"\n      [meta]=\"meta\"\n      [aspectRatio]=\"aspectRatio\"\n      sizes=\"",
+            {
+              "kind": "text",
+              "arg": "sizes",
+              "text": "18rem"
+            },
+            "\"\n      [priority]=\"",
+            {
+              "kind": "text",
+              "arg": "priority",
+              "text": "false"
+            },
+            "\"\n    />`,\n})\nexport class DemoComponent {\n  src = ",
+            {
+              "kind": "field",
+              "arg": "src",
+              "text": "'lake'"
+            },
+            ";\n  alt = ",
+            {
+              "kind": "field",
+              "arg": "alt",
+              "text": "'Sun setting over a violet lake'"
+            },
+            ";\n  caption = ",
+            {
+              "kind": "field",
+              "arg": "caption",
+              "text": "'Evening lake'"
+            },
+            ";\n  meta = ",
+            {
+              "kind": "field",
+              "arg": "meta",
+              "text": "''"
+            },
+            ";\n  aspectRatio = ",
+            {
+              "kind": "field",
+              "arg": "aspectRatio",
+              "text": "'1 / 1'"
+            },
+            ";\n}"
+          ]
+        },
+        "display-photo-card--meta-only": {
+          "id": "display-photo-card--meta-only",
+          "name": "Meta Only",
+          "snippet": "import { Component } from '@angular/core';\nimport { PhotoCard } from './photo-card.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [PhotoCard],\n  template: `\n    <lv-photo-card\n      class=\"card\"\n      [src]=\"src\"\n      [alt]=\"alt\"\n      [caption]=\"caption\"\n      [meta]=\"meta\"\n      [aspectRatio]=\"aspectRatio\"\n      sizes=\"18rem\"\n      [priority]=\"false\"\n    />`,\n})\nexport class DemoComponent {\n  src = 'lake';\n  alt = 'Sun setting over a violet lake';\n  caption = '';\n  meta = '4.2 MB';\n  aspectRatio = '1 / 1';\n}",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { PhotoCard } from './photo-card.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [PhotoCard],\n  template: `\n    <lv-photo-card\n      class=\"card\"\n      [src]=\"src\"\n      [alt]=\"alt\"\n      [caption]=\"caption\"\n      [meta]=\"meta\"\n      [aspectRatio]=\"aspectRatio\"\n      sizes=\"",
+            {
+              "kind": "text",
+              "arg": "sizes",
+              "text": "18rem"
+            },
+            "\"\n      [priority]=\"",
+            {
+              "kind": "text",
+              "arg": "priority",
+              "text": "false"
+            },
+            "\"\n    />`,\n})\nexport class DemoComponent {\n  src = ",
+            {
+              "kind": "field",
+              "arg": "src",
+              "text": "'lake'"
+            },
+            ";\n  alt = ",
+            {
+              "kind": "field",
+              "arg": "alt",
+              "text": "'Sun setting over a violet lake'"
+            },
+            ";\n  caption = ",
+            {
+              "kind": "field",
+              "arg": "caption",
+              "text": "''"
+            },
+            ";\n  meta = ",
+            {
+              "kind": "field",
+              "arg": "meta",
+              "text": "'4.2 MB'"
+            },
+            ";\n  aspectRatio = ",
+            {
+              "kind": "field",
+              "arg": "aspectRatio",
+              "text": "'1 / 1'"
+            },
+            ";\n}"
+          ]
+        },
+        "display-photo-card--photo-only": {
+          "id": "display-photo-card--photo-only",
+          "name": "Photo Only",
+          "snippet": "import { Component } from '@angular/core';\nimport { PhotoCard } from './photo-card.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [PhotoCard],\n  template: `\n    <lv-photo-card\n      class=\"card\"\n      [src]=\"src\"\n      [alt]=\"alt\"\n      [caption]=\"caption\"\n      [meta]=\"meta\"\n      [aspectRatio]=\"aspectRatio\"\n      sizes=\"18rem\"\n      [priority]=\"false\"\n    />`,\n})\nexport class DemoComponent {\n  src = 'lake';\n  alt = 'Sun setting over a violet lake';\n  caption = '';\n  meta = '';\n  aspectRatio = '1 / 1';\n}",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { PhotoCard } from './photo-card.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [PhotoCard],\n  template: `\n    <lv-photo-card\n      class=\"card\"\n      [src]=\"src\"\n      [alt]=\"alt\"\n      [caption]=\"caption\"\n      [meta]=\"meta\"\n      [aspectRatio]=\"aspectRatio\"\n      sizes=\"",
+            {
+              "kind": "text",
+              "arg": "sizes",
+              "text": "18rem"
+            },
+            "\"\n      [priority]=\"",
+            {
+              "kind": "text",
+              "arg": "priority",
+              "text": "false"
+            },
+            "\"\n    />`,\n})\nexport class DemoComponent {\n  src = ",
+            {
+              "kind": "field",
+              "arg": "src",
+              "text": "'lake'"
+            },
+            ";\n  alt = ",
+            {
+              "kind": "field",
+              "arg": "alt",
+              "text": "'Sun setting over a violet lake'"
+            },
+            ";\n  caption = ",
+            {
+              "kind": "field",
+              "arg": "caption",
+              "text": "''"
+            },
+            ";\n  meta = ",
+            {
+              "kind": "field",
+              "arg": "meta",
+              "text": "''"
+            },
+            ";\n  aspectRatio = ",
+            {
+              "kind": "field",
+              "arg": "aspectRatio",
+              "text": "'1 / 1'"
+            },
+            ";\n}"
+          ]
+        },
+        "display-photo-card--long-caption": {
+          "id": "display-photo-card--long-caption",
+          "name": "Long Caption",
+          "snippet": "import { Component } from '@angular/core';\nimport { PhotoCard } from './photo-card.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [PhotoCard],\n  template: `\n    <lv-photo-card\n      class=\"card\"\n      [src]=\"src\"\n      [alt]=\"alt\"\n      [caption]=\"caption\"\n      [meta]=\"meta\"\n      [aspectRatio]=\"aspectRatio\"\n      sizes=\"18rem\"\n      [priority]=\"false\"\n    />`,\n})\nexport class DemoComponent {\n  src = 'aurora';\n  alt = 'Green northern lights above dark mountains';\n  caption = 'Northern lights over the mountains, seen from the edge of the forest at midnight';\n  meta = '4.2 MB';\n  aspectRatio = '1 / 1';\n}",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { PhotoCard } from './photo-card.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [PhotoCard],\n  template: `\n    <lv-photo-card\n      class=\"card\"\n      [src]=\"src\"\n      [alt]=\"alt\"\n      [caption]=\"caption\"\n      [meta]=\"meta\"\n      [aspectRatio]=\"aspectRatio\"\n      sizes=\"",
+            {
+              "kind": "text",
+              "arg": "sizes",
+              "text": "18rem"
+            },
+            "\"\n      [priority]=\"",
+            {
+              "kind": "text",
+              "arg": "priority",
+              "text": "false"
+            },
+            "\"\n    />`,\n})\nexport class DemoComponent {\n  src = ",
+            {
+              "kind": "field",
+              "arg": "src",
+              "text": "'aurora'"
+            },
+            ";\n  alt = ",
+            {
+              "kind": "field",
+              "arg": "alt",
+              "text": "'Green northern lights above dark mountains'"
+            },
+            ";\n  caption = ",
+            {
+              "kind": "field",
+              "arg": "caption",
+              "text": "'Northern lights over the mountains, seen from the edge of the forest at midnight'"
+            },
+            ";\n  meta = ",
+            {
+              "kind": "field",
+              "arg": "meta",
+              "text": "'4.2 MB'"
+            },
+            ";\n  aspectRatio = ",
+            {
+              "kind": "field",
+              "arg": "aspectRatio",
+              "text": "'1 / 1'"
+            },
+            ";\n}"
+          ],
+          "description": "A long caption stays on one line. Point at it to read it whole."
+        },
+        "display-photo-card--priority": {
+          "id": "display-photo-card--priority",
+          "name": "Priority",
+          "snippet": "import { Component } from '@angular/core';\nimport { PhotoCard } from './photo-card.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [PhotoCard],\n  template: `\n    <lv-photo-card\n      class=\"card\"\n      [src]=\"src\"\n      [alt]=\"alt\"\n      [caption]=\"caption\"\n      [meta]=\"meta\"\n      [aspectRatio]=\"aspectRatio\"\n      sizes=\"18rem\"\n      [priority]=\"true\"\n    />`,\n})\nexport class DemoComponent {\n  src = 'dunes';\n  alt = 'Orange dunes under a low sun';\n  caption = 'Dunes';\n  meta = '4.2 MB';\n  aspectRatio = '1 / 1';\n}",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { PhotoCard } from './photo-card.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [PhotoCard],\n  template: `\n    <lv-photo-card\n      class=\"card\"\n      [src]=\"src\"\n      [alt]=\"alt\"\n      [caption]=\"caption\"\n      [meta]=\"meta\"\n      [aspectRatio]=\"aspectRatio\"\n      sizes=\"",
+            {
+              "kind": "text",
+              "arg": "sizes",
+              "text": "18rem"
+            },
+            "\"\n      [priority]=\"",
+            {
+              "kind": "text",
+              "arg": "priority",
+              "text": "true"
+            },
+            "\"\n    />`,\n})\nexport class DemoComponent {\n  src = ",
+            {
+              "kind": "field",
+              "arg": "src",
+              "text": "'dunes'"
+            },
+            ";\n  alt = ",
+            {
+              "kind": "field",
+              "arg": "alt",
+              "text": "'Orange dunes under a low sun'"
+            },
+            ";\n  caption = ",
+            {
+              "kind": "field",
+              "arg": "caption",
+              "text": "'Dunes'"
+            },
+            ";\n  meta = ",
+            {
+              "kind": "field",
+              "arg": "meta",
+              "text": "'4.2 MB'"
+            },
+            ";\n  aspectRatio = ",
+            {
+              "kind": "field",
+              "arg": "aspectRatio",
+              "text": "'1 / 1'"
+            },
+            ";\n}"
+          ],
+          "description": "For a photo that shows as soon as the page opens: it loads at once instead of lazily."
+        },
+        "display-photo-card--aspect-ratios": {
+          "id": "display-photo-card--aspect-ratios",
+          "name": "Aspect Ratios",
+          "snippet": "import { Component } from '@angular/core';\nimport { PhotoCard } from './photo-card.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [PhotoCard],\n  template: `\n    <div class=\"ratios\">\n      <lv-photo-card\n        [src]=\"src\"\n        [alt]=\"alt\"\n        caption=\"1 / 1\"\n        aspectRatio=\"1 / 1\"\n        sizes=\"11rem\"\n      />\n      <lv-photo-card\n        [src]=\"src\"\n        [alt]=\"alt\"\n        caption=\"4 / 3\"\n        aspectRatio=\"4 / 3\"\n        sizes=\"11rem\"\n      />\n      <lv-photo-card\n        [src]=\"src\"\n        [alt]=\"alt\"\n        caption=\"16 / 9\"\n        aspectRatio=\"16 / 9\"\n        sizes=\"11rem\"\n      />\n      <lv-photo-card\n        [src]=\"src\"\n        [alt]=\"alt\"\n        caption=\"2 / 3\"\n        aspectRatio=\"2 / 3\"\n        sizes=\"11rem\"\n      />\n    </div>`,\n})\nexport class DemoComponent {\n  src = 'islands';\n  alt = 'Pink sunset behind a group of islands';\n}",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { PhotoCard } from './photo-card.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [PhotoCard],\n  template: `\n    <div class=\"ratios\">\n      <lv-photo-card\n        [src]=\"src\"\n        [alt]=\"alt\"\n        caption=\"1 / 1\"\n        aspectRatio=\"1 / 1\"\n        sizes=\"11rem\"\n      />\n      <lv-photo-card\n        [src]=\"src\"\n        [alt]=\"alt\"\n        caption=\"4 / 3\"\n        aspectRatio=\"4 / 3\"\n        sizes=\"11rem\"\n      />\n      <lv-photo-card\n        [src]=\"src\"\n        [alt]=\"alt\"\n        caption=\"16 / 9\"\n        aspectRatio=\"16 / 9\"\n        sizes=\"11rem\"\n      />\n      <lv-photo-card\n        [src]=\"src\"\n        [alt]=\"alt\"\n        caption=\"2 / 3\"\n        aspectRatio=\"2 / 3\"\n        sizes=\"11rem\"\n      />\n    </div>`,\n})\nexport class DemoComponent {\n  src = ",
+            {
+              "kind": "field",
+              "arg": "src",
+              "text": "'islands'"
+            },
+            ";\n  alt = ",
+            {
+              "kind": "field",
+              "arg": "alt",
+              "text": "'Pink sunset behind a group of islands'"
+            },
+            ";\n}"
+          ],
+          "description": "The photo fills the frame whatever its shape, cropped at the edges."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

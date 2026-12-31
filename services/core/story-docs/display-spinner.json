@@ -1,0 +1,68 @@
+{
+  "components": {
+    "display-spinner": {
+      "id": "display-spinner",
+      "name": "Spinner",
+      "path": "./projects/ui/src/lib/spinner/spinner.component.stories.ts",
+      "stories": {
+        "display-spinner--default": {
+          "id": "display-spinner--default",
+          "name": "Default",
+          "snippet": "import { Component } from '@angular/core';\nimport { Spinner } from './spinner.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Spinner],\n  template: `<lv-spinner [size]=\"size\" [label]=\"label\" />`,\n})\nexport class DemoComponent {\n  size = '1.5rem';\n  label = 'Loading';\n}",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Spinner } from './spinner.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Spinner],\n  template: `<lv-spinner [size]=\"size\" [label]=\"label\" />`,\n})\nexport class DemoComponent {\n  size = ",
+            {
+              "kind": "field",
+              "arg": "size",
+              "text": "'1.5rem'"
+            },
+            ";\n  label = ",
+            {
+              "kind": "field",
+              "arg": "label",
+              "text": "'Loading'"
+            },
+            ";\n}"
+          ]
+        },
+        "display-spinner--sizes": {
+          "id": "display-spinner--sizes",
+          "name": "Sizes",
+          "snippet": "import { Component } from '@angular/core';\nimport { Spinner } from './spinner.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Spinner],\n  template: `\n    <div class=\"sizes\">\n      <lv-spinner size=\"1rem\" [label]=\"label\" />\n      <lv-spinner size=\"1.5rem\" [label]=\"label\" />\n      <lv-spinner size=\"2.5rem\" [label]=\"label\" />\n      <lv-spinner size=\"4rem\" [label]=\"label\" />\n    </div>`,\n})\nexport class DemoComponent {\n  label = 'Loading';\n}",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Spinner } from './spinner.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Spinner],\n  template: `\n    <div class=\"sizes\">\n      <lv-spinner size=\"1rem\" [label]=\"label\" />\n      <lv-spinner size=\"1.5rem\" [label]=\"label\" />\n      <lv-spinner size=\"2.5rem\" [label]=\"label\" />\n      <lv-spinner size=\"4rem\" [label]=\"label\" />\n    </div>`,\n})\nexport class DemoComponent {\n  label = ",
+            {
+              "kind": "field",
+              "arg": "label",
+              "text": "'Loading'"
+            },
+            ";\n}"
+          ],
+          "description": "`size` takes any CSS length."
+        },
+        "display-spinner--custom-label": {
+          "id": "display-spinner--custom-label",
+          "name": "Custom Label",
+          "snippet": "import { Component } from '@angular/core';\nimport { Spinner } from './spinner.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Spinner],\n  template: `<lv-spinner [size]=\"size\" [label]=\"label\" />`,\n})\nexport class DemoComponent {\n  size = '1.5rem';\n  label = 'Loading your photos';\n}",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Spinner } from './spinner.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Spinner],\n  template: `<lv-spinner [size]=\"size\" [label]=\"label\" />`,\n})\nexport class DemoComponent {\n  size = ",
+            {
+              "kind": "field",
+              "arg": "size",
+              "text": "'1.5rem'"
+            },
+            ";\n  label = ",
+            {
+              "kind": "field",
+              "arg": "label",
+              "text": "'Loading your photos'"
+            },
+            ";\n}"
+          ],
+          "description": "Screen readers announce the label, which isn't shown: say what is loading."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

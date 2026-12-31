@@ -1,0 +1,18 @@
+{
+  "components": {
+    "theming-every-token--docs": {
+      "id": "theming-every-token--docs",
+      "name": "theming-every-token--docs",
+      "docs": {
+        "theming-every-token--docs": {
+          "id": "theming-every-token--docs",
+          "name": "Docs",
+          "path": "./.storybook/guide/every-token.mdx",
+          "title": "Theming/Every Token",
+          "content": "import { Meta, Story } from '@storybook/addon-docs/blocks';\n\nimport '../page.css';\nimport './guide.css';\nimport { KeepAtAnchor } from './keep-at-anchor';\nimport { Colours, Derived, Layout, Shapes } from './tokens.stories';\n\n<Meta title=\"Theming/Every Token\" />\n\n<KeepAtAnchor />\n\n<div className=\"page guide sb-unstyled\">\n\n<h1>Every Token.</h1>\n<div className=\"page__lead\">\n  A Token is a CSS custom property that the components read, such as `--lv-accent`. Set one, and everything\n  that reads it follows.\n</div>\n\n- [Those that come from others](#derived), with a sample of each\n- [Colours](#colours)\n- [Shapes, text sizes and motion](#shapes)\n- [Spacing and layout](#layout)\n\n<h2 id=\"derived\">Those that come from others</h2>\n<div className=\"page__lead\">\n  You rarely set these. Each one is worked out from another Token and follows it, until you give it\n  a value of its own. The samples are in Slate, or in the theme you\n  choose in the toolbar.\n</div>\n\n**Left alone** shows what the Token comes to by itself, even where the theme gives it a value, as Slate does for\nthe highlight. Only the Default theme keeps its own pale status colours there.\n\nTo replace one, copy its line into the rule that sets your theme, or into `:root` for a theme named on `<html>`.\nSome samples change a background and its text together, as you should: a new background can make the old text\nhard to read.\n\n<Story of={Derived} />\n\n<h2 id=\"colours\">Colours</h2>\n<div className=\"page__lead\">\n  A theme sets them. The default is what the components show until someone does. Where a default has\n  two colours, the first is for light and the second for dark.\n</div>\n\nIn your own styles, give the default as the fallback. If it reads other Tokens, give each of those its own default\ntoo: `var(--lv-tag-fg, var(--lv-text, light-dark(#1d1f24, #f5f5f5)))`.\n\n<Story of={Colours} />\n\n<h2 id=\"shapes\">Shapes, text sizes and motion</h2>\n<div className=\"page__lead\">A feel sets them. The defaults are those of Crisp.</div>\n\n<Story of={Shapes} />\n\n<h2 id=\"layout\">Spacing and layout</h2>\n<div className=\"page__lead\">Neither a theme nor a feel sets these: they are for your app.</div>\n\n[Build your own component](?path=/docs/theming-build-your-own-component--docs#steps) says which step to use when.\n\n<Story of={Layout} />\n\n</div>\n",
+          "summary": "Every Token. A Token is a CSS custom property that the components read, such as `--lv-acce..."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "components": {
+    "display-tag": {
+      "id": "display-tag",
+      "path": "./projects/ui/src/lib/tag/tag.component.stories.ts",
+      "name": "Tag",
+      "description": "A small inline badge for a status or a category.",
+      "jsDocTags": {},
+      "argTypes": {
+        "tone": {
+          "name": "tone",
+          "description": "Visual tone of the badge. `highlight` is for something worth noticing that isn't an action, such\nas \"New\"; a theme without a highlight of its own shows a soft shade of its accent.",
+          "type": {
+            "name": "enum",
+            "value": [
+              "neutral",
+              "accent",
+              "highlight",
+              "success",
+              "warning",
+              "danger",
+              "info"
+            ]
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "TagTone"
+            },
+            "defaultValue": {
+              "summary": "neutral"
+            }
+          }
+        }
+      },
+      "apiDescription": "## Inputs\n\n```\nexport type TagInputs = {\n  /**\n   * Visual tone of the badge. `highlight` is for something worth noticing that isn't an action, such\n   * as \"New\"; a theme without a highlight of its own shows a soft shade of its accent.\n   *\n   * @default neutral\n   */\n  tone?: TagTone;\n}\n```",
+      "angularComponentMeta": {
+        "name": "Tag",
+        "selector": "lv-tag",
+        "standalone": true,
+        "inputs": [
+          "tone"
+        ],
+        "outputs": [],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

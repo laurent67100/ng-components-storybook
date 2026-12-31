@@ -1,0 +1,39 @@
+{
+  "components": {
+    "display-photo-grid": {
+      "id": "display-photo-grid",
+      "path": "./projects/ui/src/lib/photo-grid/photo-grid.component.stories.ts",
+      "name": "PhotoGrid",
+      "description": "Responsive grid container that lays out projected content (typically `PhotoCard` tiles)\ninto auto-filled columns. Layout-only: it owns no data.",
+      "jsDocTags": {},
+      "argTypes": {
+        "minColumnWidth": {
+          "name": "minColumnWidth",
+          "description": "Narrowest column, as a CSS length. Left out, the Token `--lv-photo-grid-min` says it (`220px`).",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        }
+      },
+      "apiDescription": "## Inputs\n\n```\nexport type PhotoGridInputs = {\n  /** Narrowest column, as a CSS length. Left out, the Token `--lv-photo-grid-min` says it (`220px`). */\n  minColumnWidth?: string;\n}\n```",
+      "angularComponentMeta": {
+        "name": "PhotoGrid",
+        "selector": "lv-photo-grid",
+        "standalone": true,
+        "inputs": [
+          "minColumnWidth"
+        ],
+        "outputs": [],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

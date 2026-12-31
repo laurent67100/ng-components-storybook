@@ -1,0 +1,31 @@
+{
+  "components": {
+    "internal-guide-choose-a-look": {
+      "id": "internal-guide-choose-a-look",
+      "name": "Guide,choosealook",
+      "path": "./.storybook/guide/choose.stories.ts",
+      "stories": {}
+    }
+  },
+  "nonManifestStories": {
+    "internal-guide-choose-a-look": {
+      "internal-guide-choose-a-look--four-looks": {
+        "id": "internal-guide-choose-a-look--four-looks",
+        "name": "Four Looks",
+        "description": "The same markup four times."
+      },
+      "internal-guide-choose-a-look--part-of-a-page": {
+        "id": "internal-guide-choose-a-look--part-of-a-page",
+        "name": "Part Of A Page"
+      },
+      "internal-guide-choose-a-look--twelve-themes": {
+        "id": "internal-guide-choose-a-look--twelve-themes",
+        "name": "Twelve Themes"
+      },
+      "internal-guide-choose-a-look--every-feel": {
+        "id": "internal-guide-choose-a-look--every-feel",
+        "name": "Every Feel"
+      }
+    }
+  }
+}

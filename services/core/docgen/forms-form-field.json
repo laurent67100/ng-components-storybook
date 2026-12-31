@@ -1,0 +1,255 @@
+{
+  "components": {
+    "forms-form-field": {
+      "id": "forms-form-field",
+      "path": "./projects/ui/forms/src/form-field/form-field.component.stories.ts",
+      "name": "LvFormField",
+      "description": "Gives one **Control** its label, **Hint** and **Error message**, and ties them to it for\nassistive technology: the label names the control, the hint (or a disabled field's reason)\nor the error message describes it, keeping any `aria-describedby` ids of the consumer's own,\nand `aria-invalid` is true only while the error message shows. Around an `lvInput`,\nan `lv-select` or an `lv-autocomplete` it draws the box.\n\nThe control is the element bound with `[formField]`: a native `<input lvInput>` or\n`<textarea lvInput>`, the input inside an `lv-checkbox`, `lv-switch` or `lv-slider`, or a\ncustom control: an `lv-checkbox-group`, `lv-radio-group`, `lv-select` or `lv-autocomplete`,\nor your own, whose focus target carries `lvFieldControl`. Around a checkbox or switch with its\nown text, an `lv-label` names the field, as a `role=\"group\"`, instead of the control.\n\nErrors show once the field is touched, by a failed submit or 150 ms after focus leaves it (so\nthat a screen reader reads the next control undisturbed), one at a time, worded by the first\nof: the form field's `lvError` template, the schema rule's `message`, the current translation\n(`provideLvFormTexts`), English, then \"Invalid value\". Each new error is announced once through\none shared announcer. While an async check runs, a spinner shows and the previous error stays\nuntil it resolves.\n\nThe message line eases open and closed over `--lv-duration-normal`, moving what is below it,\nunless the user prefers reduced motion or the line is `fixed`.\n\nTokens: `--lv-text`, `--lv-text-muted`, `--lv-border-strong`, `--lv-danger`, `--lv-accent`,\n`--lv-surface-sunken`, `--lv-radius`, `--lv-field-height`, `--lv-field-padding`, `--lv-font`,\n`--lv-depth`, `--lv-outline-width`, `--lv-field-underline`, `--lv-glow`,\n`--lv-glow-strength`, `--lv-glow-strength-rest`, `--lv-glow-hue-spread`.\n\nIts text sizes, spacing and motion are the steps that every component shares, such as `--lv-font-size-md`.",
+      "jsDocTags": {
+        "example": [
+          "```html\n<lv-form-field hint=\"We only use it to reply to you.\">\n  <lv-label>Email</lv-label>\n  <input lvInput type=\"email\" autocomplete=\"email\" [formField]=\"form.email\" />\n</lv-form-field>\n```"
+        ]
+      },
+      "argTypes": {
+        "boxed": {
+          "name": "boxed",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "Signal<boolean>"
+            },
+            "defaultValue": {}
+          }
+        },
+        "describesReadonly": {
+          "name": "describesReadonly",
+          "description": "A read-only date or time: Chrome doesn't tell NVDA, so the description does.",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "Signal<boolean>"
+            },
+            "defaultValue": {}
+          }
+        },
+        "describesRequired": {
+          "name": "describesRequired",
+          "description": "A date without an `lv-label`: a group and a slider describe themselves.",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "Signal<boolean>"
+            },
+            "defaultValue": {}
+          }
+        },
+        "error": {
+          "name": "error",
+          "description": "The error shown: the first, once touched; the previous one while an async check runs, and\njust after focus leaves the field.",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "WritableSignal<ValidationError | undefined>"
+            },
+            "defaultValue": {}
+          }
+        },
+        "errorId": {
+          "name": "errorId",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        },
+        "errorTemplate": {
+          "name": "errorTemplate",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "Signal<LvError<string> | undefined>"
+            },
+            "defaultValue": {}
+          }
+        },
+        "errorText": {
+          "name": "errorText",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "Signal<string>"
+            },
+            "defaultValue": {}
+          }
+        },
+        "hintId": {
+          "name": "hintId",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        },
+        "hintText": {
+          "name": "hintText",
+          "description": "The hint line: a disabled field's reason, else the hint input, else `LV_HINT`.",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "Signal<string>"
+            },
+            "defaultValue": {}
+          }
+        },
+        "options": {
+          "name": "options",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "LvFormFieldOptions"
+            },
+            "defaultValue": {}
+          }
+        },
+        "pending": {
+          "name": "pending",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "Signal<boolean>"
+            },
+            "defaultValue": {}
+          }
+        },
+        "readonlyId": {
+          "name": "readonlyId",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        },
+        "requiredId": {
+          "name": "requiredId",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        },
+        "state": {
+          "name": "state",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "Signal<FieldState<any, string | number>>"
+            },
+            "defaultValue": {}
+          }
+        },
+        "texts": {
+          "name": "texts",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "{ text: <K extends keyof LvFormUiTexts>(key: K) => LvFormUiTexts[K]; message: (error: ValidationError) => string; }"
+            },
+            "defaultValue": {}
+          }
+        },
+        "hint": {
+          "name": "hint",
+          "description": "A fixed **Hint**; for one that follows the form's state, set `LV_HINT` in the schema.",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": ""
+            }
+          }
+        }
+      },
+      "apiDescription": "## Inputs\n\n```\nexport type LvFormFieldInputs = {\n  /**\n   * A fixed **Hint**; for one that follows the form's state, set `LV_HINT` in the schema.\n   *\n   * @default ''\n   */\n  hint?: string;\n}\n```",
+      "angularComponentMeta": {
+        "name": "LvFormField",
+        "selector": "lv-form-field",
+        "standalone": true,
+        "inputs": [
+          "hint"
+        ],
+        "outputs": [],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "components": {
+    "forms-checkbox": {
+      "id": "forms-checkbox",
+      "path": "./projects/ui/forms/src/checkbox/checkbox.component.stories.ts",
+      "name": "LvCheckbox",
+      "description": "The library's look on a native `<input type=\"checkbox\">`, which the consumer writes and binds\nwith `[formField]`; the value is a `boolean`. The projected text is its label, and a click on\nit toggles the checkbox. Without text, name it with the form field's `lv-label` or an\n`aria-label`.\n\nInside an `lv-form-field`, the hint and error describe the checkbox. When it has its own\ntext, an `lv-label` names the field instead, as a `role=\"group\"` around the checkbox.\n\nMixed state is the native `indeterminate` property. A `readonly` rule in the schema refuses\nevery change, which browsers don't do for a checkbox, and \"read-only\" is part of its spoken\ndescription.\nIt needs `[formField]`: the native `readonly` attribute still does nothing.\n\nTokens: `--lv-text`, `--lv-text-muted`, `--lv-accent`, `--lv-accent-contrast`, `--lv-danger`,\n`--lv-font`, `--lv-depth`, `--lv-outline-width` and, with either, `--lv-surface-sunken`.\n\nIts text sizes, spacing and motion are the steps that every component shares, such as `--lv-font-size-md`.",
+      "jsDocTags": {
+        "example": [
+          "```html\n<lv-form-field>\n  <lv-checkbox><input type=\"checkbox\" [formField]=\"form.terms\" /> I accept the terms</lv-checkbox>\n</lv-form-field>\n\n<lv-checkbox>\n  <input type=\"checkbox\" [checked]=\"all()\" [indeterminate]=\"some()\" (change)=\"toggleAll()\" />\n  Select all\n</lv-checkbox>\n\n<lv-checkbox><input type=\"checkbox\" aria-label=\"Select row\" [formField]=\"row.selected\" /></lv-checkbox>\n```"
+        ]
+      },
+      "argTypes": {
+        "showRequiredMarker": {
+          "name": "showRequiredMarker",
+          "description": "Shown on the own label unless the form field's `lv-label` already shows it.",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "Signal<boolean>"
+            },
+            "defaultValue": {}
+          }
+        },
+        "texts": {
+          "name": "texts",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "{ text: <K extends keyof LvFormUiTexts>(key: K) => LvFormUiTexts[K]; message: (error: ValidationError) => string; }"
+            },
+            "defaultValue": {}
+          }
+        },
+        "animate": {
+          "name": "animate",
+          "description": "Turns the transitions on at the user's first action, so nothing animates on first render.\nSet directly, not through a host binding, which would come after the click's state change.",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "table": {
+            "category": "methods",
+            "type": {
+              "summary": "() => void"
+            },
+            "defaultValue": {}
+          }
+        }
+      },
+      "angularComponentMeta": {
+        "name": "LvCheckbox",
+        "selector": "lv-checkbox",
+        "standalone": true,
+        "inputs": [],
+        "outputs": [],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "components": {
+    "forms-date-and-time": {
+      "id": "forms-date-and-time",
+      "path": "./projects/ui/forms/src/input/date-time.stories.ts",
+      "name": "LvInput",
+      "description": "The library's look on a native `<input>` or `<textarea>`, which keeps every native attribute\nand behaviour (`type`, `autocomplete`, `inputmode`, autofill). Bind its value with\n`[formField]`: text inputs hold a `string` (empty `''`), number inputs a `number | null`\nwhen the model starts as a number or `null`. Date and time inputs hold an ISO `string`\n(`2026-12-21`, `14:30`, empty `''`), shown and picked in the browser's language; bound them with\n`minIsoDate`, `maxIsoDate`, `minIsoTime` and `maxIsoTime`. Without `[formField]`, an empty one\nisn't muted and a half-filled one isn't reported. The other date types get only the look and the\nspoken \"read-only\".\n\nInside an `lv-form-field`, the field draws the box and wires the label, hint and error.\nAlone, it draws its own border and needs an accessible name, such as an `aria-label`.",
+      "jsDocTags": {
+        "example": [
+          "```html\n<lv-form-field>\n  <lv-label>Email</lv-label>\n  <input lvInput type=\"email\" autocomplete=\"email\" [formField]=\"form.email\" />\n</lv-form-field>\n\n<input lvInput type=\"search\" aria-label=\"Search\" [formField]=\"form.query\" />\n```"
+        ]
+      },
+      "argTypes": {
+        "empty": {
+          "name": "empty",
+          "description": "Holds nothing, not even part of a date.",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "Signal<boolean>"
+            },
+            "defaultValue": {}
+          }
+        },
+        "reportIncomplete": {
+          "name": "reportIncomplete",
+          "description": "Tells the form about a half-filled date. Browsers send no `input` event for one that was empty,\nand Angular notices only when `:invalid` changes, which it doesn't on a date that was already\ninvalid: out of range, or empty and required outside a form field (which removes the native\n`required`). Its old error would then stay.",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "table": {
+            "category": "methods",
+            "type": {
+              "summary": "() => void"
+            },
+            "defaultValue": {}
+          }
+        }
+      },
+      "angularComponentMeta": {
+        "name": "LvInput",
+        "selector": "input[lvInput], textarea[lvInput]",
+        "standalone": true,
+        "inputs": [],
+        "outputs": [],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

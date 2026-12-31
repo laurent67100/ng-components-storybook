@@ -1,0 +1,157 @@
+{
+  "components": {
+    "forms-slider": {
+      "id": "forms-slider",
+      "path": "./projects/ui/forms/src/slider/slider.component.stories.ts",
+      "name": "LvSlider",
+      "description": "The library's look on a native `<input type=\"range\">`, which the consumer writes and binds\nwith `[formField]`; the value is a `number`. A bubble above the track shows the value.\n\nThe range comes from the schema's `min` and `max` rules (the browser's 0 and 100 without\nthem). Signal forms have no rule for the step: write the native `step` attribute, or the\nbrowser rounds to whole numbers.\n\n`displayWith` words the value, both in the bubble and for screen readers (`aria-valuetext`).\n\nName it with the form field's `lv-label` or, alone, with an `aria-label`. A `readonly` rule in\nthe schema refuses every change and is announced, which browsers don't do for a range input.\nIt needs `[formField]`: the native `readonly` attribute still does nothing.\n\nTokens: `--lv-text`, `--lv-text-muted`, `--lv-border`, `--lv-accent`, `--lv-danger`,\n`--lv-tooltip-bg`, `--lv-tooltip-fg` (the bubble), `--lv-radius`, `--lv-radius-pill`, `--lv-font`,\n`--lv-depth`, `--lv-outline-width` and, with thick outlines, `--lv-surface-sunken`.\n\nIts text sizes, spacing and motion are the steps that every component shares, such as `--lv-font-size-md`.",
+      "jsDocTags": {
+        "example": [
+          "```html\n<lv-form-field hint=\"Of the full price\">\n  <lv-label>Discount</lv-label>\n  <lv-slider [displayWith]=\"percent\">\n    <input type=\"range\" step=\"0.05\" [formField]=\"form.discount\" />\n  </lv-slider>\n</lv-form-field>\n```"
+        ]
+      },
+      "argTypes": {
+        "describeRequired": {
+          "name": "describeRequired",
+          "description": "`required` doesn't apply to a range input, and the slider role has no `aria-required`: an\n`lv-label` says it, or, without one, the description.",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "Signal<boolean>"
+            },
+            "defaultValue": {}
+          }
+        },
+        "ratio": {
+          "name": "ratio",
+          "description": "Where the thumb is, from 0 (`min`) to 1 (`max`).",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "WritableSignal<number>"
+            },
+            "defaultValue": {}
+          }
+        },
+        "readonlyId": {
+          "name": "readonlyId",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        },
+        "requiredId": {
+          "name": "requiredId",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        },
+        "showReadonly": {
+          "name": "showReadonly",
+          "description": "As in the form field, disabled goes before read-only.",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "Signal<boolean>"
+            },
+            "defaultValue": {}
+          }
+        },
+        "text": {
+          "name": "text",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "Signal<string>"
+            },
+            "defaultValue": {}
+          }
+        },
+        "texts": {
+          "name": "texts",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "{ text: <K extends keyof LvFormUiTexts>(key: K) => LvFormUiTexts[K]; message: (error: ValidationError) => string; }"
+            },
+            "defaultValue": {}
+          }
+        },
+        "displayWith": {
+          "name": "displayWith",
+          "description": "Words the value in the bubble and for screen readers, such as \"50%\" for `0.5`. Without it, the\nbubble shows the number and screen readers read the input's own value.",
+          "type": {
+            "name": "function"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "(value: number) => string"
+            },
+            "defaultValue": {}
+          }
+        },
+        "animate": {
+          "name": "animate",
+          "description": "Turns the transitions on at the first hover or key, so nothing animates on first render.\nSet directly, not through a host binding, which would come after the action's state change.",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "table": {
+            "category": "methods",
+            "type": {
+              "summary": "() => void"
+            },
+            "defaultValue": {}
+          }
+        }
+      },
+      "apiDescription": "## Inputs\n\n```\nexport type LvSliderInputs = {\n  /**\n   * Words the value in the bubble and for screen readers, such as \"50%\" for `0.5`. Without it, the\n   * bubble shows the number and screen readers read the input's own value.\n   */\n  displayWith?: (value: number) => string;\n}\n```",
+      "angularComponentMeta": {
+        "name": "LvSlider",
+        "selector": "lv-slider",
+        "standalone": true,
+        "inputs": [
+          "displayWith"
+        ],
+        "outputs": [],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

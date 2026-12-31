@@ -1,0 +1,86 @@
+{
+  "components": {
+    "forms-internal-anchored-popup": {
+      "id": "forms-internal-anchored-popup",
+      "name": "Anchoredpopup",
+      "path": "./projects/ui/forms/src/popup/anchored-popup.directive.stories.ts",
+      "stories": {}
+    }
+  },
+  "nonManifestStories": {
+    "forms-internal-anchored-popup": {
+      "forms-internal-anchored-popup--closed": {
+        "id": "forms-internal-anchored-popup--closed",
+        "name": "Closed",
+        "snippet": "<div #origin class=\"box\">\n  <input lvInput aria-label=\"Fruit\" (click)=\"open.set(!open())\" />\n</div>\n<ng-template [lvAnchoredPopup]=\"origin\" [(lvAnchoredPopupOpen)]=\"open\">\n  <ul aria-label=\"Fruits\">…</ul>\n</ng-template>",
+        "description": "Closed, the popup leaves nothing in the DOM."
+      },
+      "forms-internal-anchored-popup--open": {
+        "id": "forms-internal-anchored-popup--open",
+        "name": "Open",
+        "snippet": "<div #origin class=\"box\">\n  <input lvInput aria-label=\"Fruit\" (click)=\"open.set(!open())\" />\n</div>\n<ng-template [lvAnchoredPopup]=\"origin\" [(lvAnchoredPopupOpen)]=\"open\">\n  <ul aria-label=\"Fruits\">…</ul>\n</ng-template>",
+        "description": "Open: in the top layer (a native popover), placed right after its origin in the DOM, below\nit, lined up with its start and as wide as it."
+      },
+      "forms-internal-anchored-popup--wider-than-its-origin": {
+        "id": "forms-internal-anchored-popup--wider-than-its-origin",
+        "name": "Wider Than Its Origin",
+        "snippet": "<div #origin class=\"box\">\n  <input lvInput aria-label=\"Fruit\" (click)=\"open.set(!open())\" />\n</div>\n<ng-template [lvAnchoredPopup]=\"origin\" [(lvAnchoredPopupOpen)]=\"open\">\n  <ul aria-label=\"Fruits\">…</ul>\n</ng-template>",
+        "description": "Its content can make it wider than its origin, never narrower."
+      },
+      "forms-internal-anchored-popup--flips-above": {
+        "id": "forms-internal-anchored-popup--flips-above",
+        "name": "Flips Above",
+        "snippet": "<div #origin class=\"box\">\n  <input lvInput aria-label=\"Fruit\" (click)=\"open.set(!open())\" />\n</div>\n<ng-template [lvAnchoredPopup]=\"origin\" [(lvAnchoredPopupOpen)]=\"open\">\n  <ul aria-label=\"Fruits\">…</ul>\n</ng-template>",
+        "description": "With no room below its origin, it opens above."
+      },
+      "forms-internal-anchored-popup--right-to-left": {
+        "id": "forms-internal-anchored-popup--right-to-left",
+        "name": "Right To Left",
+        "snippet": "<div #origin class=\"box\">\n  <input lvInput aria-label=\"Fruit\" (click)=\"open.set(!open())\" />\n</div>\n<ng-template [lvAnchoredPopup]=\"origin\" [(lvAnchoredPopupOpen)]=\"open\">\n  <ul aria-label=\"Fruits\">…</ul>\n</ng-template>",
+        "description": "Right to left, it lines up with its origin's right edge."
+      },
+      "forms-internal-anchored-popup--stays-in-view": {
+        "id": "forms-internal-anchored-popup--stays-in-view",
+        "name": "Stays In View",
+        "snippet": "<div #origin class=\"box\">\n  <input lvInput aria-label=\"Fruit\" (click)=\"open.set(!open())\" />\n</div>\n<ng-template [lvAnchoredPopup]=\"origin\" [(lvAnchoredPopupOpen)]=\"open\">\n  <ul aria-label=\"Fruits\">…</ul>\n</ng-template>",
+        "description": "Wider than an origin at the end edge, it lines up with its origin's end and stays in view."
+      },
+      "forms-internal-anchored-popup--focus-stays-on-the-control": {
+        "id": "forms-internal-anchored-popup--focus-stays-on-the-control",
+        "name": "Focus Stays On The Control",
+        "snippet": "<div #origin class=\"box\">\n  <input lvInput aria-label=\"Fruit\" (click)=\"open.set(!open())\" />\n</div>\n<ng-template [lvAnchoredPopup]=\"origin\" [(lvAnchoredPopupOpen)]=\"open\">\n  <ul aria-label=\"Fruits\">…</ul>\n</ng-template>",
+        "description": "A click in the popup keeps focus on the control."
+      },
+      "forms-internal-anchored-popup--closes-on-escape": {
+        "id": "forms-internal-anchored-popup--closes-on-escape",
+        "name": "Closes On Escape",
+        "snippet": "<div #origin class=\"box\">\n  <input lvInput aria-label=\"Fruit\" (click)=\"open.set(!open())\" />\n</div>\n<ng-template [lvAnchoredPopup]=\"origin\" [(lvAnchoredPopupOpen)]=\"open\">\n  <ul aria-label=\"Fruits\">…</ul>\n</ng-template>",
+        "description": "Escape closes it, and focus stays on the control."
+      },
+      "forms-internal-anchored-popup--closes-on-outside-click": {
+        "id": "forms-internal-anchored-popup--closes-on-outside-click",
+        "name": "Closes On Outside Click",
+        "snippet": "<div #origin class=\"box\">\n  <input lvInput aria-label=\"Fruit\" (click)=\"open.set(!open())\" />\n</div>\n<ng-template [lvAnchoredPopup]=\"origin\" [(lvAnchoredPopupOpen)]=\"open\">\n  <ul aria-label=\"Fruits\">…</ul>\n</ng-template>",
+        "description": "A click outside the popup and its origin closes it; a click on its origin is the origin's."
+      },
+      "forms-internal-anchored-popup--closes-on-scroll": {
+        "id": "forms-internal-anchored-popup--closes-on-scroll",
+        "name": "Closes On Scroll",
+        "snippet": "<div #origin class=\"box\">\n  <input lvInput aria-label=\"Fruit\" (click)=\"open.set(!open())\" />\n</div>\n<ng-template [lvAnchoredPopup]=\"origin\" [(lvAnchoredPopupOpen)]=\"open\">\n  <ul aria-label=\"Fruits\">…</ul>\n</ng-template>",
+        "description": "Scrolling inside the popup or its origin keeps it open; scrolling around its origin closes it."
+      },
+      "forms-internal-anchored-popup--stays-open-while-typing": {
+        "id": "forms-internal-anchored-popup--stays-open-while-typing",
+        "name": "Stays Open While Typing",
+        "snippet": "<div #origin class=\"box\">\n  <input lvInput aria-label=\"Fruit\" (click)=\"open.set(!open())\" />\n</div>\n<ng-template [lvAnchoredPopup]=\"origin\" [(lvAnchoredPopupOpen)]=\"open\">\n  <ul aria-label=\"Fruits\">…</ul>\n</ng-template>",
+        "description": "An input scrolls itself as its text outgrows it: typing keeps the popup open."
+      },
+      "forms-internal-anchored-popup--flips-when-its-content-grows": {
+        "id": "forms-internal-anchored-popup--flips-when-its-content-grows",
+        "name": "Flips When Its Content Grows",
+        "snippet": "<div #origin class=\"box\">\n  <input lvInput aria-label=\"Fruit\" (click)=\"open.set(!open())\" />\n</div>\n<ng-template [lvAnchoredPopup]=\"origin\" [(lvAnchoredPopupOpen)]=\"open\">\n  <ul aria-label=\"Fruits\">…</ul>\n</ng-template>",
+        "description": "Content that arrives after opening is placed again, in the same popup: one row fits below the origin, the whole\nlist doesn't, so it flips above once the list arrives."
+      }
+    }
+  }
+}

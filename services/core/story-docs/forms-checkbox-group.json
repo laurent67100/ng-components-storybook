@@ -1,0 +1,482 @@
+{
+  "components": {
+    "forms-checkbox-group": {
+      "id": "forms-checkbox-group",
+      "name": "LvCheckboxGroup",
+      "path": "./projects/ui/forms/src/checkbox-group/checkbox-group.component.stories.ts",
+      "stories": {
+        "forms-checkbox-group--empty": {
+          "id": "forms-checkbox-group--empty",
+          "name": "Empty",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvCheckboxGroup } from './checkbox-group.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvCheckboxGroup],\n  template: `\n    <lv-checkbox-group\n      [value]=\"[]\"\n      [required]=\"false\"\n      [disabled]=\"false\"\n      [items]=\"[{value: 'news', label: 'News'}, {value: 'offers', label: 'Offers'}, {value: 'events', label: 'Events'}]\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <lv-checkbox-group-story ${STORY_FORM_BINDINGS} [items]=\"items\" [label]=\"label\" [hint]=\"hint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `touched`, `errors`, `label`, `hint`, `readOnly`, `disabledReason` could not be bound, since LvCheckboxGroup declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvCheckboxGroup } from './checkbox-group.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvCheckboxGroup],\n  template: `\n    <lv-checkbox-group\n      [value]=\"",
+            {
+              "kind": "bind",
+              "arg": "value",
+              "text": "[]"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "false"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"\n      [items]=\"",
+            {
+              "kind": "bind",
+              "arg": "items",
+              "text": "[{value: 'news', label: 'News'}, {value: 'offers', label: 'Offers'}, {value: 'events', label: 'Events'}]"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "readonly",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}"
+          ],
+          "description": "Clicks and Space add to the list and remove from it; each checkbox is a tab stop."
+        },
+        "forms-checkbox-group--checked": {
+          "id": "forms-checkbox-group--checked",
+          "name": "Checked",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvCheckboxGroup } from './checkbox-group.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvCheckboxGroup],\n  template: `\n    <lv-checkbox-group\n      [value]=\"['news', 'events']\"\n      [required]=\"false\"\n      [disabled]=\"false\"\n      [items]=\"[{value: 'news', label: 'News'}, {value: 'offers', label: 'Offers'}, {value: 'events', label: 'Events'}]\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <lv-checkbox-group-story ${STORY_FORM_BINDINGS} [items]=\"items\" [label]=\"label\" [hint]=\"hint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `touched`, `errors`, `label`, `hint`, `readOnly`, `disabledReason` could not be bound, since LvCheckboxGroup declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvCheckboxGroup } from './checkbox-group.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvCheckboxGroup],\n  template: `\n    <lv-checkbox-group\n      [value]=\"",
+            {
+              "kind": "bind",
+              "arg": "value",
+              "text": "['news', 'events']"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "false"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"\n      [items]=\"",
+            {
+              "kind": "bind",
+              "arg": "items",
+              "text": "[{value: 'news', label: 'News'}, {value: 'offers', label: 'Offers'}, {value: 'events', label: 'Events'}]"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "readonly",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}"
+          ]
+        },
+        "forms-checkbox-group--value-without-an-item": {
+          "id": "forms-checkbox-group--value-without-an-item",
+          "name": "Value Without An Item",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvCheckboxGroup } from './checkbox-group.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvCheckboxGroup],\n  template: `\n    <lv-checkbox-group\n      [value]=\"['archive', 'news']\"\n      [required]=\"false\"\n      [disabled]=\"false\"\n      [items]=\"[{value: 'news', label: 'News'}, {value: 'offers', label: 'Offers'}, {value: 'events', label: 'Events'}]\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <lv-checkbox-group-story ${STORY_FORM_BINDINGS} [items]=\"items\" [label]=\"label\" [hint]=\"hint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `touched`, `errors`, `label`, `hint`, `readOnly`, `disabledReason` could not be bound, since LvCheckboxGroup declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvCheckboxGroup } from './checkbox-group.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvCheckboxGroup],\n  template: `\n    <lv-checkbox-group\n      [value]=\"",
+            {
+              "kind": "bind",
+              "arg": "value",
+              "text": "['archive', 'news']"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "false"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"\n      [items]=\"",
+            {
+              "kind": "bind",
+              "arg": "items",
+              "text": "[{value: 'news', label: 'News'}, {value: 'offers', label: 'Offers'}, {value: 'events', label: 'Events'}]"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "readonly",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}"
+          ],
+          "description": "A stored value that no item offers any more survives every edit."
+        },
+        "forms-checkbox-group--required": {
+          "id": "forms-checkbox-group--required",
+          "name": "Required",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvCheckboxGroup } from './checkbox-group.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvCheckboxGroup],\n  template: `\n    <lv-checkbox-group\n      [value]=\"[]\"\n      [required]=\"true\"\n      [disabled]=\"false\"\n      [items]=\"[{value: 'news', label: 'News'}, {value: 'offers', label: 'Offers'}, {value: 'events', label: 'Events'}]\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <lv-checkbox-group-story ${STORY_FORM_BINDINGS} [items]=\"items\" [label]=\"label\" [hint]=\"hint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `touched`, `errors`, `label`, `hint`, `readOnly`, `disabledReason` could not be bound, since LvCheckboxGroup declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvCheckboxGroup } from './checkbox-group.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvCheckboxGroup],\n  template: `\n    <lv-checkbox-group\n      [value]=\"",
+            {
+              "kind": "bind",
+              "arg": "value",
+              "text": "[]"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "true"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"\n      [items]=\"",
+            {
+              "kind": "bind",
+              "arg": "items",
+              "text": "[{value: 'news', label: 'News'}, {value: 'offers', label: 'Offers'}, {value: 'events', label: 'Events'}]"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "readonly",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}"
+          ],
+          "description": "The marker is visible; screen readers hear \"required\" in the group's name."
+        },
+        "forms-checkbox-group--invalid": {
+          "id": "forms-checkbox-group--invalid",
+          "name": "Invalid",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvCheckboxGroup } from './checkbox-group.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvCheckboxGroup],\n  template: `\n    <lv-checkbox-group\n      [value]=\"[]\"\n      [required]=\"true\"\n      [disabled]=\"false\"\n      [items]=\"[{value: 'news', label: 'News'}, {value: 'offers', label: 'Offers'}, {value: 'events', label: 'Events'}]\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <lv-checkbox-group-story ${STORY_FORM_BINDINGS} [items]=\"items\" [label]=\"label\" [hint]=\"hint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `touched`, `errors`, `label`, `hint`, `readOnly`, `disabledReason` could not be bound, since LvCheckboxGroup declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvCheckboxGroup } from './checkbox-group.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvCheckboxGroup],\n  template: `\n    <lv-checkbox-group\n      [value]=\"",
+            {
+              "kind": "bind",
+              "arg": "value",
+              "text": "[]"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "true"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"\n      [items]=\"",
+            {
+              "kind": "bind",
+              "arg": "items",
+              "text": "[{value: 'news', label: 'News'}, {value: 'offers', label: 'Offers'}, {value: 'events', label: 'Events'}]"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "readonly",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}"
+          ],
+          "description": "Leaving the whole group empty shows the error, which describes the group; each checkbox is\nmarked invalid. Moving inside the group shows nothing yet."
+        },
+        "forms-checkbox-group--checked-invalid": {
+          "id": "forms-checkbox-group--checked-invalid",
+          "name": "Checked Invalid",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvCheckboxGroup } from './checkbox-group.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvCheckboxGroup],\n  template: `\n    <lv-checkbox-group\n      [value]=\"['news']\"\n      [required]=\"false\"\n      [disabled]=\"false\"\n      [items]=\"[{value: 'news', label: 'News'}, {value: 'offers', label: 'Offers'}, {value: 'events', label: 'Events'}]\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <lv-checkbox-group-story ${STORY_FORM_BINDINGS} [items]=\"items\" [label]=\"label\" [hint]=\"hint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `touched`, `errors`, `label`, `hint`, `readOnly`, `disabledReason` could not be bound, since LvCheckboxGroup declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvCheckboxGroup } from './checkbox-group.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvCheckboxGroup],\n  template: `\n    <lv-checkbox-group\n      [value]=\"",
+            {
+              "kind": "bind",
+              "arg": "value",
+              "text": "['news']"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "false"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"\n      [items]=\"",
+            {
+              "kind": "bind",
+              "arg": "items",
+              "text": "[{value: 'news', label: 'News'}, {value: 'offers', label: 'Offers'}, {value: 'events', label: 'Events'}]"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "readonly",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}"
+          ],
+          "description": "An error on a list that is not empty, as from a server."
+        },
+        "forms-checkbox-group--disabled": {
+          "id": "forms-checkbox-group--disabled",
+          "name": "Disabled",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvCheckboxGroup } from './checkbox-group.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvCheckboxGroup],\n  template: `\n    <lv-checkbox-group\n      [value]=\"['news']\"\n      [required]=\"false\"\n      [disabled]=\"false\"\n      [items]=\"[{value: 'news', label: 'News'}, {value: 'offers', label: 'Offers'}, {value: 'events', label: 'Events'}]\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <lv-checkbox-group-story ${STORY_FORM_BINDINGS} [items]=\"items\" [label]=\"label\" [hint]=\"hint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `touched`, `errors`, `label`, `hint`, `readOnly`, `disabledReason` could not be bound, since LvCheckboxGroup declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvCheckboxGroup } from './checkbox-group.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvCheckboxGroup],\n  template: `\n    <lv-checkbox-group\n      [value]=\"",
+            {
+              "kind": "bind",
+              "arg": "value",
+              "text": "['news']"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "false"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"\n      [items]=\"",
+            {
+              "kind": "bind",
+              "arg": "items",
+              "text": "[{value: 'news', label: 'News'}, {value: 'offers', label: 'Offers'}, {value: 'events', label: 'Events'}]"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "readonly",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}"
+          ]
+        },
+        "forms-checkbox-group--disabled-item": {
+          "id": "forms-checkbox-group--disabled-item",
+          "name": "Disabled Item",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvCheckboxGroup } from './checkbox-group.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvCheckboxGroup],\n  template: `\n    <lv-checkbox-group\n      [value]=\"['news']\"\n      [required]=\"false\"\n      [disabled]=\"false\"\n      [items]=\"[{ value: 'news', label: 'News (always sent)', disabled: true }, ...TOPICS.slice(1)]\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <lv-checkbox-group-story ${STORY_FORM_BINDINGS} [items]=\"items\" [label]=\"label\" [hint]=\"hint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> ``, `TOPICS`, `[{ value: 'news', label: 'News (always sent)', disabled: true }, ...TOPICS.slice(1)]` could not be resolved statically.\nIncomplete snippet: `touched`, `errors`, `label`, `hint`, `readOnly`, `disabledReason` could not be bound, since LvCheckboxGroup declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvCheckboxGroup } from './checkbox-group.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvCheckboxGroup],\n  template: `\n    <lv-checkbox-group\n      [value]=\"",
+            {
+              "kind": "bind",
+              "arg": "value",
+              "text": "['news']"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "false"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"\n      [items]=\"",
+            {
+              "kind": "bind",
+              "arg": "items",
+              "text": "[{ value: 'news', label: 'News (always sent)', disabled: true }, ...TOPICS.slice(1)]"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "readonly",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}"
+          ],
+          "description": "One item disabled on its own; the others still change."
+        },
+        "forms-checkbox-group--read-only": {
+          "id": "forms-checkbox-group--read-only",
+          "name": "Read Only",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvCheckboxGroup } from './checkbox-group.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvCheckboxGroup],\n  template: `\n    <lv-checkbox-group\n      [value]=\"['news']\"\n      [required]=\"false\"\n      [disabled]=\"false\"\n      [items]=\"[{value: 'news', label: 'News'}, {value: 'offers', label: 'Offers'}, {value: 'events', label: 'Events'}]\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <lv-checkbox-group-story ${STORY_FORM_BINDINGS} [items]=\"items\" [label]=\"label\" [hint]=\"hint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `touched`, `errors`, `label`, `hint`, `readOnly`, `disabledReason` could not be bound, since LvCheckboxGroup declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvCheckboxGroup } from './checkbox-group.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvCheckboxGroup],\n  template: `\n    <lv-checkbox-group\n      [value]=\"",
+            {
+              "kind": "bind",
+              "arg": "value",
+              "text": "['news']"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "false"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"\n      [items]=\"",
+            {
+              "kind": "bind",
+              "arg": "items",
+              "text": "[{value: 'news', label: 'News'}, {value: 'offers', label: 'Offers'}, {value: 'events', label: 'Events'}]"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "readonly",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}"
+          ],
+          "description": "Read-only refuses pointer and keyboard, and each checkbox is announced as read-only."
+        },
+        "forms-checkbox-group--long-text": {
+          "id": "forms-checkbox-group--long-text",
+          "name": "Long Text",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvCheckboxGroup } from './checkbox-group.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvCheckboxGroup],\n  template: `\n    <lv-checkbox-group\n      [value]=\"[]\"\n      [required]=\"false\"\n      [disabled]=\"false\"\n      [items]=\"[\n      {\n        value: 'all',\n        label:\n          'Everything we publish, including the changes to the conditions, one month before they apply',\n      },\n      ...TOPICS,\n    ]\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <lv-checkbox-group-story ${STORY_FORM_BINDINGS} [items]=\"items\" [label]=\"label\" [hint]=\"hint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> ``, `TOPICS`, `[ { value: 'all', label: 'Everything we publish, including the changes to the conditions, one month before they apply', }, ...TOPICS, ]` could not be resolved statically.\nIncomplete snippet: `touched`, `errors`, `label`, `hint`, `readOnly`, `disabledReason` could not be bound, since LvCheckboxGroup declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvCheckboxGroup } from './checkbox-group.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvCheckboxGroup],\n  template: `\n    <lv-checkbox-group\n      [value]=\"",
+            {
+              "kind": "bind",
+              "arg": "value",
+              "text": "[]"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "false"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"\n      [items]=\"",
+            {
+              "kind": "bind",
+              "arg": "items",
+              "text": "[\n      {\n        value: 'all',\n        label:\n          'Everything we publish, including the changes to the conditions, one month before they apply',\n      },\n      ...TOPICS,\n    ]"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "readonly",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}"
+          ],
+          "description": "Long texts wrap beside their checkbox."
+        },
+        "forms-checkbox-group--right-to-left": {
+          "id": "forms-checkbox-group--right-to-left",
+          "name": "Right To Left",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvCheckboxGroup } from './checkbox-group.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvCheckboxGroup],\n  template: `\n    <lv-checkbox-group\n      [value]=\"['news']\"\n      [required]=\"true\"\n      [disabled]=\"false\"\n      [items]=\"[{value: 'news', label: 'News'}, {value: 'offers', label: 'Offers'}, {value: 'events', label: 'Events'}]\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <lv-checkbox-group-story ${STORY_FORM_BINDINGS} [items]=\"items\" [label]=\"label\" [hint]=\"hint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `touched`, `errors`, `label`, `hint`, `readOnly`, `disabledReason` could not be bound, since LvCheckboxGroup declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvCheckboxGroup } from './checkbox-group.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvCheckboxGroup],\n  template: `\n    <lv-checkbox-group\n      [value]=\"",
+            {
+              "kind": "bind",
+              "arg": "value",
+              "text": "['news']"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "true"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"\n      [items]=\"",
+            {
+              "kind": "bind",
+              "arg": "items",
+              "text": "[{value: 'news', label: 'News'}, {value: 'offers', label: 'Offers'}, {value: 'events', label: 'Events'}]"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "readonly",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}"
+          ]
+        },
+        "forms-checkbox-group--alone": {
+          "id": "forms-checkbox-group--alone",
+          "name": "Alone",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvCheckboxGroup } from './checkbox-group.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvCheckboxGroup],\n  template: `\n    <lv-checkbox-group\n      aria-label=\"Topics\"\n      [items]=\"items\"\n      [value]=\"value\"\n      required\n    />`,\n})\nexport class DemoComponent {\n  value = [];\n  items = [{value: 'news', label: 'News'}, {value: 'offers', label: 'Offers'}, {value: 'events', label: 'Events'}];\n}",
+          "warning": "Incomplete snippet: `touched`, `errors`, `label`, `hint`, `readOnly`, `disabledReason` could not be bound, since LvCheckboxGroup declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvCheckboxGroup } from './checkbox-group.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvCheckboxGroup],\n  template: `\n    <lv-checkbox-group\n      aria-label=\"Topics\"\n      [items]=\"items\"\n      [value]=\"value\"\n      required\n    />`,\n})\nexport class DemoComponent {\n  value = ",
+            {
+              "kind": "field",
+              "arg": "value",
+              "text": "[]"
+            },
+            ";\n  items = ",
+            {
+              "kind": "field",
+              "arg": "items",
+              "text": "[{value: 'news', label: 'News'}, {value: 'offers', label: 'Offers'}, {value: 'events', label: 'Events'}]"
+            },
+            ";\n}"
+          ],
+          "description": "Alone, outside a form field: named by its `aria-label`, \"required\" in its description."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

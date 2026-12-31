@@ -1,0 +1,75 @@
+{
+  "components": {
+    "display-photo-grid": {
+      "id": "display-photo-grid",
+      "name": "PhotoGrid",
+      "path": "./projects/ui/src/lib/photo-grid/photo-grid.component.stories.ts",
+      "stories": {
+        "display-photo-grid--many-photos": {
+          "id": "display-photo-grid--many-photos",
+          "name": "Many Photos",
+          "snippet": "import { Component } from '@angular/core';\nimport { PhotoGrid } from './photo-grid.component';\nimport { PhotoCard } from '../photo-card/photo-card.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [PhotoGrid, PhotoCard],\n  template: `\n    <lv-photo-grid [minColumnWidth]=\"minColumnWidth\">\n      @for (photo of photos; track photo.id) {\n      <lv-photo-card\n        [src]=\"photo.id\"\n        [alt]=\"photo.alt\"\n        [caption]=\"photo.caption\"\n        [meta]=\"photo.meta\"\n      />\n      }\n    </lv-photo-grid>`,\n})\nexport class DemoComponent {\n  minColumnWidth = '220px';\n}",
+          "warning": "Incomplete snippet: `photos` could not be provided, since the story declares no such arg.\nIncomplete snippet: `count` could not be bound, since PhotoGrid declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { PhotoGrid } from './photo-grid.component';\nimport { PhotoCard } from '../photo-card/photo-card.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [PhotoGrid, PhotoCard],\n  template: `\n    <lv-photo-grid [minColumnWidth]=\"minColumnWidth\">\n      @for (photo of photos; track photo.id) {\n      <lv-photo-card\n        [src]=\"photo.id\"\n        [alt]=\"photo.alt\"\n        [caption]=\"photo.caption\"\n        [meta]=\"photo.meta\"\n      />\n      }\n    </lv-photo-grid>`,\n})\nexport class DemoComponent {\n  minColumnWidth = ",
+            {
+              "kind": "field",
+              "arg": "minColumnWidth",
+              "text": "'220px'"
+            },
+            ";\n}"
+          ],
+          "description": "Resize the window: the grid fits as many columns as it can and the photos share the width."
+        },
+        "display-photo-grid--few-photos": {
+          "id": "display-photo-grid--few-photos",
+          "name": "Few Photos",
+          "snippet": "import { Component } from '@angular/core';\nimport { PhotoGrid } from './photo-grid.component';\nimport { PhotoCard } from '../photo-card/photo-card.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [PhotoGrid, PhotoCard],\n  template: `\n    <lv-photo-grid [minColumnWidth]=\"minColumnWidth\">\n      @for (photo of photos; track photo.id) {\n      <lv-photo-card\n        [src]=\"photo.id\"\n        [alt]=\"photo.alt\"\n        [caption]=\"photo.caption\"\n        [meta]=\"photo.meta\"\n      />\n      }\n    </lv-photo-grid>`,\n})\nexport class DemoComponent {\n  minColumnWidth = '220px';\n}",
+          "warning": "Incomplete snippet: `photos` could not be provided, since the story declares no such arg.\nIncomplete snippet: `count` could not be bound, since PhotoGrid declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { PhotoGrid } from './photo-grid.component';\nimport { PhotoCard } from '../photo-card/photo-card.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [PhotoGrid, PhotoCard],\n  template: `\n    <lv-photo-grid [minColumnWidth]=\"minColumnWidth\">\n      @for (photo of photos; track photo.id) {\n      <lv-photo-card\n        [src]=\"photo.id\"\n        [alt]=\"photo.alt\"\n        [caption]=\"photo.caption\"\n        [meta]=\"photo.meta\"\n      />\n      }\n    </lv-photo-grid>`,\n})\nexport class DemoComponent {\n  minColumnWidth = ",
+            {
+              "kind": "field",
+              "arg": "minColumnWidth",
+              "text": "'220px'"
+            },
+            ";\n}"
+          ],
+          "description": "Fewer photos than columns keep their size, and the rest of the row stays empty."
+        },
+        "display-photo-grid--one-photo": {
+          "id": "display-photo-grid--one-photo",
+          "name": "One Photo",
+          "snippet": "import { Component } from '@angular/core';\nimport { PhotoGrid } from './photo-grid.component';\nimport { PhotoCard } from '../photo-card/photo-card.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [PhotoGrid, PhotoCard],\n  template: `\n    <lv-photo-grid [minColumnWidth]=\"minColumnWidth\">\n      @for (photo of photos; track photo.id) {\n      <lv-photo-card\n        [src]=\"photo.id\"\n        [alt]=\"photo.alt\"\n        [caption]=\"photo.caption\"\n        [meta]=\"photo.meta\"\n      />\n      }\n    </lv-photo-grid>`,\n})\nexport class DemoComponent {\n  minColumnWidth = '220px';\n}",
+          "warning": "Incomplete snippet: `photos` could not be provided, since the story declares no such arg.\nIncomplete snippet: `count` could not be bound, since PhotoGrid declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { PhotoGrid } from './photo-grid.component';\nimport { PhotoCard } from '../photo-card/photo-card.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [PhotoGrid, PhotoCard],\n  template: `\n    <lv-photo-grid [minColumnWidth]=\"minColumnWidth\">\n      @for (photo of photos; track photo.id) {\n      <lv-photo-card\n        [src]=\"photo.id\"\n        [alt]=\"photo.alt\"\n        [caption]=\"photo.caption\"\n        [meta]=\"photo.meta\"\n      />\n      }\n    </lv-photo-grid>`,\n})\nexport class DemoComponent {\n  minColumnWidth = ",
+            {
+              "kind": "field",
+              "arg": "minColumnWidth",
+              "text": "'220px'"
+            },
+            ";\n}"
+          ]
+        },
+        "display-photo-grid--narrow-columns": {
+          "id": "display-photo-grid--narrow-columns",
+          "name": "Narrow Columns",
+          "snippet": "import { Component } from '@angular/core';\nimport { PhotoGrid } from './photo-grid.component';\nimport { PhotoCard } from '../photo-card/photo-card.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [PhotoGrid, PhotoCard],\n  template: `\n    <lv-photo-grid [minColumnWidth]=\"minColumnWidth\">\n      @for (photo of photos; track photo.id) {\n      <lv-photo-card\n        [src]=\"photo.id\"\n        [alt]=\"photo.alt\"\n        [caption]=\"photo.caption\"\n        [meta]=\"photo.meta\"\n      />\n      }\n    </lv-photo-grid>`,\n})\nexport class DemoComponent {\n  minColumnWidth = '130px';\n}",
+          "warning": "Incomplete snippet: `photos` could not be provided, since the story declares no such arg.\nIncomplete snippet: `count` could not be bound, since PhotoGrid declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { PhotoGrid } from './photo-grid.component';\nimport { PhotoCard } from '../photo-card/photo-card.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [PhotoGrid, PhotoCard],\n  template: `\n    <lv-photo-grid [minColumnWidth]=\"minColumnWidth\">\n      @for (photo of photos; track photo.id) {\n      <lv-photo-card\n        [src]=\"photo.id\"\n        [alt]=\"photo.alt\"\n        [caption]=\"photo.caption\"\n        [meta]=\"photo.meta\"\n      />\n      }\n    </lv-photo-grid>`,\n})\nexport class DemoComponent {\n  minColumnWidth = ",
+            {
+              "kind": "field",
+              "arg": "minColumnWidth",
+              "text": "'130px'"
+            },
+            ";\n}"
+          ],
+          "description": "Narrower columns, for smaller photos and more of them in a row."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

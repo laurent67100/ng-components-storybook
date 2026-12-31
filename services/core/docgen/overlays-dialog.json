@@ -1,0 +1,190 @@
+{
+  "components": {
+    "overlays-dialog": {
+      "id": "overlays-dialog",
+      "path": "./projects/ui/overlays/src/dialog/dialog.component.stories.ts",
+      "name": "LvDialog",
+      "description": "A **Dialog**: a window over the page, which can't be used or scrolled until it is closed. It is\nopen as long as it is in the page: place it in an `@if`, and end that when `closed` says that the\nuser closed it. It is the browser's own `<dialog>`, so nothing on the page can cover it.\n\nOn opening, the focus goes to the element marked `autofocus`, else to the first field, else to\nthe close button. On closing, it returns to where it was, or, if that is gone, to a dialog still\nopen below. A click outside does nothing.\n\nBack closes the topmost dialog and stays on the page, on a phone and on a computer. For that, a dialog\nadds a step to the browser's history while it is open, at the same address. Angular's router ignores it.\nWith its `onSameUrlNavigation` set to `'reload'`, it navigates to that address in Chrome and Edge when a\ndialog closes.\n\nThe name of its close button is the **Library text** `close` ({@link provideLvOverlayTexts}).\n\nIts title and its buttons stay in place while a long content scrolls. It comes in with a light\nspring, or slides up where it fills a phone's screen, and leaves faster. It doesn't move for people who\nprefer less motion. Inside a component of your own that you take out of the page, it leaves at once:\nAngular doesn't wait for it there.\n\nTokens: `--lv-text`, `--lv-text-muted`, `--lv-surface`, `--lv-surface-header`, `--lv-backdrop`,\n`--lv-border`, `--lv-accent` (focus), `--lv-radius`, `--lv-radius-card`,\n`--lv-card-padding`, `--lv-font`, `--lv-font-heading`, `--lv-font-weight-heading`,\n`--lv-shadow-hover`, `--lv-surface-opacity`, `--lv-surface-blur`, `--lv-depth`,\n`--lv-outline-width`, `--lv-shadow-offset`.\n\nIts text sizes, spacing and motion are the steps that every component shares, such as `--lv-font-size-md`.",
+      "jsDocTags": {
+        "example": [
+          "```html"
+        ],
+        "if": [
+          "(editing()) {\n<lv-dialog title=\"Edit album\" [closeable]=\"!saving()\" (closed)=\"editing.set(false)\">\n<form [lvFocusOnInvalid]=\"album\" (submit)=\"save($event)\">\n  <lv-form-field>…</lv-form-field>\n  <lv-dialog-actions>\n    <button lvButton type=\"submit\" [loading]=\"saving()\">Save</button>\n  </lv-dialog-actions>\n</form>\n</lv-dialog>\n}\n```"
+        ]
+      },
+      "argTypes": {
+        "texts": {
+          "name": "texts",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "Signal<LvOverlayTexts>"
+            },
+            "defaultValue": {}
+          }
+        },
+        "titleId": {
+          "name": "titleId",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        },
+        "closeable": {
+          "name": "closeable",
+          "description": "Whether the user can close it. Set it to `false` while something must not be interrupted, such\nas saving: Escape, Back and the close button then do nothing. On Android the browser may still\nclose it when Back is pressed again, so listen to `closed` all the same.",
+          "type": {
+            "name": "boolean"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": true
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "How wide it is at most: `sm` is 24rem, `md` 32rem and `lg` 48rem. On a phone, `md` and `lg` fill\nthe screen. `sm` stays a card there too: it is meant for a message or a question.",
+          "type": {
+            "name": "enum",
+            "value": [
+              "sm",
+              "md",
+              "lg"
+            ]
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "LvDialogSize"
+            },
+            "defaultValue": {
+              "summary": "md"
+            }
+          }
+        },
+        "title": {
+          "name": "title",
+          "description": "Its title, which also names it for screen readers.",
+          "type": {
+            "name": "string",
+            "required": true
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        },
+        "closed": {
+          "name": "closed",
+          "description": "The user closed it, with Escape, Back or its close button, or the browser did (see `closeable`): take\nit out of the page.",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "action": "closed",
+          "table": {
+            "category": "outputs",
+            "type": {
+              "summary": "void"
+            },
+            "defaultValue": {}
+          }
+        },
+        "cancel": {
+          "name": "cancel",
+          "description": "Escape, or Back on Android. The app closes the dialog, not the browser.",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "table": {
+            "category": "methods",
+            "type": {
+              "summary": "(event: Event) => void"
+            },
+            "defaultValue": {}
+          }
+        },
+        "followBrowser": {
+          "name": "followBrowser",
+          "description": "The browser has closed it by itself, refused or not: the page can be used again.",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "table": {
+            "category": "methods",
+            "type": {
+              "summary": "() => void"
+            },
+            "defaultValue": {}
+          }
+        },
+        "keepUntilClosed": {
+          "name": "keepUntilClosed",
+          "description": "Angular takes it out of the page once `animationComplete` is called.",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "table": {
+            "category": "methods",
+            "type": {
+              "summary": "(event: AnimationCallbackEvent) => void"
+            },
+            "defaultValue": {}
+          }
+        }
+      },
+      "apiDescription": "## Inputs\n\n```\nexport type LvDialogInputs = {\n  /**\n   * Whether the user can close it. Set it to `false` while something must not be interrupted, such\n   * as saving: Escape, Back and the close button then do nothing. On Android the browser may still\n   * close it when Back is pressed again, so listen to `closed` all the same.\n   *\n   * @default true\n   */\n  closeable?: boolean;\n  /**\n   * How wide it is at most: `sm` is 24rem, `md` 32rem and `lg` 48rem. On a phone, `md` and `lg` fill\n   * the screen. `sm` stays a card there too: it is meant for a message or a question.\n   *\n   * @default md\n   */\n  size?: LvDialogSize;\n  /** Its title, which also names it for screen readers. */\n  title: string;\n}\n```\n\n## Outputs\n\n```\nexport type LvDialogOutputs = {\n  /**\n   * The user closed it, with Escape, Back or its close button, or the browser did (see `closeable`): take\n   * it out of the page.\n   */\n  closed: void;\n}\n```",
+      "angularComponentMeta": {
+        "name": "LvDialog",
+        "selector": "lv-dialog",
+        "standalone": true,
+        "inputs": [
+          "closeable",
+          "size",
+          "title"
+        ],
+        "outputs": [
+          "closed"
+        ],
+        "enums": []
+      },
+      "renderer": "angular",
+      "subcomponents": {
+        "LvDialogActions": {
+          "name": "LvDialogActions",
+          "description": "The buttons of an {@link LvDialog}, in a row at its end. Place it last in the dialog, or last in\na `<form>` inside it, so that a button can submit the form. They stay at the end of the window while the\ncontent scrolls; an element around them with a `position` of its own, such as `relative`, would hold them.",
+          "jsDocTags": {
+            "example": [
+              "```html\n<lv-dialog-actions>\n  <button lvButton variant=\"secondary\" type=\"button\" (click)=\"editing.set(false)\">Cancel</button>\n  <button lvButton type=\"submit\">Save</button>\n</lv-dialog-actions>\n```"
+            ]
+          },
+          "argTypes": {},
+          "path": "./projects/ui/overlays/src/dialog/dialog-actions.component.ts",
+          "renderer": "angular"
+        }
+      }
+    }
+  }
+}

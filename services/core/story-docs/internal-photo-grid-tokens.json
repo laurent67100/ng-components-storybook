@@ -1,0 +1,18 @@
+{
+  "components": {
+    "internal-photo-grid-tokens": {
+      "id": "internal-photo-grid-tokens",
+      "name": "PhotogridTokens",
+      "path": "./projects/ui/src/lib/photo-grid/photo-grid-tokens.stories.ts",
+      "stories": {}
+    }
+  },
+  "nonManifestStories": {
+    "internal-photo-grid-tokens": {
+      "internal-photo-grid-tokens--old-and-new-names": {
+        "id": "internal-photo-grid-tokens--old-and-new-names",
+        "name": "Old And New Names"
+      }
+    }
+  }
+}

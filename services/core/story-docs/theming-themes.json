@@ -1,0 +1,16 @@
+{
+  "components": {
+    "theming-themes": {
+      "id": "theming-themes",
+      "name": "Themes",
+      "path": "./projects/ui/src/lib/theming/themes.stories.ts",
+      "stories": {
+        "theming-themes--themes": {
+          "id": "theming-themes--themes",
+          "name": "Themes"
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

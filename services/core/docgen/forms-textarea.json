@@ -1,0 +1,261 @@
+{
+  "components": {
+    "forms-textarea": {
+      "id": "forms-textarea",
+      "path": "./projects/ui/src/lib/text-area/text-area.component.stories.ts",
+      "name": "TextArea",
+      "description": "A labelled multi-line text area that integrates with Angular **signal forms** via\n{@link FormValueControl}. Bind with `[formField]`; mirrors {@link TextField} with a\nconfigurable row count. No `ControlValueAccessor`.",
+      "jsDocTags": {
+        "deprecated": [
+          "Since 0.4.0, removed in 1.0.0. Use `lv-form-field` with a native\n`<textarea lvInput>` from `@laurent67100/ng-components/forms` instead:\n`<lv-form-field><lv-label>Message</lv-label><textarea lvInput [formField]=\"form.message\"></textarea></lv-form-field>`."
+        ]
+      },
+      "argTypes": {
+        "errorText": {
+          "name": "errorText",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "Signal<string>"
+            },
+            "defaultValue": {}
+          }
+        },
+        "id": {
+          "name": "id",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "type": {
+            "name": "boolean"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": false
+            }
+          }
+        },
+        "errors": {
+          "name": "errors",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "readonly ValidationError.WithOptionalFieldTree[]"
+            },
+            "defaultValue": {
+              "summary": "[]"
+            }
+          }
+        },
+        "hint": {
+          "name": "hint",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": ""
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": ""
+            }
+          }
+        },
+        "placeholder": {
+          "name": "placeholder",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": ""
+            }
+          }
+        },
+        "required": {
+          "name": "required",
+          "type": {
+            "name": "boolean"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": false
+            }
+          }
+        },
+        "rows": {
+          "name": "rows",
+          "type": {
+            "name": "number"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": 5
+            }
+          }
+        },
+        "touched": {
+          "name": "touched",
+          "type": {
+            "name": "boolean"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": false
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": ""
+            }
+          }
+        },
+        "touch": {
+          "name": "touch",
+          "description": "Emits when focus leaves the text area, which marks the form's field touched.",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "action": "touch",
+          "table": {
+            "category": "outputs",
+            "type": {
+              "summary": "void"
+            },
+            "defaultValue": {}
+          }
+        },
+        "valueChange": {
+          "name": "valueChange",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "action": "valueChange",
+          "table": {
+            "category": "outputs",
+            "type": {
+              "summary": "(e: string) => void"
+            }
+          }
+        },
+        "describedBy": {
+          "name": "describedBy",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "table": {
+            "category": "methods",
+            "type": {
+              "summary": "() => string | null"
+            },
+            "defaultValue": {}
+          }
+        },
+        "updateValue": {
+          "name": "updateValue",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "table": {
+            "category": "methods",
+            "type": {
+              "summary": "(event: Event) => void"
+            },
+            "defaultValue": {}
+          }
+        }
+      },
+      "apiDescription": "## Inputs\n\n```\nexport type TextAreaInputs = {\n  /** @default false */\n  disabled?: boolean;\n  /** @default [] */\n  errors?: readonly ValidationError.WithOptionalFieldTree[];\n  /** @default '' */\n  hint?: string;\n  /** @default '' */\n  label?: string;\n  /** @default '' */\n  placeholder?: string;\n  /** @default false */\n  required?: boolean;\n  /** @default 5 */\n  rows?: number;\n  /** @default false */\n  touched?: boolean;\n  /** @default '' */\n  value?: string; // two-way: [(value)]\n}\n```\n\n## Outputs\n\n```\nexport type TextAreaOutputs = {\n  /** Emits when focus leaves the text area, which marks the form's field touched. */\n  touch: void;\n  valueChange: (e: string) => void;\n}\n```",
+      "angularComponentMeta": {
+        "name": "TextArea",
+        "selector": "lv-text-area",
+        "standalone": true,
+        "inputs": [
+          "disabled",
+          "errors",
+          "hint",
+          "label",
+          "placeholder",
+          "required",
+          "rows",
+          "touched",
+          "value"
+        ],
+        "outputs": [
+          "touch",
+          "valueChange"
+        ],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

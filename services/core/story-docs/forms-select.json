@@ -1,0 +1,1139 @@
+{
+  "components": {
+    "forms-select": {
+      "id": "forms-select",
+      "name": "LvSelect",
+      "path": "./projects/ui/forms/src/select/select.component.stories.ts",
+      "stories": {
+        "forms-select--empty": {
+          "id": "forms-select--empty",
+          "name": "Empty",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvSelect } from './select.component';\nimport { LvOption } from './option.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSelect, LvOption],\n  template: `\n    <lv-select\n      [value]=\"null\"\n      [required]=\"false\"\n      [disabled]=\"false\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <lv-select-story ${STORY_FORM_BINDINGS} [options]=\"options\" [label]=\"label\" [hint]=\"hint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `touched`, `errors`, `picks`, `options`, `label`, `hint`, `readOnly`, `disabledReason` could not be bound, since LvSelect declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvSelect } from './select.component';\nimport { LvOption } from './option.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSelect, LvOption],\n  template: `\n    <lv-select\n      [value]=\"",
+            {
+              "kind": "bind",
+              "arg": "value",
+              "text": "null"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "false"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "aria-describedby",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "aria-label",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "aria-labelledby",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "multi",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "readonly",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}"
+          ],
+          "description": "A click or a key opens the list; a pick closes it and focus stays on the select."
+        },
+        "forms-select--chosen": {
+          "id": "forms-select--chosen",
+          "name": "Chosen",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvSelect } from './select.component';\nimport { LvOption } from './option.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSelect, LvOption],\n  template: `\n    <lv-select\n      [value]=\"'fr'\"\n      [required]=\"false\"\n      [disabled]=\"false\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <lv-select-story ${STORY_FORM_BINDINGS} [options]=\"options\" [label]=\"label\" [hint]=\"hint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `touched`, `errors`, `picks`, `options`, `label`, `hint`, `readOnly`, `disabledReason` could not be bound, since LvSelect declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvSelect } from './select.component';\nimport { LvOption } from './option.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSelect, LvOption],\n  template: `\n    <lv-select\n      [value]=\"",
+            {
+              "kind": "bind",
+              "arg": "value",
+              "text": "'fr'"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "false"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "aria-describedby",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "aria-label",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "aria-labelledby",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "multi",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "readonly",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}"
+          ]
+        },
+        "forms-select--open": {
+          "id": "forms-select--open",
+          "name": "Open",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvSelect } from './select.component';\nimport { LvOption } from './option.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSelect, LvOption],\n  template: `\n    <lv-select\n      [value]=\"'ch'\"\n      [required]=\"false\"\n      [disabled]=\"false\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <lv-select-story ${STORY_FORM_BINDINGS} [options]=\"options\" [label]=\"label\" [hint]=\"hint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `touched`, `errors`, `picks`, `options`, `label`, `hint`, `readOnly`, `disabledReason` could not be bound, since LvSelect declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvSelect } from './select.component';\nimport { LvOption } from './option.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSelect, LvOption],\n  template: `\n    <lv-select\n      [value]=\"",
+            {
+              "kind": "bind",
+              "arg": "value",
+              "text": "'ch'"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "false"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "aria-describedby",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "aria-label",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "aria-labelledby",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "multi",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "readonly",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}"
+          ],
+          "description": "Open on the chosen option, scrolled into view."
+        },
+        "forms-select--multiple": {
+          "id": "forms-select--multiple",
+          "name": "Multiple",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvSelect } from './select.component';\nimport { LvOption } from './option.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSelect, LvOption],\n  template: `\n    <lv-select-multi-story\n      [picks]=\"picks\"\n      [needed]=\"required\"\n      [disabled]=\"disabled\"\n      [touched]=\"touched\"\n      [errors]=\"errors\"\n      [options]=\"options\"\n      [label]=\"label\"\n      [hint]=\"hint\"\n      [readOnly]=\"readOnly\"\n    />`,\n})\nexport class DemoComponent {\n  required = false;\n  disabled = false;\n  touched = false;\n  errors = [];\n  picks = ['fr', 'nz'];\n  label = 'Countries';\n  hint = '';\n  readOnly = false;\n}",
+          "warning": "Incomplete snippet: `[ ['be', 'Belgium'], ['ca', 'Canada'], ['dk', 'Denmark'], ['fr', 'France'], ['de', 'Germany'], ['ie', 'Ireland'], ['jp', 'Japan'], ['nz', 'New Zealand'], ['no', 'Norway'], ['pt', 'Portugal'], ['ch', 'Switzerland'], ].map(([value, label]) => ({ value, label }))` could not be resolved statically.\nIncomplete snippet: `disabledReason` could not be bound, since LvSelect declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvSelect } from './select.component';\nimport { LvOption } from './option.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSelect, LvOption],\n  template: `\n    <lv-select-multi-story\n      [picks]=\"picks\"\n      [needed]=\"required\"\n      [disabled]=\"disabled\"\n      [touched]=\"touched\"\n      [errors]=\"errors\"\n      [options]=\"options\"\n      [label]=\"label\"\n      [hint]=\"hint\"\n      [readOnly]=\"readOnly\"\n    />`,\n})\nexport class DemoComponent {\n  required = ",
+            {
+              "kind": "field",
+              "arg": "required",
+              "text": "false"
+            },
+            ";\n  disabled = ",
+            {
+              "kind": "field",
+              "arg": "disabled",
+              "text": "false"
+            },
+            ";\n  touched = ",
+            {
+              "kind": "field",
+              "arg": "touched",
+              "text": "false"
+            },
+            ";\n  errors = ",
+            {
+              "kind": "field",
+              "arg": "errors",
+              "text": "[]"
+            },
+            ";\n  picks = ",
+            {
+              "kind": "field",
+              "arg": "picks",
+              "text": "['fr', 'nz']"
+            },
+            ";\n  label = ",
+            {
+              "kind": "field",
+              "arg": "label",
+              "text": "'Countries'"
+            },
+            ";\n  hint = ",
+            {
+              "kind": "field",
+              "arg": "hint",
+              "text": "''"
+            },
+            ";\n  readOnly = ",
+            {
+              "kind": "field",
+              "arg": "readOnly",
+              "text": "false"
+            },
+            ";\n}"
+          ],
+          "description": "Several picks are chips, in the order picked. The list stays open while picking."
+        },
+        "forms-select--multiple-open": {
+          "id": "forms-select--multiple-open",
+          "name": "Multiple Open",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvSelect } from './select.component';\nimport { LvOption } from './option.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSelect, LvOption],\n  template: `\n    <lv-select-multi-story\n      [picks]=\"picks\"\n      [needed]=\"required\"\n      [disabled]=\"disabled\"\n      [touched]=\"touched\"\n      [errors]=\"errors\"\n      [options]=\"options\"\n      [label]=\"label\"\n      [hint]=\"hint\"\n      [readOnly]=\"readOnly\"\n    />`,\n})\nexport class DemoComponent {\n  required = false;\n  disabled = false;\n  touched = false;\n  errors = [];\n  picks = ['be', 'ca', 'fr', 'nz', 'ch'];\n  label = 'Countries';\n  hint = '';\n  readOnly = false;\n}",
+          "warning": "Incomplete snippet: `[ ['be', 'Belgium'], ['ca', 'Canada'], ['dk', 'Denmark'], ['fr', 'France'], ['de', 'Germany'], ['ie', 'Ireland'], ['jp', 'Japan'], ['nz', 'New Zealand'], ['no', 'Norway'], ['pt', 'Portugal'], ['ch', 'Switzerland'], ].map(([value, label]) => ({ value, label }))` could not be resolved statically.\nIncomplete snippet: `disabledReason` could not be bound, since LvSelect declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvSelect } from './select.component';\nimport { LvOption } from './option.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSelect, LvOption],\n  template: `\n    <lv-select-multi-story\n      [picks]=\"picks\"\n      [needed]=\"required\"\n      [disabled]=\"disabled\"\n      [touched]=\"touched\"\n      [errors]=\"errors\"\n      [options]=\"options\"\n      [label]=\"label\"\n      [hint]=\"hint\"\n      [readOnly]=\"readOnly\"\n    />`,\n})\nexport class DemoComponent {\n  required = ",
+            {
+              "kind": "field",
+              "arg": "required",
+              "text": "false"
+            },
+            ";\n  disabled = ",
+            {
+              "kind": "field",
+              "arg": "disabled",
+              "text": "false"
+            },
+            ";\n  touched = ",
+            {
+              "kind": "field",
+              "arg": "touched",
+              "text": "false"
+            },
+            ";\n  errors = ",
+            {
+              "kind": "field",
+              "arg": "errors",
+              "text": "[]"
+            },
+            ";\n  picks = ",
+            {
+              "kind": "field",
+              "arg": "picks",
+              "text": "['be', 'ca', 'fr', 'nz', 'ch']"
+            },
+            ";\n  label = ",
+            {
+              "kind": "field",
+              "arg": "label",
+              "text": "'Countries'"
+            },
+            ";\n  hint = ",
+            {
+              "kind": "field",
+              "arg": "hint",
+              "text": "''"
+            },
+            ";\n  readOnly = ",
+            {
+              "kind": "field",
+              "arg": "readOnly",
+              "text": "false"
+            },
+            ";\n}"
+          ],
+          "description": "Chips stay on one line: a count stands for those that don't fit. The list shows every pick."
+        },
+        "forms-select--multiple-many-picks": {
+          "id": "forms-select--multiple-many-picks",
+          "name": "Multiple Many Picks",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvSelect } from './select.component';\nimport { LvOption } from './option.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSelect, LvOption],\n  template: `\n    <lv-select-multi-story\n      [picks]=\"picks\"\n      [needed]=\"required\"\n      [disabled]=\"disabled\"\n      [touched]=\"touched\"\n      [errors]=\"errors\"\n      [options]=\"options\"\n      [label]=\"label\"\n      [hint]=\"hint\"\n      [readOnly]=\"readOnly\"\n    />`,\n})\nexport class DemoComponent {\n  required = false;\n  disabled = false;\n  touched = false;\n  errors = [];\n  picks = ['be', 'ca', 'fr', 'nz', 'ch', 'jp', 'pt'];\n  label = 'Countries';\n  hint = '';\n  readOnly = false;\n}",
+          "warning": "Incomplete snippet: `[ ['be', 'Belgium'], ['ca', 'Canada'], ['dk', 'Denmark'], ['fr', 'France'], ['de', 'Germany'], ['ie', 'Ireland'], ['jp', 'Japan'], ['nz', 'New Zealand'], ['no', 'Norway'], ['pt', 'Portugal'], ['ch', 'Switzerland'], ].map(([value, label]) => ({ value, label }))` could not be resolved statically.\nIncomplete snippet: `disabledReason` could not be bound, since LvSelect declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvSelect } from './select.component';\nimport { LvOption } from './option.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSelect, LvOption],\n  template: `\n    <lv-select-multi-story\n      [picks]=\"picks\"\n      [needed]=\"required\"\n      [disabled]=\"disabled\"\n      [touched]=\"touched\"\n      [errors]=\"errors\"\n      [options]=\"options\"\n      [label]=\"label\"\n      [hint]=\"hint\"\n      [readOnly]=\"readOnly\"\n    />`,\n})\nexport class DemoComponent {\n  required = ",
+            {
+              "kind": "field",
+              "arg": "required",
+              "text": "false"
+            },
+            ";\n  disabled = ",
+            {
+              "kind": "field",
+              "arg": "disabled",
+              "text": "false"
+            },
+            ";\n  touched = ",
+            {
+              "kind": "field",
+              "arg": "touched",
+              "text": "false"
+            },
+            ";\n  errors = ",
+            {
+              "kind": "field",
+              "arg": "errors",
+              "text": "[]"
+            },
+            ";\n  picks = ",
+            {
+              "kind": "field",
+              "arg": "picks",
+              "text": "['be', 'ca', 'fr', 'nz', 'ch', 'jp', 'pt']"
+            },
+            ";\n  label = ",
+            {
+              "kind": "field",
+              "arg": "label",
+              "text": "'Countries'"
+            },
+            ";\n  hint = ",
+            {
+              "kind": "field",
+              "arg": "hint",
+              "text": "''"
+            },
+            ";\n  readOnly = ",
+            {
+              "kind": "field",
+              "arg": "readOnly",
+              "text": "false"
+            },
+            ";\n}"
+          ],
+          "description": "The count follows the picks and the field's width; the field never grows."
+        },
+        "forms-select--multiple-long-text": {
+          "id": "forms-select--multiple-long-text",
+          "name": "Multiple Long Text",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvSelect } from './select.component';\nimport { LvOption } from './option.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSelect, LvOption],\n  template: `\n    <lv-select-multi-story\n      [picks]=\"picks\"\n      [needed]=\"required\"\n      [disabled]=\"disabled\"\n      [touched]=\"touched\"\n      [errors]=\"errors\"\n      [options]=\"options\"\n      [label]=\"label\"\n      [hint]=\"hint\"\n      [readOnly]=\"readOnly\"\n    />`,\n})\nexport class DemoComponent {\n  required = false;\n  disabled = false;\n  touched = false;\n  errors = [];\n  picks = ['gb', 'fr', 'nz'];\n  label = 'Countries';\n  hint = '';\n  readOnly = false;\n}",
+          "warning": "Incomplete snippet: `[ { value: 'gb', label: 'United Kingdom of Great Britain and Northern Ireland' }, ...COUNTRIES, ]` could not be resolved statically.\nIncomplete snippet: `disabledReason` could not be bound, since LvSelect declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvSelect } from './select.component';\nimport { LvOption } from './option.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSelect, LvOption],\n  template: `\n    <lv-select-multi-story\n      [picks]=\"picks\"\n      [needed]=\"required\"\n      [disabled]=\"disabled\"\n      [touched]=\"touched\"\n      [errors]=\"errors\"\n      [options]=\"options\"\n      [label]=\"label\"\n      [hint]=\"hint\"\n      [readOnly]=\"readOnly\"\n    />`,\n})\nexport class DemoComponent {\n  required = ",
+            {
+              "kind": "field",
+              "arg": "required",
+              "text": "false"
+            },
+            ";\n  disabled = ",
+            {
+              "kind": "field",
+              "arg": "disabled",
+              "text": "false"
+            },
+            ";\n  touched = ",
+            {
+              "kind": "field",
+              "arg": "touched",
+              "text": "false"
+            },
+            ";\n  errors = ",
+            {
+              "kind": "field",
+              "arg": "errors",
+              "text": "[]"
+            },
+            ";\n  picks = ",
+            {
+              "kind": "field",
+              "arg": "picks",
+              "text": "['gb', 'fr', 'nz']"
+            },
+            ";\n  label = ",
+            {
+              "kind": "field",
+              "arg": "label",
+              "text": "'Countries'"
+            },
+            ";\n  hint = ",
+            {
+              "kind": "field",
+              "arg": "hint",
+              "text": "''"
+            },
+            ";\n  readOnly = ",
+            {
+              "kind": "field",
+              "arg": "readOnly",
+              "text": "false"
+            },
+            ";\n}"
+          ],
+          "description": "A first label that is too long is shortened, beside the count."
+        },
+        "forms-select--multiple-invalid": {
+          "id": "forms-select--multiple-invalid",
+          "name": "Multiple Invalid",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvSelect } from './select.component';\nimport { LvOption } from './option.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSelect, LvOption],\n  template: `\n    <lv-select-multi-story\n      [picks]=\"picks\"\n      [needed]=\"required\"\n      [disabled]=\"disabled\"\n      [touched]=\"touched\"\n      [errors]=\"errors\"\n      [options]=\"options\"\n      [label]=\"label\"\n      [hint]=\"hint\"\n      [readOnly]=\"readOnly\"\n    />`,\n})\nexport class DemoComponent {\n  required = true;\n  disabled = false;\n  touched = true;\n  errors = [];\n  picks = [];\n  label = 'Countries';\n  hint = '';\n  readOnly = false;\n}",
+          "warning": "Incomplete snippet: `[ ['be', 'Belgium'], ['ca', 'Canada'], ['dk', 'Denmark'], ['fr', 'France'], ['de', 'Germany'], ['ie', 'Ireland'], ['jp', 'Japan'], ['nz', 'New Zealand'], ['no', 'Norway'], ['pt', 'Portugal'], ['ch', 'Switzerland'], ].map(([value, label]) => ({ value, label }))` could not be resolved statically.\nIncomplete snippet: `disabledReason` could not be bound, since LvSelect declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvSelect } from './select.component';\nimport { LvOption } from './option.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSelect, LvOption],\n  template: `\n    <lv-select-multi-story\n      [picks]=\"picks\"\n      [needed]=\"required\"\n      [disabled]=\"disabled\"\n      [touched]=\"touched\"\n      [errors]=\"errors\"\n      [options]=\"options\"\n      [label]=\"label\"\n      [hint]=\"hint\"\n      [readOnly]=\"readOnly\"\n    />`,\n})\nexport class DemoComponent {\n  required = ",
+            {
+              "kind": "field",
+              "arg": "required",
+              "text": "true"
+            },
+            ";\n  disabled = ",
+            {
+              "kind": "field",
+              "arg": "disabled",
+              "text": "false"
+            },
+            ";\n  touched = ",
+            {
+              "kind": "field",
+              "arg": "touched",
+              "text": "true"
+            },
+            ";\n  errors = ",
+            {
+              "kind": "field",
+              "arg": "errors",
+              "text": "[]"
+            },
+            ";\n  picks = ",
+            {
+              "kind": "field",
+              "arg": "picks",
+              "text": "[]"
+            },
+            ";\n  label = ",
+            {
+              "kind": "field",
+              "arg": "label",
+              "text": "'Countries'"
+            },
+            ";\n  hint = ",
+            {
+              "kind": "field",
+              "arg": "hint",
+              "text": "''"
+            },
+            ";\n  readOnly = ",
+            {
+              "kind": "field",
+              "arg": "readOnly",
+              "text": "false"
+            },
+            ";\n}"
+          ]
+        },
+        "forms-select--multiple-read-only": {
+          "id": "forms-select--multiple-read-only",
+          "name": "Multiple Read Only",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvSelect } from './select.component';\nimport { LvOption } from './option.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSelect, LvOption],\n  template: `\n    <lv-select-multi-story\n      [picks]=\"picks\"\n      [needed]=\"required\"\n      [disabled]=\"disabled\"\n      [touched]=\"touched\"\n      [errors]=\"errors\"\n      [options]=\"options\"\n      [label]=\"label\"\n      [hint]=\"hint\"\n      [readOnly]=\"readOnly\"\n    />`,\n})\nexport class DemoComponent {\n  required = false;\n  disabled = false;\n  touched = false;\n  errors = [];\n  picks = ['fr', 'nz'];\n  label = 'Countries';\n  hint = '';\n  readOnly = true;\n}",
+          "warning": "Incomplete snippet: `[ ['be', 'Belgium'], ['ca', 'Canada'], ['dk', 'Denmark'], ['fr', 'France'], ['de', 'Germany'], ['ie', 'Ireland'], ['jp', 'Japan'], ['nz', 'New Zealand'], ['no', 'Norway'], ['pt', 'Portugal'], ['ch', 'Switzerland'], ].map(([value, label]) => ({ value, label }))` could not be resolved statically.\nIncomplete snippet: `disabledReason` could not be bound, since LvSelect declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvSelect } from './select.component';\nimport { LvOption } from './option.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSelect, LvOption],\n  template: `\n    <lv-select-multi-story\n      [picks]=\"picks\"\n      [needed]=\"required\"\n      [disabled]=\"disabled\"\n      [touched]=\"touched\"\n      [errors]=\"errors\"\n      [options]=\"options\"\n      [label]=\"label\"\n      [hint]=\"hint\"\n      [readOnly]=\"readOnly\"\n    />`,\n})\nexport class DemoComponent {\n  required = ",
+            {
+              "kind": "field",
+              "arg": "required",
+              "text": "false"
+            },
+            ";\n  disabled = ",
+            {
+              "kind": "field",
+              "arg": "disabled",
+              "text": "false"
+            },
+            ";\n  touched = ",
+            {
+              "kind": "field",
+              "arg": "touched",
+              "text": "false"
+            },
+            ";\n  errors = ",
+            {
+              "kind": "field",
+              "arg": "errors",
+              "text": "[]"
+            },
+            ";\n  picks = ",
+            {
+              "kind": "field",
+              "arg": "picks",
+              "text": "['fr', 'nz']"
+            },
+            ";\n  label = ",
+            {
+              "kind": "field",
+              "arg": "label",
+              "text": "'Countries'"
+            },
+            ";\n  hint = ",
+            {
+              "kind": "field",
+              "arg": "hint",
+              "text": "''"
+            },
+            ";\n  readOnly = ",
+            {
+              "kind": "field",
+              "arg": "readOnly",
+              "text": "true"
+            },
+            ";\n}"
+          ]
+        },
+        "forms-select--multiple-disabled": {
+          "id": "forms-select--multiple-disabled",
+          "name": "Multiple Disabled",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvSelect } from './select.component';\nimport { LvOption } from './option.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSelect, LvOption],\n  template: `\n    <lv-select-multi-story\n      [picks]=\"picks\"\n      [needed]=\"required\"\n      [disabled]=\"disabled\"\n      [touched]=\"touched\"\n      [errors]=\"errors\"\n      [options]=\"options\"\n      [label]=\"label\"\n      [hint]=\"hint\"\n      [readOnly]=\"readOnly\"\n    />`,\n})\nexport class DemoComponent {\n  required = false;\n  disabled = true;\n  touched = false;\n  errors = [];\n  picks = ['fr', 'nz'];\n  label = 'Countries';\n  hint = '';\n  readOnly = false;\n}",
+          "warning": "Incomplete snippet: `[ ['be', 'Belgium'], ['ca', 'Canada'], ['dk', 'Denmark'], ['fr', 'France'], ['de', 'Germany'], ['ie', 'Ireland'], ['jp', 'Japan'], ['nz', 'New Zealand'], ['no', 'Norway'], ['pt', 'Portugal'], ['ch', 'Switzerland'], ].map(([value, label]) => ({ value, label }))` could not be resolved statically.\nIncomplete snippet: `disabledReason` could not be bound, since LvSelect declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvSelect } from './select.component';\nimport { LvOption } from './option.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSelect, LvOption],\n  template: `\n    <lv-select-multi-story\n      [picks]=\"picks\"\n      [needed]=\"required\"\n      [disabled]=\"disabled\"\n      [touched]=\"touched\"\n      [errors]=\"errors\"\n      [options]=\"options\"\n      [label]=\"label\"\n      [hint]=\"hint\"\n      [readOnly]=\"readOnly\"\n    />`,\n})\nexport class DemoComponent {\n  required = ",
+            {
+              "kind": "field",
+              "arg": "required",
+              "text": "false"
+            },
+            ";\n  disabled = ",
+            {
+              "kind": "field",
+              "arg": "disabled",
+              "text": "true"
+            },
+            ";\n  touched = ",
+            {
+              "kind": "field",
+              "arg": "touched",
+              "text": "false"
+            },
+            ";\n  errors = ",
+            {
+              "kind": "field",
+              "arg": "errors",
+              "text": "[]"
+            },
+            ";\n  picks = ",
+            {
+              "kind": "field",
+              "arg": "picks",
+              "text": "['fr', 'nz']"
+            },
+            ";\n  label = ",
+            {
+              "kind": "field",
+              "arg": "label",
+              "text": "'Countries'"
+            },
+            ";\n  hint = ",
+            {
+              "kind": "field",
+              "arg": "hint",
+              "text": "''"
+            },
+            ";\n  readOnly = ",
+            {
+              "kind": "field",
+              "arg": "readOnly",
+              "text": "false"
+            },
+            ";\n}"
+          ]
+        },
+        "forms-select--required": {
+          "id": "forms-select--required",
+          "name": "Required",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvSelect } from './select.component';\nimport { LvOption } from './option.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSelect, LvOption],\n  template: `\n    <lv-select\n      [value]=\"'fr'\"\n      [required]=\"true\"\n      [disabled]=\"false\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <lv-select-story ${STORY_FORM_BINDINGS} [options]=\"options\" [label]=\"label\" [hint]=\"hint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `touched`, `errors`, `picks`, `options`, `label`, `hint`, `readOnly`, `disabledReason` could not be bound, since LvSelect declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvSelect } from './select.component';\nimport { LvOption } from './option.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSelect, LvOption],\n  template: `\n    <lv-select\n      [value]=\"",
+            {
+              "kind": "bind",
+              "arg": "value",
+              "text": "'fr'"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "true"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "aria-describedby",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "aria-label",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "aria-labelledby",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "multi",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "readonly",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}"
+          ],
+          "description": "Required: nothing to clear it with, but another option can be chosen."
+        },
+        "forms-select--invalid": {
+          "id": "forms-select--invalid",
+          "name": "Invalid",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvSelect } from './select.component';\nimport { LvOption } from './option.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSelect, LvOption],\n  template: `\n    <lv-select\n      [value]=\"null\"\n      [required]=\"true\"\n      [disabled]=\"false\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <lv-select-story ${STORY_FORM_BINDINGS} [options]=\"options\" [label]=\"label\" [hint]=\"hint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `touched`, `errors`, `picks`, `options`, `label`, `hint`, `readOnly`, `disabledReason` could not be bound, since LvSelect declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvSelect } from './select.component';\nimport { LvOption } from './option.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSelect, LvOption],\n  template: `\n    <lv-select\n      [value]=\"",
+            {
+              "kind": "bind",
+              "arg": "value",
+              "text": "null"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "true"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "aria-describedby",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "aria-label",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "aria-labelledby",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "multi",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "readonly",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}"
+          ],
+          "description": "Leaving it empty shows the error; opening and closing it doesn't."
+        },
+        "forms-select--disabled": {
+          "id": "forms-select--disabled",
+          "name": "Disabled",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvSelect } from './select.component';\nimport { LvOption } from './option.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSelect, LvOption],\n  template: `\n    <lv-select\n      [value]=\"'fr'\"\n      [required]=\"false\"\n      [disabled]=\"false\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <lv-select-story ${STORY_FORM_BINDINGS} [options]=\"options\" [label]=\"label\" [hint]=\"hint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `touched`, `errors`, `picks`, `options`, `label`, `hint`, `readOnly`, `disabledReason` could not be bound, since LvSelect declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvSelect } from './select.component';\nimport { LvOption } from './option.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSelect, LvOption],\n  template: `\n    <lv-select\n      [value]=\"",
+            {
+              "kind": "bind",
+              "arg": "value",
+              "text": "'fr'"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "false"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "aria-describedby",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "aria-label",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "aria-labelledby",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "multi",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "readonly",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}"
+          ]
+        },
+        "forms-select--read-only": {
+          "id": "forms-select--read-only",
+          "name": "Read Only",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvSelect } from './select.component';\nimport { LvOption } from './option.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSelect, LvOption],\n  template: `\n    <lv-select\n      [value]=\"'fr'\"\n      [required]=\"false\"\n      [disabled]=\"false\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <lv-select-story ${STORY_FORM_BINDINGS} [options]=\"options\" [label]=\"label\" [hint]=\"hint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `touched`, `errors`, `picks`, `options`, `label`, `hint`, `readOnly`, `disabledReason` could not be bound, since LvSelect declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvSelect } from './select.component';\nimport { LvOption } from './option.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSelect, LvOption],\n  template: `\n    <lv-select\n      [value]=\"",
+            {
+              "kind": "bind",
+              "arg": "value",
+              "text": "'fr'"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "false"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "aria-describedby",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "aria-label",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "aria-labelledby",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "multi",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "readonly",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}"
+          ],
+          "description": "Read-only: focusable, announced as read-only, and it doesn't open."
+        },
+        "forms-select--disabled-option": {
+          "id": "forms-select--disabled-option",
+          "name": "Disabled Option",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvSelect } from './select.component';\nimport { LvOption } from './option.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSelect, LvOption],\n  template: `\n    <lv-select\n      [value]=\"null\"\n      [required]=\"false\"\n      [disabled]=\"false\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <lv-select-story ${STORY_FORM_BINDINGS} [options]=\"options\" [label]=\"label\" [hint]=\"hint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> ``, `COUNTRIES`, `COUNTRIES.map((option) => ({ ...option, disabled: option.value === 'ca' }))` could not be resolved statically.\nIncomplete snippet: `touched`, `errors`, `picks`, `options`, `label`, `hint`, `readOnly`, `disabledReason` could not be bound, since LvSelect declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvSelect } from './select.component';\nimport { LvOption } from './option.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSelect, LvOption],\n  template: `\n    <lv-select\n      [value]=\"",
+            {
+              "kind": "bind",
+              "arg": "value",
+              "text": "null"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "false"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "aria-describedby",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "aria-label",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "aria-labelledby",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "multi",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "readonly",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}"
+          ],
+          "description": "An option disabled on its own can't be picked."
+        },
+        "forms-select--no-options": {
+          "id": "forms-select--no-options",
+          "name": "No Options",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvSelect } from './select.component';\nimport { LvOption } from './option.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSelect, LvOption],\n  template: `\n    <lv-select\n      [value]=\"null\"\n      [required]=\"false\"\n      [disabled]=\"false\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <lv-select-story ${STORY_FORM_BINDINGS} [options]=\"options\" [label]=\"label\" [hint]=\"hint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `touched`, `errors`, `picks`, `options`, `label`, `hint`, `readOnly`, `disabledReason` could not be bound, since LvSelect declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvSelect } from './select.component';\nimport { LvOption } from './option.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSelect, LvOption],\n  template: `\n    <lv-select\n      [value]=\"",
+            {
+              "kind": "bind",
+              "arg": "value",
+              "text": "null"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "false"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "aria-describedby",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "aria-label",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "aria-labelledby",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "multi",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "readonly",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}"
+          ]
+        },
+        "forms-select--value-without-an-option": {
+          "id": "forms-select--value-without-an-option",
+          "name": "Value Without An Option",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvSelect } from './select.component';\nimport { LvOption } from './option.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSelect, LvOption],\n  template: `\n    <lv-select\n      [value]=\"'xx'\"\n      [required]=\"false\"\n      [disabled]=\"false\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <lv-select-story ${STORY_FORM_BINDINGS} [options]=\"options\" [label]=\"label\" [hint]=\"hint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `touched`, `errors`, `picks`, `options`, `label`, `hint`, `readOnly`, `disabledReason` could not be bound, since LvSelect declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvSelect } from './select.component';\nimport { LvOption } from './option.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSelect, LvOption],\n  template: `\n    <lv-select\n      [value]=\"",
+            {
+              "kind": "bind",
+              "arg": "value",
+              "text": "'xx'"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "false"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "aria-describedby",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "aria-label",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "aria-labelledby",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "multi",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "readonly",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}"
+          ],
+          "description": "A value whose option hasn't arrived is kept: nothing shows until it does."
+        },
+        "forms-select--long-text": {
+          "id": "forms-select--long-text",
+          "name": "Long Text",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvSelect } from './select.component';\nimport { LvOption } from './option.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSelect, LvOption],\n  template: `\n    <lv-select\n      [value]=\"'gb'\"\n      [required]=\"false\"\n      [disabled]=\"false\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <lv-select-story ${STORY_FORM_BINDINGS} [options]=\"options\" [label]=\"label\" [hint]=\"hint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> ``, `COUNTRIES`, `[ { value: 'gb', label: 'United Kingdom of Great Britain and Northern Ireland' }, ...COUNTRIES, ]` could not be resolved statically.\nIncomplete snippet: `touched`, `errors`, `picks`, `options`, `label`, `hint`, `readOnly`, `disabledReason` could not be bound, since LvSelect declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvSelect } from './select.component';\nimport { LvOption } from './option.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSelect, LvOption],\n  template: `\n    <lv-select\n      [value]=\"",
+            {
+              "kind": "bind",
+              "arg": "value",
+              "text": "'gb'"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "false"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "aria-describedby",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "aria-label",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "aria-labelledby",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "multi",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "readonly",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}"
+          ],
+          "description": "Long labels wrap, in the select and in the list."
+        },
+        "forms-select--right-to-left": {
+          "id": "forms-select--right-to-left",
+          "name": "Right To Left",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvSelect } from './select.component';\nimport { LvOption } from './option.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSelect, LvOption],\n  template: `\n    <lv-select\n      [value]=\"null\"\n      [required]=\"false\"\n      [disabled]=\"false\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: ``<div dir=\"rtl\">${multi(args).template}</div>`` could not be resolved statically.\nIncomplete snippet: `touched`, `errors`, `picks`, `options`, `label`, `hint`, `readOnly`, `disabledReason` could not be bound, since LvSelect declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvSelect } from './select.component';\nimport { LvOption } from './option.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSelect, LvOption],\n  template: `\n    <lv-select\n      [value]=\"",
+            {
+              "kind": "bind",
+              "arg": "value",
+              "text": "null"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "false"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "aria-describedby",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "aria-label",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "aria-labelledby",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "multi",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "readonly",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}"
+          ]
+        },
+        "forms-select--alone": {
+          "id": "forms-select--alone",
+          "name": "Alone",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvSelect } from './select.component';\nimport { LvOption } from './option.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSelect, LvOption],\n  template: `\n    <lv-select aria-label=\"Unit\" value=\"m\" class=\"unit\">\n      <lv-option value=\"m\" label=\"Metre\" />\n      <lv-option value=\"ft\" label=\"Foot\" />\n    </lv-select>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `touched`, `errors`, `picks`, `options`, `label`, `hint`, `readOnly`, `disabledReason` could not be bound, since LvSelect declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvSelect } from './select.component';\nimport { LvOption } from './option.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSelect, LvOption],\n  template: `\n    <lv-select aria-label=\"Unit\" value=\"m\" class=\"unit\">\n      <lv-option value=\"m\" label=\"Metre\" />\n      <lv-option value=\"ft\" label=\"Foot\" />\n    </lv-select>`,\n})\nexport class DemoComponent {}"
+          ],
+          "description": "Alone, outside a form field: named by its `aria-label`, with a box of its own."
+        },
+        "forms-select--alone-states": {
+          "id": "forms-select--alone-states",
+          "name": "Alone States",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvSelect } from './select.component';\nimport { LvOption } from './option.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSelect, LvOption],\n  template: `\n    <div class=\"states\">\n      @for (state of ['Required', 'Read-only', 'Disabled']; track state) {\n      <lv-select\n        [aria-label]=\"state\"\n        value=\"m\"\n        [required]=\"state === 'Required'\"\n        [readonly]=\"state === 'Read-only'\"\n        [disabled]=\"state === 'Disabled'\"\n      >\n        <lv-option value=\"m\" [label]=\"state\" />\n      </lv-select>\n      }\n    </div>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `touched`, `errors`, `picks`, `options`, `label`, `hint`, `readOnly`, `disabledReason` could not be bound, since LvSelect declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvSelect } from './select.component';\nimport { LvOption } from './option.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSelect, LvOption],\n  template: `\n    <div class=\"states\">\n      @for (state of ['Required', 'Read-only', 'Disabled']; track state) {\n      <lv-select\n        [aria-label]=\"state\"\n        value=\"m\"\n        [required]=\"state === 'Required'\"\n        [readonly]=\"state === 'Read-only'\"\n        [disabled]=\"state === 'Disabled'\"\n      >\n        <lv-option value=\"m\" [label]=\"state\" />\n      </lv-select>\n      }\n    </div>`,\n})\nexport class DemoComponent {}"
+          ],
+          "description": "Alone, it draws each state on its own box."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

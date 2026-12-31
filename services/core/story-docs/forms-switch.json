@@ -1,0 +1,147 @@
+{
+  "components": {
+    "forms-switch": {
+      "id": "forms-switch",
+      "name": "LvSwitch",
+      "path": "./projects/ui/forms/src/switch/switch.component.stories.ts",
+      "stories": {
+        "forms-switch--off": {
+          "id": "forms-switch--off",
+          "name": "Off",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvSwitch } from './switch.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSwitch],\n  template: `<lv-switch />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <lv-switch-story ${STORY_FORM_BINDINGS} [label]=\"label\" [fieldLabel]=\"fieldLabel\" [hint]=\"hint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `label`, `fieldLabel`, `hint`, `readOnly`, `disabledReason` could not be bound, since LvSwitch declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvSwitch } from './switch.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSwitch],\n  template: `<lv-switch />`,\n})\nexport class DemoComponent {}"
+          ],
+          "description": "A click on the box or the text toggles it, and so does Space; the value is a boolean."
+        },
+        "forms-switch--on": {
+          "id": "forms-switch--on",
+          "name": "On",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvSwitch } from './switch.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSwitch],\n  template: `<lv-switch />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <lv-switch-story ${STORY_FORM_BINDINGS} [label]=\"label\" [fieldLabel]=\"fieldLabel\" [hint]=\"hint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `label`, `fieldLabel`, `hint`, `readOnly`, `disabledReason` could not be bound, since LvSwitch declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvSwitch } from './switch.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSwitch],\n  template: `<lv-switch />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "forms-switch--in-a-named-group": {
+          "id": "forms-switch--in-a-named-group",
+          "name": "In A Named Group",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvSwitch } from './switch.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSwitch],\n  template: `<lv-switch />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <lv-switch-story ${STORY_FORM_BINDINGS} [label]=\"label\" [fieldLabel]=\"fieldLabel\" [hint]=\"hint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `label`, `fieldLabel`, `hint`, `readOnly`, `disabledReason` could not be bound, since LvSwitch declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvSwitch } from './switch.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSwitch],\n  template: `<lv-switch />`,\n})\nexport class DemoComponent {}"
+          ],
+          "description": "With its own text and an `lv-label`, the field is a group named by the `lv-label`."
+        },
+        "forms-switch--labelled-by-the-field": {
+          "id": "forms-switch--labelled-by-the-field",
+          "name": "Labelled By The Field",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvSwitch } from './switch.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSwitch],\n  template: `<lv-switch />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <lv-switch-story ${STORY_FORM_BINDINGS} [label]=\"label\" [fieldLabel]=\"fieldLabel\" [hint]=\"hint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `label`, `fieldLabel`, `hint`, `readOnly`, `disabledReason` could not be bound, since LvSwitch declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvSwitch } from './switch.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSwitch],\n  template: `<lv-switch />`,\n})\nexport class DemoComponent {}"
+          ],
+          "description": "Without its own text, the `lv-label` names the control, and a click on it toggles."
+        },
+        "forms-switch--required": {
+          "id": "forms-switch--required",
+          "name": "Required",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvSwitch } from './switch.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSwitch],\n  template: `<lv-switch />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <lv-switch-story ${STORY_FORM_BINDINGS} [label]=\"label\" [fieldLabel]=\"fieldLabel\" [hint]=\"hint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `label`, `fieldLabel`, `hint`, `readOnly`, `disabledReason` could not be bound, since LvSwitch declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvSwitch } from './switch.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSwitch],\n  template: `<lv-switch />`,\n})\nexport class DemoComponent {}"
+          ],
+          "description": "The marker is visible; screen readers hear \"required\" from the input itself."
+        },
+        "forms-switch--invalid": {
+          "id": "forms-switch--invalid",
+          "name": "Invalid",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvSwitch } from './switch.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSwitch],\n  template: `<lv-switch />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <lv-switch-story ${STORY_FORM_BINDINGS} [label]=\"label\" [fieldLabel]=\"fieldLabel\" [hint]=\"hint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `label`, `fieldLabel`, `hint`, `readOnly`, `disabledReason` could not be bound, since LvSwitch declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvSwitch } from './switch.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSwitch],\n  template: `<lv-switch />`,\n})\nexport class DemoComponent {}"
+          ],
+          "description": "Required means on: leaving it off shows the error."
+        },
+        "forms-switch--disabled": {
+          "id": "forms-switch--disabled",
+          "name": "Disabled",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvSwitch } from './switch.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSwitch],\n  template: `<lv-switch />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <lv-switch-story ${STORY_FORM_BINDINGS} [label]=\"label\" [fieldLabel]=\"fieldLabel\" [hint]=\"hint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `label`, `fieldLabel`, `hint`, `readOnly`, `disabledReason` could not be bound, since LvSwitch declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvSwitch } from './switch.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSwitch],\n  template: `<lv-switch />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "forms-switch--disabled-off": {
+          "id": "forms-switch--disabled-off",
+          "name": "Disabled Off",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvSwitch } from './switch.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSwitch],\n  template: `<lv-switch />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <lv-switch-story ${STORY_FORM_BINDINGS} [label]=\"label\" [fieldLabel]=\"fieldLabel\" [hint]=\"hint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `label`, `fieldLabel`, `hint`, `readOnly`, `disabledReason` could not be bound, since LvSwitch declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvSwitch } from './switch.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSwitch],\n  template: `<lv-switch />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "forms-switch--on-invalid": {
+          "id": "forms-switch--on-invalid",
+          "name": "On Invalid",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvSwitch } from './switch.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSwitch],\n  template: `<lv-switch />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <lv-switch-story ${STORY_FORM_BINDINGS} [label]=\"label\" [fieldLabel]=\"fieldLabel\" [hint]=\"hint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `label`, `fieldLabel`, `hint`, `readOnly`, `disabledReason` could not be bound, since LvSwitch declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvSwitch } from './switch.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSwitch],\n  template: `<lv-switch />`,\n})\nexport class DemoComponent {}"
+          ],
+          "description": "An error on a switch that is on, as from a server."
+        },
+        "forms-switch--read-only": {
+          "id": "forms-switch--read-only",
+          "name": "Read Only",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvSwitch } from './switch.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSwitch],\n  template: `<lv-switch />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <lv-switch-story ${STORY_FORM_BINDINGS} [label]=\"label\" [fieldLabel]=\"fieldLabel\" [hint]=\"hint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `label`, `fieldLabel`, `hint`, `readOnly`, `disabledReason` could not be bound, since LvSwitch declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvSwitch } from './switch.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSwitch],\n  template: `<lv-switch />`,\n})\nexport class DemoComponent {}"
+          ],
+          "description": "Read-only refuses pointer and keyboard, which browsers don't do, and is announced."
+        },
+        "forms-switch--read-only-off": {
+          "id": "forms-switch--read-only-off",
+          "name": "Read Only Off",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvSwitch } from './switch.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSwitch],\n  template: `<lv-switch />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <lv-switch-story ${STORY_FORM_BINDINGS} [label]=\"label\" [fieldLabel]=\"fieldLabel\" [hint]=\"hint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `label`, `fieldLabel`, `hint`, `readOnly`, `disabledReason` could not be bound, since LvSwitch declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvSwitch } from './switch.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSwitch],\n  template: `<lv-switch />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "forms-switch--long-text": {
+          "id": "forms-switch--long-text",
+          "name": "Long Text",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvSwitch } from './switch.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSwitch],\n  template: `<lv-switch />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <lv-switch-story ${STORY_FORM_BINDINGS} [label]=\"label\" [fieldLabel]=\"fieldLabel\" [hint]=\"hint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `label`, `fieldLabel`, `hint`, `readOnly`, `disabledReason` could not be bound, since LvSwitch declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvSwitch } from './switch.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSwitch],\n  template: `<lv-switch />`,\n})\nexport class DemoComponent {}"
+          ],
+          "description": "Long text wraps beside the control."
+        },
+        "forms-switch--right-to-left": {
+          "id": "forms-switch--right-to-left",
+          "name": "Right To Left",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvSwitch } from './switch.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSwitch],\n  template: `<lv-switch />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <lv-switch-story ${STORY_FORM_BINDINGS} [label]=\"label\" [fieldLabel]=\"fieldLabel\" [hint]=\"hint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `label`, `fieldLabel`, `hint`, `readOnly`, `disabledReason` could not be bound, since LvSwitch declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvSwitch } from './switch.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSwitch],\n  template: `<lv-switch />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "forms-switch--alone": {
+          "id": "forms-switch--alone",
+          "name": "Alone",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvSwitch } from './switch.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSwitch],\n  template: `<lv-switch-alone-story />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `label`, `fieldLabel`, `hint`, `readOnly`, `disabledReason` could not be bound, since LvSwitch declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvSwitch } from './switch.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSwitch],\n  template: `<lv-switch-alone-story />`,\n})\nexport class DemoComponent {}"
+          ],
+          "description": "Alone, outside a form field, named by its `aria-label`."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

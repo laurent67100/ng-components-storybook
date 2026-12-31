@@ -1,0 +1,46 @@
+{
+  "components": {
+    "theming-feels": {
+      "id": "theming-feels",
+      "name": "Feels",
+      "path": "./projects/ui/src/lib/theming/feels.stories.ts",
+      "stories": {
+        "theming-feels--feels": {
+          "id": "theming-feels--feels",
+          "name": "Feels"
+        },
+        "theming-feels--glass-over-pictures": {
+          "id": "theming-feels--glass-over-pictures",
+          "name": "Glass Over Pictures",
+          "description": "Glass is made for a page that isn't plain: cards, photo cards and popups let what is behind them\nthrough, blurred. Fields, tags and filled buttons keep their own. The text on a card takes more of\nthe text colour, so it stays readable over any picture.\n\nThis story always shows Glass, so the toolbar's **Feel** changes only the page around it. To compare the\nfeels, open **Theming/Overview**."
+        },
+        "theming-feels--plush-states": {
+          "id": "theming-feels--plush-states",
+          "name": "Plush States",
+          "description": "In Plush, what you press looks like a pillow, and what you fill in is pressed into the page. The\nlights and shades take the colours of the theme. What can't be used, or not changed, is flat.\n\nThis story always shows Plush, so the toolbar's **Feel** changes only the page around it. To compare the\nfeels, open **Theming/Overview**."
+        },
+        "theming-feels--bold-states": {
+          "id": "theming-feels--bold-states",
+          "name": "Bold States",
+          "description": "In Bold, buttons, cards and fields have a line of 2 pixels in the colour of the text, or red for an error. What\nstands on the page casts a hard shadow: cards, lists and buttons. A button that you press goes down onto\nthe page. One that can't be used has no shadow.\n\nThis story always shows Bold, so the toolbar's **Feel** changes only the page around it. To compare the\nfeels, open **Theming/Overview**."
+        },
+        "theming-feels--editorial-states": {
+          "id": "theming-feels--editorial-states",
+          "name": "Editorial States",
+          "description": "In Editorial, lines and space do the work of corners and shadows. A card has a rule on top and no sides, and a field is\na tint with a line below: thicker under the pointer and for an error, dashed and without the tint when it can only be\nread. A list that opens has a second line around it.\n\nThis story always shows Editorial, so the toolbar's **Feel** changes only the page around it. To compare the\nfeels, open **Theming/Overview**."
+        },
+        "theming-feels--lumen-light": {
+          "id": "theming-feels--lumen-light",
+          "name": "Lumen Light",
+          "description": "Lumen is quiet until you reach for something. Point at the main button, the one with an action at its end, or the card that\ncan be clicked: a band of soft light passes through it. In a field the light comes in from the right and stays still while\nyou type. A plain secondary button has none.\n\nThe light takes its colours from the theme. For people who ask for less motion it is there, but still.\n\nThis story always shows Lumen, so the toolbar's **Feel** changes only the page around it. To compare the\nfeels, open **Theming/Overview**."
+        },
+        "theming-feels--lumen-states": {
+          "id": "theming-feels--lumen-states",
+          "name": "Lumen States",
+          "description": "In Lumen, a field that is wrong, or that can't be changed, has no light. Each state also shows without it: an error by its\nthicker, red outline, read-only by its dashed one and disabled by being pale.\n\nThis story always shows Lumen, so the toolbar's **Feel** changes only the page around it. To compare the\nfeels, open **Theming/Overview**."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

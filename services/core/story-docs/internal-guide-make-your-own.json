@@ -1,0 +1,38 @@
+{
+  "components": {
+    "internal-guide-make-your-own": {
+      "id": "internal-guide-make-your-own",
+      "name": "Guide,makeyourown",
+      "path": "./.storybook/guide/own.stories.ts",
+      "stories": {}
+    }
+  },
+  "nonManifestStories": {
+    "internal-guide-make-your-own": {
+      "internal-guide-make-your-own--own-theme": {
+        "id": "internal-guide-make-your-own--own-theme",
+        "name": "Own Theme",
+        "description": "The template's own colours, from the code the page shows."
+      },
+      "internal-guide-make-your-own--contrasts-to-check": {
+        "id": "internal-guide-make-your-own--contrasts-to-check",
+        "name": "Contrasts To Check"
+      },
+      "internal-guide-make-your-own--one-token": {
+        "id": "internal-guide-make-your-own--one-token",
+        "name": "One Token",
+        "description": "Slate, then Slate with one Token of its own."
+      },
+      "internal-guide-make-your-own--own-feel": {
+        "id": "internal-guide-make-your-own--own-feel",
+        "name": "Own Feel",
+        "description": "The template's own shapes, from the code the page shows, beside Crisp's."
+      },
+      "internal-guide-make-your-own--glass-over-a-picture": {
+        "id": "internal-guide-make-your-own--glass-over-a-picture",
+        "name": "Glass Over A Picture",
+        "description": "A card in Glass over a picture, with a link of the app's own on it."
+      }
+    }
+  }
+}

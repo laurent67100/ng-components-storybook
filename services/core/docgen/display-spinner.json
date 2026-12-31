@@ -1,0 +1,56 @@
+{
+  "components": {
+    "display-spinner": {
+      "id": "display-spinner",
+      "path": "./projects/ui/src/lib/spinner/spinner.component.stories.ts",
+      "name": "Spinner",
+      "description": "A small loading spinner in the accent colour, with a label for screen readers.",
+      "jsDocTags": {},
+      "argTypes": {
+        "label": {
+          "name": "label",
+          "description": "Accessible label announced to assistive tech.",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "Loading"
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "Diameter, as a CSS length. Left out, the Token `--lv-spinner-size` says it (`1.5rem`).",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        }
+      },
+      "apiDescription": "## Inputs\n\n```\nexport type SpinnerInputs = {\n  /**\n   * Accessible label announced to assistive tech.\n   *\n   * @default Loading\n   */\n  label?: string;\n  /** Diameter, as a CSS length. Left out, the Token `--lv-spinner-size` says it (`1.5rem`). */\n  size?: string;\n}\n```",
+      "angularComponentMeta": {
+        "name": "Spinner",
+        "selector": "lv-spinner",
+        "standalone": true,
+        "inputs": [
+          "label",
+          "size"
+        ],
+        "outputs": [],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

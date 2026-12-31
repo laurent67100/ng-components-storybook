@@ -1,0 +1,62 @@
+{
+  "components": {
+    "display-card": {
+      "id": "display-card",
+      "path": "./projects/ui/src/lib/card/card.component.stories.ts",
+      "name": "Card",
+      "description": "A generic surface container for grouping content, with optional padding and hover ring.\nHeader / body / footer are projected; use named slots for structured layouts. A heading in the\nheader looks like a title, unless the app styles it.",
+      "jsDocTags": {
+        "example": [
+          "```html\n<lv-card>\n  <h3 card-header>Title</h3>\n  <p>Body content…</p>\n</lv-card>\n```"
+        ]
+      },
+      "argTypes": {
+        "interactive": {
+          "name": "interactive",
+          "description": "Add a ring in the accent colour under the pointer (use for clickable cards).",
+          "type": {
+            "name": "boolean"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": false
+            }
+          }
+        },
+        "padded": {
+          "name": "padded",
+          "description": "Keep the internal padding. Set false for a picture that reaches the edges: marked, alone,\n`card-header` or `card-footer`, it takes the card's rounded corners.",
+          "type": {
+            "name": "boolean"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": true
+            }
+          }
+        }
+      },
+      "apiDescription": "## Inputs\n\n```\nexport type CardInputs = {\n  /**\n   * Add a ring in the accent colour under the pointer (use for clickable cards).\n   *\n   * @default false\n   */\n  interactive?: boolean;\n  /**\n   * Keep the internal padding. Set false for a picture that reaches the edges: marked, alone,\n   * `card-header` or `card-footer`, it takes the card's rounded corners.\n   *\n   * @default true\n   */\n  padded?: boolean;\n}\n```",
+      "angularComponentMeta": {
+        "name": "Card",
+        "selector": "lv-card",
+        "standalone": true,
+        "inputs": [
+          "interactive",
+          "padded"
+        ],
+        "outputs": [],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

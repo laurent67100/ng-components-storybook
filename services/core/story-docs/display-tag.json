@@ -1,0 +1,163 @@
+{
+  "components": {
+    "display-tag": {
+      "id": "display-tag",
+      "name": "Tag",
+      "path": "./projects/ui/src/lib/tag/tag.component.stories.ts",
+      "stories": {
+        "display-tag--neutral": {
+          "id": "display-tag--neutral",
+          "name": "Neutral",
+          "snippet": "import { Component } from '@angular/core';\nimport { Tag } from './tag.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Tag],\n  template: `<lv-tag [tone]=\"tone\">{{ text }}</lv-tag>`,\n})\nexport class DemoComponent {\n  tone = 'neutral';\n  text = 'Draft';\n}",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Tag } from './tag.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Tag],\n  template: `<lv-tag [tone]=\"tone\">{{ text }}</lv-tag>`,\n})\nexport class DemoComponent {\n  tone = ",
+            {
+              "kind": "field",
+              "arg": "tone",
+              "text": "'neutral'"
+            },
+            ";\n  text = ",
+            {
+              "kind": "field",
+              "arg": "text",
+              "text": "'Draft'"
+            },
+            ";\n}"
+          ]
+        },
+        "display-tag--accent": {
+          "id": "display-tag--accent",
+          "name": "Accent",
+          "snippet": "import { Component } from '@angular/core';\nimport { Tag } from './tag.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Tag],\n  template: `<lv-tag [tone]=\"tone\">{{ text }}</lv-tag>`,\n})\nexport class DemoComponent {\n  tone = 'accent';\n  text = 'Guide';\n}",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Tag } from './tag.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Tag],\n  template: `<lv-tag [tone]=\"tone\">{{ text }}</lv-tag>`,\n})\nexport class DemoComponent {\n  tone = ",
+            {
+              "kind": "field",
+              "arg": "tone",
+              "text": "'accent'"
+            },
+            ";\n  text = ",
+            {
+              "kind": "field",
+              "arg": "text",
+              "text": "'Guide'"
+            },
+            ";\n}"
+          ]
+        },
+        "display-tag--highlight": {
+          "id": "display-tag--highlight",
+          "name": "Highlight",
+          "snippet": "import { Component } from '@angular/core';\nimport { Tag } from './tag.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Tag],\n  template: `<lv-tag [tone]=\"tone\">{{ text }}</lv-tag>`,\n})\nexport class DemoComponent {\n  tone = 'highlight';\n  text = 'New';\n}",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Tag } from './tag.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Tag],\n  template: `<lv-tag [tone]=\"tone\">{{ text }}</lv-tag>`,\n})\nexport class DemoComponent {\n  tone = ",
+            {
+              "kind": "field",
+              "arg": "tone",
+              "text": "'highlight'"
+            },
+            ";\n  text = ",
+            {
+              "kind": "field",
+              "arg": "text",
+              "text": "'New'"
+            },
+            ";\n}"
+          ],
+          "description": "For something worth noticing that isn't an action. A theme without a highlight of its own, like\nthe Fallback look, shows a soft shade of its accent."
+        },
+        "display-tag--success": {
+          "id": "display-tag--success",
+          "name": "Success",
+          "snippet": "import { Component } from '@angular/core';\nimport { Tag } from './tag.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Tag],\n  template: `<lv-tag [tone]=\"tone\">{{ text }}</lv-tag>`,\n})\nexport class DemoComponent {\n  tone = 'success';\n  text = 'Published';\n}",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Tag } from './tag.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Tag],\n  template: `<lv-tag [tone]=\"tone\">{{ text }}</lv-tag>`,\n})\nexport class DemoComponent {\n  tone = ",
+            {
+              "kind": "field",
+              "arg": "tone",
+              "text": "'success'"
+            },
+            ";\n  text = ",
+            {
+              "kind": "field",
+              "arg": "text",
+              "text": "'Published'"
+            },
+            ";\n}"
+          ]
+        },
+        "display-tag--warning": {
+          "id": "display-tag--warning",
+          "name": "Warning",
+          "snippet": "import { Component } from '@angular/core';\nimport { Tag } from './tag.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Tag],\n  template: `<lv-tag [tone]=\"tone\">{{ text }}</lv-tag>`,\n})\nexport class DemoComponent {\n  tone = 'warning';\n  text = 'Expires soon';\n}",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Tag } from './tag.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Tag],\n  template: `<lv-tag [tone]=\"tone\">{{ text }}</lv-tag>`,\n})\nexport class DemoComponent {\n  tone = ",
+            {
+              "kind": "field",
+              "arg": "tone",
+              "text": "'warning'"
+            },
+            ";\n  text = ",
+            {
+              "kind": "field",
+              "arg": "text",
+              "text": "'Expires soon'"
+            },
+            ";\n}"
+          ]
+        },
+        "display-tag--danger": {
+          "id": "display-tag--danger",
+          "name": "Danger",
+          "snippet": "import { Component } from '@angular/core';\nimport { Tag } from './tag.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Tag],\n  template: `<lv-tag [tone]=\"tone\">{{ text }}</lv-tag>`,\n})\nexport class DemoComponent {\n  tone = 'danger';\n  text = 'Overdue';\n}",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Tag } from './tag.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Tag],\n  template: `<lv-tag [tone]=\"tone\">{{ text }}</lv-tag>`,\n})\nexport class DemoComponent {\n  tone = ",
+            {
+              "kind": "field",
+              "arg": "tone",
+              "text": "'danger'"
+            },
+            ";\n  text = ",
+            {
+              "kind": "field",
+              "arg": "text",
+              "text": "'Overdue'"
+            },
+            ";\n}"
+          ]
+        },
+        "display-tag--info": {
+          "id": "display-tag--info",
+          "name": "Info",
+          "snippet": "import { Component } from '@angular/core';\nimport { Tag } from './tag.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Tag],\n  template: `<lv-tag [tone]=\"tone\">{{ text }}</lv-tag>`,\n})\nexport class DemoComponent {\n  tone = 'info';\n  text = 'Beta';\n}",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Tag } from './tag.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Tag],\n  template: `<lv-tag [tone]=\"tone\">{{ text }}</lv-tag>`,\n})\nexport class DemoComponent {\n  tone = ",
+            {
+              "kind": "field",
+              "arg": "tone",
+              "text": "'info'"
+            },
+            ";\n  text = ",
+            {
+              "kind": "field",
+              "arg": "text",
+              "text": "'Beta'"
+            },
+            ";\n}"
+          ]
+        },
+        "display-tag--tones": {
+          "id": "display-tag--tones",
+          "name": "Tones",
+          "snippet": "import { Component } from '@angular/core';\nimport { Tag } from './tag.component';\nimport { Card } from '../card/card.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Tag, Card],\n  template: `\n    <div class=\"tones\">\n      @for (tone of tones; track tone) {\n      <lv-tag [tone]=\"tone\">{{ tone }}</lv-tag>\n      }\n    </div>\n    <lv-card>\n      <div class=\"tones\">\n        @for (tone of tones; track tone) {\n        <lv-tag [tone]=\"tone\">{{ tone }}</lv-tag>\n        }\n      </div>\n    </lv-card>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `tones` could not be provided, since the story declares no such arg.\nIncomplete snippet: `text` could not be bound, since Tag declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Tag } from './tag.component';\nimport { Card } from '../card/card.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Tag, Card],\n  template: `\n    <div class=\"tones\">\n      @for (tone of tones; track tone) {\n      <lv-tag [tone]=\"tone\">{{ tone }}</lv-tag>\n      }\n    </div>\n    <lv-card>\n      <div class=\"tones\">\n        @for (tone of tones; track tone) {\n        <lv-tag [tone]=\"tone\">{{ tone }}</lv-tag>\n        }\n      </div>\n    </lv-card>`,\n})\nexport class DemoComponent {}"
+          ],
+          "description": "Every tone side by side, on the page and on a card."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

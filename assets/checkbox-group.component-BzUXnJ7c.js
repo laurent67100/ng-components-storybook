@@ -1,0 +1,17 @@
+import{n as e}from"./rolldown-runtime-Cn6zMrT5.js";import{A as t,An as n,C as r,In as i,J as a,L as o,M as s,S as c,Y as l,Yt as u,en as d,et as f,j as p,rt as m,z as h}from"./angular-platform-_brtoaXa.js";import{C as g,_,g as v,h as y,i as b,m as x,r as S,v as C,x as w,y as T}from"./date-types-CsDJBoXm.js";import{n as E,t as D}from"./checkbox.component-DznGyC2J.js";import{n as O,t as k}from"./choice-group.directive-C24IoCrw.js";var A;function init_vite_plugin_angular_raw_L2hvbWUvbGF1cmVudC8uY2FjaGUvc3Rvcnlib29rLXB1Ymxpc2gvcHJvamVjdHMvdWkvZm9ybXMvc3JjL2NoZWNrYm94LWdyb3VwL2NoZWNrYm94LWdyb3VwLmNvbXBvbmVudC5odG1s(){return(init_vite_plugin_angular_raw_L2hvbWUvbGF1cmVudC8uY2FjaGUvc3Rvcnlib29rLXB1Ymxpc2gvcHJvamVjdHMvdWkvZm9ybXMvc3JjL2NoZWNrYm94LWdyb3VwL2NoZWNrYm94LWdyb3VwLmNvbXBvbmVudC5odG1s=e((()=>{A=`@for (item of items(); track item.value) {
+  <lv-checkbox
+    ><input
+      #checkbox
+      type="checkbox"
+      [checked]="value().includes(item.value)"
+      [disabled]="disabled() || !!item.disabled"
+      [attr.aria-readonly]="readonly() || null"
+      (click)="focusClicked($event)"
+      (change)="toggle(item.value, checkbox.checked)"
+    />{{ item.label }}</lv-checkbox
+  >
+}
+@if (describeRequired()) {
+  <span hidden [id]="requiredId">{{ texts.text('required') }}</span>
+}
+`})))()}var j;function init_checkbox_group_component(){return(init_checkbox_group_component=e((()=>{j=`:host{align-items:flex-start;gap:var(--lv-space-md,.5rem);flex-direction:column;display:flex}[hidden]{display:none}`})))()}var M,N;function init_checkbox_group_component$1(){return(init_checkbox_group_component$1=e((()=>{i(),init_vite_plugin_angular_raw_L2hvbWUvbGF1cmVudC8uY2FjaGUvc3Rvcnlib29rLXB1Ymxpc2gvcHJvamVjdHMvdWkvZm9ybXMvc3JjL2NoZWNrYm94LWdyb3VwL2NoZWNrYm94LWdyb3VwLmNvbXBvbmVudC5odG1s(),init_checkbox_group_component(),g(),t(),E(),O(),C(),v(),S(),M=0,N=class LvCheckboxGroup extends k{items=p.required();value=s([]);texts=b();field=u(x,{optional:!0});ariaDescriber=u(w);checkboxes=o(`checkbox`);controls=h(()=>this.checkboxes().map(({nativeElement:e})=>e));firstEnabled=h(()=>this.disabled()?void 0:this.controls()[this.items().findIndex(e=>!e.disabled)]);requiredId=`lv-checkbox-group-${M++}-required`;describeRequired=h(()=>this.required()&&!this.field?.hasLabel());changes=d(0);constructor(){super(),r(()=>{if(!this.changes())return;let e=this.items();this.controls().forEach((t,n)=>t.checked=this.value().includes(e[n].value))}),r(e=>{this.describeRequired()&&T(this.element,`aria-describedby`,this.requiredId,e)}),r(e=>{if(!this.readonly()||this.disabled())return;let t=this.items();this.controls().forEach((n,r)=>{t[r].disabled||_(this.ariaDescriber,n,this.texts.text(`readOnly`),e)})})}focus(e){this.firstEnabled()?.focus(e)}toggle(e,t){this.changes.update(e=>e+1),this.value.update(n=>t?[...n,e]:n.filter(t=>t!==e))}static ctorParameters=()=>[];static propDecorators={items:[{type:f,args:[{isSignal:!0,alias:`items`,required:!0}]}],value:[{type:f,args:[{isSignal:!0,alias:`value`,required:!1}]},{type:m,args:[`valueChange`]}],checkboxes:[{type:c,args:[`checkbox`,{isSignal:!0}]}]}},N=n([l({selector:`lv-checkbox-group`,changeDetection:a.OnPush,imports:[D],providers:[{provide:y,useFactory:()=>u(N)}],template:A,host:{class:`lv-checkbox-group`,role:`group`},styles:[j]})],N)})))()}export{init_checkbox_group_component$1 as n,N as t};

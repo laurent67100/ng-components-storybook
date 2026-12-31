@@ -1,0 +1,1655 @@
+{
+  "components": {
+    "forms-autocomplete": {
+      "id": "forms-autocomplete",
+      "name": "LvAutocomplete",
+      "path": "./projects/ui/forms/src/autocomplete/autocomplete.component.stories.ts",
+      "stories": {
+        "forms-autocomplete--closed": {
+          "id": "forms-autocomplete--closed",
+          "name": "Closed",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvAutocomplete } from './autocomplete.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvAutocomplete],\n  template: `\n    <lv-autocomplete\n      [value]=\"null\"\n      [required]=\"false\"\n      [disabled]=\"false\"\n      [options]=\"options\"\n      [search]=\"null\"\n      [minChars]=\"0\"\n      [freeText]=\"false\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  options = `Albania Algeria Andorra Angola Argentina Armenia Australia Austria Bahrain Bangladesh Belgium\n    Benin Bhutan Bolivia Botswana Brazil Bulgaria Cambodia Cameroon Canada Chad Chile China Colombia\n    Croatia Cuba Cyprus Czechia Côte_d’Ivoire Denmark Ecuador Egypt Estonia Ethiopia Finland France\n    Germany Ghana Greece Hungary Iceland India Indonesia Ireland Italy Jamaica Japan Jordan Kenya\n    Latvia Lithuania Luxembourg Malta Mexico Morocco Nepal Netherlands New_Zealand Norway Peru\n    Poland Portugal Romania Senegal Spain Sweden Switzerland Tunisia Vietnam`\n    .split(/\\s+/)\n    .map((name) => name.replace('_', ' '));\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <lv-autocomplete-story ${STORY_FORM_BINDINGS} [options]=\"options\" [search]=\"search\" [minChars]=\"minChars\" [freeText]=\"freeText\" [label]=\"label\" [hint]=\"hint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `touched`, `errors`, `label`, `hint`, `readOnly`, `disabledReason` could not be bound, since LvAutocomplete declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvAutocomplete } from './autocomplete.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvAutocomplete],\n  template: `\n    <lv-autocomplete\n      [value]=\"",
+            {
+              "kind": "bind",
+              "arg": "value",
+              "text": "null"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "false"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"\n      [options]=\"options\"\n      [search]=\"",
+            {
+              "kind": "bind",
+              "arg": "search",
+              "text": "null"
+            },
+            "\"\n      [minChars]=\"",
+            {
+              "kind": "bind",
+              "arg": "minChars",
+              "text": "0"
+            },
+            "\"\n      [freeText]=\"",
+            {
+              "kind": "bind",
+              "arg": "freeText",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "aria-describedby",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "aria-label",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "aria-labelledby",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "compareWith",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "displayWith",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "readonly",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  options = ",
+            {
+              "kind": "field",
+              "arg": "options",
+              "text": "`Albania Algeria Andorra Angola Argentina Armenia Australia Austria Bahrain Bangladesh Belgium\n    Benin Bhutan Bolivia Botswana Brazil Bulgaria Cambodia Cameroon Canada Chad Chile China Colombia\n    Croatia Cuba Cyprus Czechia Côte_d’Ivoire Denmark Ecuador Egypt Estonia Ethiopia Finland France\n    Germany Ghana Greece Hungary Iceland India Indonesia Ireland Italy Jamaica Japan Jordan Kenya\n    Latvia Lithuania Luxembourg Malta Mexico Morocco Nepal Netherlands New_Zealand Norway Peru\n    Poland Portugal Romania Senegal Spain Sweden Switzerland Tunisia Vietnam`\n    .split(/\\s+/)\n    .map((name) => name.replace('_', ' '))"
+            },
+            ";\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}"
+          ],
+          "description": "Typing filters the list, whatever the case and the accents; a pick closes it."
+        },
+        "forms-autocomplete--chosen": {
+          "id": "forms-autocomplete--chosen",
+          "name": "Chosen",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvAutocomplete } from './autocomplete.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvAutocomplete],\n  template: `\n    <lv-autocomplete\n      [value]=\"'France'\"\n      [required]=\"false\"\n      [disabled]=\"false\"\n      [options]=\"options\"\n      [search]=\"null\"\n      [minChars]=\"0\"\n      [freeText]=\"false\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  options = `Albania Algeria Andorra Angola Argentina Armenia Australia Austria Bahrain Bangladesh Belgium\n    Benin Bhutan Bolivia Botswana Brazil Bulgaria Cambodia Cameroon Canada Chad Chile China Colombia\n    Croatia Cuba Cyprus Czechia Côte_d’Ivoire Denmark Ecuador Egypt Estonia Ethiopia Finland France\n    Germany Ghana Greece Hungary Iceland India Indonesia Ireland Italy Jamaica Japan Jordan Kenya\n    Latvia Lithuania Luxembourg Malta Mexico Morocco Nepal Netherlands New_Zealand Norway Peru\n    Poland Portugal Romania Senegal Spain Sweden Switzerland Tunisia Vietnam`\n    .split(/\\s+/)\n    .map((name) => name.replace('_', ' '));\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <lv-autocomplete-story ${STORY_FORM_BINDINGS} [options]=\"options\" [search]=\"search\" [minChars]=\"minChars\" [freeText]=\"freeText\" [label]=\"label\" [hint]=\"hint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `touched`, `errors`, `label`, `hint`, `readOnly`, `disabledReason` could not be bound, since LvAutocomplete declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvAutocomplete } from './autocomplete.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvAutocomplete],\n  template: `\n    <lv-autocomplete\n      [value]=\"",
+            {
+              "kind": "bind",
+              "arg": "value",
+              "text": "'France'"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "false"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"\n      [options]=\"options\"\n      [search]=\"",
+            {
+              "kind": "bind",
+              "arg": "search",
+              "text": "null"
+            },
+            "\"\n      [minChars]=\"",
+            {
+              "kind": "bind",
+              "arg": "minChars",
+              "text": "0"
+            },
+            "\"\n      [freeText]=\"",
+            {
+              "kind": "bind",
+              "arg": "freeText",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "aria-describedby",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "aria-label",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "aria-labelledby",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "compareWith",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "displayWith",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "readonly",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  options = ",
+            {
+              "kind": "field",
+              "arg": "options",
+              "text": "`Albania Algeria Andorra Angola Argentina Armenia Australia Austria Bahrain Bangladesh Belgium\n    Benin Bhutan Bolivia Botswana Brazil Bulgaria Cambodia Cameroon Canada Chad Chile China Colombia\n    Croatia Cuba Cyprus Czechia Côte_d’Ivoire Denmark Ecuador Egypt Estonia Ethiopia Finland France\n    Germany Ghana Greece Hungary Iceland India Indonesia Ireland Italy Jamaica Japan Jordan Kenya\n    Latvia Lithuania Luxembourg Malta Mexico Morocco Nepal Netherlands New_Zealand Norway Peru\n    Poland Portugal Romania Senegal Spain Sweden Switzerland Tunisia Vietnam`\n    .split(/\\s+/)\n    .map((name) => name.replace('_', ' '))"
+            },
+            ";\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}"
+          ]
+        },
+        "forms-autocomplete--left-without-picking": {
+          "id": "forms-autocomplete--left-without-picking",
+          "name": "Left Without Picking",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvAutocomplete } from './autocomplete.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvAutocomplete],\n  template: `\n    <lv-autocomplete\n      [value]=\"'France'\"\n      [required]=\"false\"\n      [disabled]=\"false\"\n      [options]=\"options\"\n      [search]=\"null\"\n      [minChars]=\"0\"\n      [freeText]=\"false\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  options = `Albania Algeria Andorra Angola Argentina Armenia Australia Austria Bahrain Bangladesh Belgium\n    Benin Bhutan Bolivia Botswana Brazil Bulgaria Cambodia Cameroon Canada Chad Chile China Colombia\n    Croatia Cuba Cyprus Czechia Côte_d’Ivoire Denmark Ecuador Egypt Estonia Ethiopia Finland France\n    Germany Ghana Greece Hungary Iceland India Indonesia Ireland Italy Jamaica Japan Jordan Kenya\n    Latvia Lithuania Luxembourg Malta Mexico Morocco Nepal Netherlands New_Zealand Norway Peru\n    Poland Portugal Romania Senegal Spain Sweden Switzerland Tunisia Vietnam`\n    .split(/\\s+/)\n    .map((name) => name.replace('_', ' '));\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <lv-autocomplete-story ${STORY_FORM_BINDINGS} [options]=\"options\" [search]=\"search\" [minChars]=\"minChars\" [freeText]=\"freeText\" [label]=\"label\" [hint]=\"hint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `touched`, `errors`, `label`, `hint`, `readOnly`, `disabledReason` could not be bound, since LvAutocomplete declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvAutocomplete } from './autocomplete.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvAutocomplete],\n  template: `\n    <lv-autocomplete\n      [value]=\"",
+            {
+              "kind": "bind",
+              "arg": "value",
+              "text": "'France'"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "false"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"\n      [options]=\"options\"\n      [search]=\"",
+            {
+              "kind": "bind",
+              "arg": "search",
+              "text": "null"
+            },
+            "\"\n      [minChars]=\"",
+            {
+              "kind": "bind",
+              "arg": "minChars",
+              "text": "0"
+            },
+            "\"\n      [freeText]=\"",
+            {
+              "kind": "bind",
+              "arg": "freeText",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "aria-describedby",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "aria-label",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "aria-labelledby",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "compareWith",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "displayWith",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "readonly",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  options = ",
+            {
+              "kind": "field",
+              "arg": "options",
+              "text": "`Albania Algeria Andorra Angola Argentina Armenia Australia Austria Bahrain Bangladesh Belgium\n    Benin Bhutan Bolivia Botswana Brazil Bulgaria Cambodia Cameroon Canada Chad Chile China Colombia\n    Croatia Cuba Cyprus Czechia Côte_d’Ivoire Denmark Ecuador Egypt Estonia Ethiopia Finland France\n    Germany Ghana Greece Hungary Iceland India Indonesia Ireland Italy Jamaica Japan Jordan Kenya\n    Latvia Lithuania Luxembourg Malta Mexico Morocco Nepal Netherlands New_Zealand Norway Peru\n    Poland Portugal Romania Senegal Spain Sweden Switzerland Tunisia Vietnam`\n    .split(/\\s+/)\n    .map((name) => name.replace('_', ' '))"
+            },
+            ";\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}"
+          ],
+          "description": "Typed text that is not picked goes when focus leaves, and the value stays."
+        },
+        "forms-autocomplete--open": {
+          "id": "forms-autocomplete--open",
+          "name": "Open",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvAutocomplete } from './autocomplete.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvAutocomplete],\n  template: `\n    <lv-autocomplete\n      [value]=\"'Denmark'\"\n      [required]=\"false\"\n      [disabled]=\"false\"\n      [options]=\"options\"\n      [search]=\"null\"\n      [minChars]=\"0\"\n      [freeText]=\"false\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  options = `Albania Algeria Andorra Angola Argentina Armenia Australia Austria Bahrain Bangladesh Belgium\n    Benin Bhutan Bolivia Botswana Brazil Bulgaria Cambodia Cameroon Canada Chad Chile China Colombia\n    Croatia Cuba Cyprus Czechia Côte_d’Ivoire Denmark Ecuador Egypt Estonia Ethiopia Finland France\n    Germany Ghana Greece Hungary Iceland India Indonesia Ireland Italy Jamaica Japan Jordan Kenya\n    Latvia Lithuania Luxembourg Malta Mexico Morocco Nepal Netherlands New_Zealand Norway Peru\n    Poland Portugal Romania Senegal Spain Sweden Switzerland Tunisia Vietnam`\n    .split(/\\s+/)\n    .map((name) => name.replace('_', ' '));\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <lv-autocomplete-story ${STORY_FORM_BINDINGS} [options]=\"options\" [search]=\"search\" [minChars]=\"minChars\" [freeText]=\"freeText\" [label]=\"label\" [hint]=\"hint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `touched`, `errors`, `label`, `hint`, `readOnly`, `disabledReason` could not be bound, since LvAutocomplete declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvAutocomplete } from './autocomplete.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvAutocomplete],\n  template: `\n    <lv-autocomplete\n      [value]=\"",
+            {
+              "kind": "bind",
+              "arg": "value",
+              "text": "'Denmark'"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "false"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"\n      [options]=\"options\"\n      [search]=\"",
+            {
+              "kind": "bind",
+              "arg": "search",
+              "text": "null"
+            },
+            "\"\n      [minChars]=\"",
+            {
+              "kind": "bind",
+              "arg": "minChars",
+              "text": "0"
+            },
+            "\"\n      [freeText]=\"",
+            {
+              "kind": "bind",
+              "arg": "freeText",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "aria-describedby",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "aria-label",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "aria-labelledby",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "compareWith",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "displayWith",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "readonly",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  options = ",
+            {
+              "kind": "field",
+              "arg": "options",
+              "text": "`Albania Algeria Andorra Angola Argentina Armenia Australia Austria Bahrain Bangladesh Belgium\n    Benin Bhutan Bolivia Botswana Brazil Bulgaria Cambodia Cameroon Canada Chad Chile China Colombia\n    Croatia Cuba Cyprus Czechia Côte_d’Ivoire Denmark Ecuador Egypt Estonia Ethiopia Finland France\n    Germany Ghana Greece Hungary Iceland India Indonesia Ireland Italy Jamaica Japan Jordan Kenya\n    Latvia Lithuania Luxembourg Malta Mexico Morocco Nepal Netherlands New_Zealand Norway Peru\n    Poland Portugal Romania Senegal Spain Sweden Switzerland Tunisia Vietnam`\n    .split(/\\s+/)\n    .map((name) => name.replace('_', ' '))"
+            },
+            ";\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}"
+          ],
+          "description": "Open on the value: the other items are there too until something is typed."
+        },
+        "forms-autocomplete--filtered": {
+          "id": "forms-autocomplete--filtered",
+          "name": "Filtered",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvAutocomplete } from './autocomplete.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvAutocomplete],\n  template: `\n    <lv-autocomplete\n      [value]=\"null\"\n      [required]=\"false\"\n      [disabled]=\"false\"\n      [options]=\"options\"\n      [search]=\"null\"\n      [minChars]=\"0\"\n      [freeText]=\"false\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  options = `Albania Algeria Andorra Angola Argentina Armenia Australia Austria Bahrain Bangladesh Belgium\n    Benin Bhutan Bolivia Botswana Brazil Bulgaria Cambodia Cameroon Canada Chad Chile China Colombia\n    Croatia Cuba Cyprus Czechia Côte_d’Ivoire Denmark Ecuador Egypt Estonia Ethiopia Finland France\n    Germany Ghana Greece Hungary Iceland India Indonesia Ireland Italy Jamaica Japan Jordan Kenya\n    Latvia Lithuania Luxembourg Malta Mexico Morocco Nepal Netherlands New_Zealand Norway Peru\n    Poland Portugal Romania Senegal Spain Sweden Switzerland Tunisia Vietnam`\n    .split(/\\s+/)\n    .map((name) => name.replace('_', ' '));\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <lv-autocomplete-story ${STORY_FORM_BINDINGS} [options]=\"options\" [search]=\"search\" [minChars]=\"minChars\" [freeText]=\"freeText\" [label]=\"label\" [hint]=\"hint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `touched`, `errors`, `label`, `hint`, `readOnly`, `disabledReason` could not be bound, since LvAutocomplete declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvAutocomplete } from './autocomplete.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvAutocomplete],\n  template: `\n    <lv-autocomplete\n      [value]=\"",
+            {
+              "kind": "bind",
+              "arg": "value",
+              "text": "null"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "false"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"\n      [options]=\"options\"\n      [search]=\"",
+            {
+              "kind": "bind",
+              "arg": "search",
+              "text": "null"
+            },
+            "\"\n      [minChars]=\"",
+            {
+              "kind": "bind",
+              "arg": "minChars",
+              "text": "0"
+            },
+            "\"\n      [freeText]=\"",
+            {
+              "kind": "bind",
+              "arg": "freeText",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "aria-describedby",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "aria-label",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "aria-labelledby",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "compareWith",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "displayWith",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "readonly",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  options = ",
+            {
+              "kind": "field",
+              "arg": "options",
+              "text": "`Albania Algeria Andorra Angola Argentina Armenia Australia Austria Bahrain Bangladesh Belgium\n    Benin Bhutan Bolivia Botswana Brazil Bulgaria Cambodia Cameroon Canada Chad Chile China Colombia\n    Croatia Cuba Cyprus Czechia Côte_d’Ivoire Denmark Ecuador Egypt Estonia Ethiopia Finland France\n    Germany Ghana Greece Hungary Iceland India Indonesia Ireland Italy Jamaica Japan Jordan Kenya\n    Latvia Lithuania Luxembourg Malta Mexico Morocco Nepal Netherlands New_Zealand Norway Peru\n    Poland Portugal Romania Senegal Spain Sweden Switzerland Tunisia Vietnam`\n    .split(/\\s+/)\n    .map((name) => name.replace('_', ' '))"
+            },
+            ";\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}"
+          ]
+        },
+        "forms-autocomplete--more-than-50-results": {
+          "id": "forms-autocomplete--more-than-50-results",
+          "name": "More Than 50 Results",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvAutocomplete } from './autocomplete.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvAutocomplete],\n  template: `\n    <lv-autocomplete\n      [value]=\"null\"\n      [required]=\"false\"\n      [disabled]=\"false\"\n      [options]=\"options\"\n      [search]=\"null\"\n      [minChars]=\"0\"\n      [freeText]=\"false\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  options = `Albania Algeria Andorra Angola Argentina Armenia Australia Austria Bahrain Bangladesh Belgium\n    Benin Bhutan Bolivia Botswana Brazil Bulgaria Cambodia Cameroon Canada Chad Chile China Colombia\n    Croatia Cuba Cyprus Czechia Côte_d’Ivoire Denmark Ecuador Egypt Estonia Ethiopia Finland France\n    Germany Ghana Greece Hungary Iceland India Indonesia Ireland Italy Jamaica Japan Jordan Kenya\n    Latvia Lithuania Luxembourg Malta Mexico Morocco Nepal Netherlands New_Zealand Norway Peru\n    Poland Portugal Romania Senegal Spain Sweden Switzerland Tunisia Vietnam`\n    .split(/\\s+/)\n    .map((name) => name.replace('_', ' '));\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <lv-autocomplete-story ${STORY_FORM_BINDINGS} [options]=\"options\" [search]=\"search\" [minChars]=\"minChars\" [freeText]=\"freeText\" [label]=\"label\" [hint]=\"hint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `touched`, `errors`, `label`, `hint`, `readOnly`, `disabledReason` could not be bound, since LvAutocomplete declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvAutocomplete } from './autocomplete.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvAutocomplete],\n  template: `\n    <lv-autocomplete\n      [value]=\"",
+            {
+              "kind": "bind",
+              "arg": "value",
+              "text": "null"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "false"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"\n      [options]=\"options\"\n      [search]=\"",
+            {
+              "kind": "bind",
+              "arg": "search",
+              "text": "null"
+            },
+            "\"\n      [minChars]=\"",
+            {
+              "kind": "bind",
+              "arg": "minChars",
+              "text": "0"
+            },
+            "\"\n      [freeText]=\"",
+            {
+              "kind": "bind",
+              "arg": "freeText",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "aria-describedby",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "aria-label",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "aria-labelledby",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "compareWith",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "displayWith",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "readonly",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  options = ",
+            {
+              "kind": "field",
+              "arg": "options",
+              "text": "`Albania Algeria Andorra Angola Argentina Armenia Australia Austria Bahrain Bangladesh Belgium\n    Benin Bhutan Bolivia Botswana Brazil Bulgaria Cambodia Cameroon Canada Chad Chile China Colombia\n    Croatia Cuba Cyprus Czechia Côte_d’Ivoire Denmark Ecuador Egypt Estonia Ethiopia Finland France\n    Germany Ghana Greece Hungary Iceland India Indonesia Ireland Italy Jamaica Japan Jordan Kenya\n    Latvia Lithuania Luxembourg Malta Mexico Morocco Nepal Netherlands New_Zealand Norway Peru\n    Poland Portugal Romania Senegal Spain Sweden Switzerland Tunisia Vietnam`\n    .split(/\\s+/)\n    .map((name) => name.replace('_', ' '))"
+            },
+            ";\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}"
+          ],
+          "description": "Only 50 results are shown, and the list says so."
+        },
+        "forms-autocomplete--server-search": {
+          "id": "forms-autocomplete--server-search",
+          "name": "Server Search",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvAutocomplete } from './autocomplete.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvAutocomplete],\n  template: `\n    <lv-autocomplete\n      [value]=\"null\"\n      [required]=\"false\"\n      [disabled]=\"false\"\n      [options]=\"options\"\n      [search]=\"async ({ params: { text, limit } }) => {\n      await new Promise((resolve) => setTimeout(resolve, 600));\n      return COUNTRIES.filter((name) => name.toLowerCase().includes(text.toLowerCase())).slice(\n        0,\n        limit,\n      );\n    }\"\n      [minChars]=\"1\"\n      [freeText]=\"false\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  options = `Albania Algeria Andorra Angola Argentina Armenia Australia Austria Bahrain Bangladesh Belgium\n    Benin Bhutan Bolivia Botswana Brazil Bulgaria Cambodia Cameroon Canada Chad Chile China Colombia\n    Croatia Cuba Cyprus Czechia Côte_d’Ivoire Denmark Ecuador Egypt Estonia Ethiopia Finland France\n    Germany Ghana Greece Hungary Iceland India Indonesia Ireland Italy Jamaica Japan Jordan Kenya\n    Latvia Lithuania Luxembourg Malta Mexico Morocco Nepal Netherlands New_Zealand Norway Peru\n    Poland Portugal Romania Senegal Spain Sweden Switzerland Tunisia Vietnam`\n    .split(/\\s+/)\n    .map((name) => name.replace('_', ' '));\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <lv-autocomplete-story ${STORY_FORM_BINDINGS} [options]=\"options\" [search]=\"search\" [minChars]=\"minChars\" [freeText]=\"freeText\" [label]=\"label\" [hint]=\"hint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> ``, `COUNTRIES`, `async ({ params: { text, limit } }) => { await new Promise((resolve) => setTimeout(resolve, 600)); return COUNTRIES.filter((name) => name.toLowerCase().includes(text.toLowerCase())).slice( 0, limit, ); }` could not be resolved statically.\nIncomplete snippet: `touched`, `errors`, `label`, `hint`, `readOnly`, `disabledReason` could not be bound, since LvAutocomplete declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvAutocomplete } from './autocomplete.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvAutocomplete],\n  template: `\n    <lv-autocomplete\n      [value]=\"",
+            {
+              "kind": "bind",
+              "arg": "value",
+              "text": "null"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "false"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"\n      [options]=\"options\"\n      [search]=\"",
+            {
+              "kind": "bind",
+              "arg": "search",
+              "text": "async ({ params: { text, limit } }) => {\n      await new Promise((resolve) => setTimeout(resolve, 600));\n      return COUNTRIES.filter((name) => name.toLowerCase().includes(text.toLowerCase())).slice(\n        0,\n        limit,\n      );\n    }"
+            },
+            "\"\n      [minChars]=\"",
+            {
+              "kind": "bind",
+              "arg": "minChars",
+              "text": "1"
+            },
+            "\"\n      [freeText]=\"",
+            {
+              "kind": "bind",
+              "arg": "freeText",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "aria-describedby",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "aria-label",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "aria-labelledby",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "compareWith",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "displayWith",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "readonly",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  options = ",
+            {
+              "kind": "field",
+              "arg": "options",
+              "text": "`Albania Algeria Andorra Angola Argentina Armenia Australia Austria Bahrain Bangladesh Belgium\n    Benin Bhutan Bolivia Botswana Brazil Bulgaria Cambodia Cameroon Canada Chad Chile China Colombia\n    Croatia Cuba Cyprus Czechia Côte_d’Ivoire Denmark Ecuador Egypt Estonia Ethiopia Finland France\n    Germany Ghana Greece Hungary Iceland India Indonesia Ireland Italy Jamaica Japan Jordan Kenya\n    Latvia Lithuania Luxembourg Malta Mexico Morocco Nepal Netherlands New_Zealand Norway Peru\n    Poland Portugal Romania Senegal Spain Sweden Switzerland Tunisia Vietnam`\n    .split(/\\s+/)\n    .map((name) => name.replace('_', ' '))"
+            },
+            ";\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}"
+          ],
+          "description": "`[search]` asks a server once typing pauses."
+        },
+        "forms-autocomplete--loading": {
+          "id": "forms-autocomplete--loading",
+          "name": "Loading",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvAutocomplete } from './autocomplete.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvAutocomplete],\n  template: `\n    <lv-autocomplete\n      [value]=\"null\"\n      [required]=\"false\"\n      [disabled]=\"false\"\n      [options]=\"options\"\n      [search]=\"search\"\n      [minChars]=\"0\"\n      [freeText]=\"false\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  options = `Albania Algeria Andorra Angola Argentina Armenia Australia Austria Bahrain Bangladesh Belgium\n    Benin Bhutan Bolivia Botswana Brazil Bulgaria Cambodia Cameroon Canada Chad Chile China Colombia\n    Croatia Cuba Cyprus Czechia Côte_d’Ivoire Denmark Ecuador Egypt Estonia Ethiopia Finland France\n    Germany Ghana Greece Hungary Iceland India Indonesia Ireland Italy Jamaica Japan Jordan Kenya\n    Latvia Lithuania Luxembourg Malta Mexico Morocco Nepal Netherlands New_Zealand Norway Peru\n    Poland Portugal Romania Senegal Spain Sweden Switzerland Tunisia Vietnam`\n    .split(/\\s+/)\n    .map((name) => name.replace('_', ' '));\n  search = () => new Promise(() => undefined);\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <lv-autocomplete-story ${STORY_FORM_BINDINGS} [options]=\"options\" [search]=\"search\" [minChars]=\"minChars\" [freeText]=\"freeText\" [label]=\"label\" [hint]=\"hint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `touched`, `errors`, `label`, `hint`, `readOnly`, `disabledReason` could not be bound, since LvAutocomplete declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvAutocomplete } from './autocomplete.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvAutocomplete],\n  template: `\n    <lv-autocomplete\n      [value]=\"",
+            {
+              "kind": "bind",
+              "arg": "value",
+              "text": "null"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "false"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"\n      [options]=\"options\"\n      [search]=\"search\"\n      [minChars]=\"",
+            {
+              "kind": "bind",
+              "arg": "minChars",
+              "text": "0"
+            },
+            "\"\n      [freeText]=\"",
+            {
+              "kind": "bind",
+              "arg": "freeText",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "aria-describedby",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "aria-label",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "aria-labelledby",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "compareWith",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "displayWith",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "readonly",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  options = ",
+            {
+              "kind": "field",
+              "arg": "options",
+              "text": "`Albania Algeria Andorra Angola Argentina Armenia Australia Austria Bahrain Bangladesh Belgium\n    Benin Bhutan Bolivia Botswana Brazil Bulgaria Cambodia Cameroon Canada Chad Chile China Colombia\n    Croatia Cuba Cyprus Czechia Côte_d’Ivoire Denmark Ecuador Egypt Estonia Ethiopia Finland France\n    Germany Ghana Greece Hungary Iceland India Indonesia Ireland Italy Jamaica Japan Jordan Kenya\n    Latvia Lithuania Luxembourg Malta Mexico Morocco Nepal Netherlands New_Zealand Norway Peru\n    Poland Portugal Romania Senegal Spain Sweden Switzerland Tunisia Vietnam`\n    .split(/\\s+/)\n    .map((name) => name.replace('_', ' '))"
+            },
+            ";\n  search = ",
+            {
+              "kind": "field",
+              "arg": "search",
+              "text": "() => new Promise(() => undefined)"
+            },
+            ";\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}"
+          ]
+        },
+        "forms-autocomplete--no-results": {
+          "id": "forms-autocomplete--no-results",
+          "name": "No Results",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvAutocomplete } from './autocomplete.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvAutocomplete],\n  template: `\n    <lv-autocomplete\n      [value]=\"null\"\n      [required]=\"false\"\n      [disabled]=\"false\"\n      [options]=\"options\"\n      [search]=\"null\"\n      [minChars]=\"0\"\n      [freeText]=\"false\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  options = `Albania Algeria Andorra Angola Argentina Armenia Australia Austria Bahrain Bangladesh Belgium\n    Benin Bhutan Bolivia Botswana Brazil Bulgaria Cambodia Cameroon Canada Chad Chile China Colombia\n    Croatia Cuba Cyprus Czechia Côte_d’Ivoire Denmark Ecuador Egypt Estonia Ethiopia Finland France\n    Germany Ghana Greece Hungary Iceland India Indonesia Ireland Italy Jamaica Japan Jordan Kenya\n    Latvia Lithuania Luxembourg Malta Mexico Morocco Nepal Netherlands New_Zealand Norway Peru\n    Poland Portugal Romania Senegal Spain Sweden Switzerland Tunisia Vietnam`\n    .split(/\\s+/)\n    .map((name) => name.replace('_', ' '));\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <lv-autocomplete-story ${STORY_FORM_BINDINGS} [options]=\"options\" [search]=\"search\" [minChars]=\"minChars\" [freeText]=\"freeText\" [label]=\"label\" [hint]=\"hint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `touched`, `errors`, `label`, `hint`, `readOnly`, `disabledReason` could not be bound, since LvAutocomplete declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvAutocomplete } from './autocomplete.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvAutocomplete],\n  template: `\n    <lv-autocomplete\n      [value]=\"",
+            {
+              "kind": "bind",
+              "arg": "value",
+              "text": "null"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "false"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"\n      [options]=\"options\"\n      [search]=\"",
+            {
+              "kind": "bind",
+              "arg": "search",
+              "text": "null"
+            },
+            "\"\n      [minChars]=\"",
+            {
+              "kind": "bind",
+              "arg": "minChars",
+              "text": "0"
+            },
+            "\"\n      [freeText]=\"",
+            {
+              "kind": "bind",
+              "arg": "freeText",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "aria-describedby",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "aria-label",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "aria-labelledby",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "compareWith",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "displayWith",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "readonly",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  options = ",
+            {
+              "kind": "field",
+              "arg": "options",
+              "text": "`Albania Algeria Andorra Angola Argentina Armenia Australia Austria Bahrain Bangladesh Belgium\n    Benin Bhutan Bolivia Botswana Brazil Bulgaria Cambodia Cameroon Canada Chad Chile China Colombia\n    Croatia Cuba Cyprus Czechia Côte_d’Ivoire Denmark Ecuador Egypt Estonia Ethiopia Finland France\n    Germany Ghana Greece Hungary Iceland India Indonesia Ireland Italy Jamaica Japan Jordan Kenya\n    Latvia Lithuania Luxembourg Malta Mexico Morocco Nepal Netherlands New_Zealand Norway Peru\n    Poland Portugal Romania Senegal Spain Sweden Switzerland Tunisia Vietnam`\n    .split(/\\s+/)\n    .map((name) => name.replace('_', ' '))"
+            },
+            ";\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}"
+          ]
+        },
+        "forms-autocomplete--load-error": {
+          "id": "forms-autocomplete--load-error",
+          "name": "Load Error",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvAutocomplete } from './autocomplete.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvAutocomplete],\n  template: `\n    <lv-autocomplete\n      [value]=\"null\"\n      [required]=\"false\"\n      [disabled]=\"false\"\n      [options]=\"options\"\n      [search]=\"search\"\n      [minChars]=\"0\"\n      [freeText]=\"false\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  options = `Albania Algeria Andorra Angola Argentina Armenia Australia Austria Bahrain Bangladesh Belgium\n    Benin Bhutan Bolivia Botswana Brazil Bulgaria Cambodia Cameroon Canada Chad Chile China Colombia\n    Croatia Cuba Cyprus Czechia Côte_d’Ivoire Denmark Ecuador Egypt Estonia Ethiopia Finland France\n    Germany Ghana Greece Hungary Iceland India Indonesia Ireland Italy Jamaica Japan Jordan Kenya\n    Latvia Lithuania Luxembourg Malta Mexico Morocco Nepal Netherlands New_Zealand Norway Peru\n    Poland Portugal Romania Senegal Spain Sweden Switzerland Tunisia Vietnam`\n    .split(/\\s+/)\n    .map((name) => name.replace('_', ' '));\n  search = () => Promise.reject(new Error('offline'));\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <lv-autocomplete-story ${STORY_FORM_BINDINGS} [options]=\"options\" [search]=\"search\" [minChars]=\"minChars\" [freeText]=\"freeText\" [label]=\"label\" [hint]=\"hint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `touched`, `errors`, `label`, `hint`, `readOnly`, `disabledReason` could not be bound, since LvAutocomplete declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvAutocomplete } from './autocomplete.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvAutocomplete],\n  template: `\n    <lv-autocomplete\n      [value]=\"",
+            {
+              "kind": "bind",
+              "arg": "value",
+              "text": "null"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "false"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"\n      [options]=\"options\"\n      [search]=\"search\"\n      [minChars]=\"",
+            {
+              "kind": "bind",
+              "arg": "minChars",
+              "text": "0"
+            },
+            "\"\n      [freeText]=\"",
+            {
+              "kind": "bind",
+              "arg": "freeText",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "aria-describedby",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "aria-label",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "aria-labelledby",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "compareWith",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "displayWith",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "readonly",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  options = ",
+            {
+              "kind": "field",
+              "arg": "options",
+              "text": "`Albania Algeria Andorra Angola Argentina Armenia Australia Austria Bahrain Bangladesh Belgium\n    Benin Bhutan Bolivia Botswana Brazil Bulgaria Cambodia Cameroon Canada Chad Chile China Colombia\n    Croatia Cuba Cyprus Czechia Côte_d’Ivoire Denmark Ecuador Egypt Estonia Ethiopia Finland France\n    Germany Ghana Greece Hungary Iceland India Indonesia Ireland Italy Jamaica Japan Jordan Kenya\n    Latvia Lithuania Luxembourg Malta Mexico Morocco Nepal Netherlands New_Zealand Norway Peru\n    Poland Portugal Romania Senegal Spain Sweden Switzerland Tunisia Vietnam`\n    .split(/\\s+/)\n    .map((name) => name.replace('_', ' '))"
+            },
+            ";\n  search = ",
+            {
+              "kind": "field",
+              "arg": "search",
+              "text": "() => Promise.reject(new Error('offline'))"
+            },
+            ";\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}"
+          ]
+        },
+        "forms-autocomplete--type-at-least": {
+          "id": "forms-autocomplete--type-at-least",
+          "name": "Type At Least",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvAutocomplete } from './autocomplete.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvAutocomplete],\n  template: `\n    <lv-autocomplete\n      [value]=\"null\"\n      [required]=\"false\"\n      [disabled]=\"false\"\n      [options]=\"options\"\n      [search]=\"async ({ params: { text, limit } }) => {\n      await new Promise((resolve) => setTimeout(resolve, 600));\n      return COUNTRIES.filter((name) => name.toLowerCase().includes(text.toLowerCase())).slice(\n        0,\n        limit,\n      );\n    }\"\n      [minChars]=\"2\"\n      [freeText]=\"false\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  options = `Albania Algeria Andorra Angola Argentina Armenia Australia Austria Bahrain Bangladesh Belgium\n    Benin Bhutan Bolivia Botswana Brazil Bulgaria Cambodia Cameroon Canada Chad Chile China Colombia\n    Croatia Cuba Cyprus Czechia Côte_d’Ivoire Denmark Ecuador Egypt Estonia Ethiopia Finland France\n    Germany Ghana Greece Hungary Iceland India Indonesia Ireland Italy Jamaica Japan Jordan Kenya\n    Latvia Lithuania Luxembourg Malta Mexico Morocco Nepal Netherlands New_Zealand Norway Peru\n    Poland Portugal Romania Senegal Spain Sweden Switzerland Tunisia Vietnam`\n    .split(/\\s+/)\n    .map((name) => name.replace('_', ' '));\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <lv-autocomplete-story ${STORY_FORM_BINDINGS} [options]=\"options\" [search]=\"search\" [minChars]=\"minChars\" [freeText]=\"freeText\" [label]=\"label\" [hint]=\"hint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> ``, `COUNTRIES`, `async ({ params: { text, limit } }) => { await new Promise((resolve) => setTimeout(resolve, 600)); return COUNTRIES.filter((name) => name.toLowerCase().includes(text.toLowerCase())).slice( 0, limit, ); }` could not be resolved statically.\nIncomplete snippet: `touched`, `errors`, `label`, `hint`, `readOnly`, `disabledReason` could not be bound, since LvAutocomplete declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvAutocomplete } from './autocomplete.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvAutocomplete],\n  template: `\n    <lv-autocomplete\n      [value]=\"",
+            {
+              "kind": "bind",
+              "arg": "value",
+              "text": "null"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "false"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"\n      [options]=\"options\"\n      [search]=\"",
+            {
+              "kind": "bind",
+              "arg": "search",
+              "text": "async ({ params: { text, limit } }) => {\n      await new Promise((resolve) => setTimeout(resolve, 600));\n      return COUNTRIES.filter((name) => name.toLowerCase().includes(text.toLowerCase())).slice(\n        0,\n        limit,\n      );\n    }"
+            },
+            "\"\n      [minChars]=\"",
+            {
+              "kind": "bind",
+              "arg": "minChars",
+              "text": "2"
+            },
+            "\"\n      [freeText]=\"",
+            {
+              "kind": "bind",
+              "arg": "freeText",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "aria-describedby",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "aria-label",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "aria-labelledby",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "compareWith",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "displayWith",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "readonly",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  options = ",
+            {
+              "kind": "field",
+              "arg": "options",
+              "text": "`Albania Algeria Andorra Angola Argentina Armenia Australia Austria Bahrain Bangladesh Belgium\n    Benin Bhutan Bolivia Botswana Brazil Bulgaria Cambodia Cameroon Canada Chad Chile China Colombia\n    Croatia Cuba Cyprus Czechia Côte_d’Ivoire Denmark Ecuador Egypt Estonia Ethiopia Finland France\n    Germany Ghana Greece Hungary Iceland India Indonesia Ireland Italy Jamaica Japan Jordan Kenya\n    Latvia Lithuania Luxembourg Malta Mexico Morocco Nepal Netherlands New_Zealand Norway Peru\n    Poland Portugal Romania Senegal Spain Sweden Switzerland Tunisia Vietnam`\n    .split(/\\s+/)\n    .map((name) => name.replace('_', ' '))"
+            },
+            ";\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}"
+          ],
+          "description": "`minChars`: no arrow, because there is nothing to browse before typing."
+        },
+        "forms-autocomplete--free-text": {
+          "id": "forms-autocomplete--free-text",
+          "name": "Free Text",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvAutocomplete } from './autocomplete.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvAutocomplete],\n  template: `\n    <lv-autocomplete\n      [value]=\"null\"\n      [required]=\"false\"\n      [disabled]=\"false\"\n      [options]=\"options\"\n      [search]=\"null\"\n      [minChars]=\"0\"\n      [freeText]=\"true\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  options = `Albania Algeria Andorra Angola Argentina Armenia Australia Austria Bahrain Bangladesh Belgium\n    Benin Bhutan Bolivia Botswana Brazil Bulgaria Cambodia Cameroon Canada Chad Chile China Colombia\n    Croatia Cuba Cyprus Czechia Côte_d’Ivoire Denmark Ecuador Egypt Estonia Ethiopia Finland France\n    Germany Ghana Greece Hungary Iceland India Indonesia Ireland Italy Jamaica Japan Jordan Kenya\n    Latvia Lithuania Luxembourg Malta Mexico Morocco Nepal Netherlands New_Zealand Norway Peru\n    Poland Portugal Romania Senegal Spain Sweden Switzerland Tunisia Vietnam`\n    .split(/\\s+/)\n    .map((name) => name.replace('_', ' '));\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <lv-autocomplete-story ${STORY_FORM_BINDINGS} [options]=\"options\" [search]=\"search\" [minChars]=\"minChars\" [freeText]=\"freeText\" [label]=\"label\" [hint]=\"hint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `touched`, `errors`, `label`, `hint`, `readOnly`, `disabledReason` could not be bound, since LvAutocomplete declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvAutocomplete } from './autocomplete.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvAutocomplete],\n  template: `\n    <lv-autocomplete\n      [value]=\"",
+            {
+              "kind": "bind",
+              "arg": "value",
+              "text": "null"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "false"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"\n      [options]=\"options\"\n      [search]=\"",
+            {
+              "kind": "bind",
+              "arg": "search",
+              "text": "null"
+            },
+            "\"\n      [minChars]=\"",
+            {
+              "kind": "bind",
+              "arg": "minChars",
+              "text": "0"
+            },
+            "\"\n      [freeText]=\"",
+            {
+              "kind": "bind",
+              "arg": "freeText",
+              "text": "true"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "aria-describedby",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "aria-label",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "aria-labelledby",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "compareWith",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "displayWith",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "readonly",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  options = ",
+            {
+              "kind": "field",
+              "arg": "options",
+              "text": "`Albania Algeria Andorra Angola Argentina Armenia Australia Austria Bahrain Bangladesh Belgium\n    Benin Bhutan Bolivia Botswana Brazil Bulgaria Cambodia Cameroon Canada Chad Chile China Colombia\n    Croatia Cuba Cyprus Czechia Côte_d’Ivoire Denmark Ecuador Egypt Estonia Ethiopia Finland France\n    Germany Ghana Greece Hungary Iceland India Indonesia Ireland Italy Jamaica Japan Jordan Kenya\n    Latvia Lithuania Luxembourg Malta Mexico Morocco Nepal Netherlands New_Zealand Norway Peru\n    Poland Portugal Romania Senegal Spain Sweden Switzerland Tunisia Vietnam`\n    .split(/\\s+/)\n    .map((name) => name.replace('_', ' '))"
+            },
+            ";\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}"
+          ],
+          "description": "`[freeText]`: no option is current until an arrow key, so Enter and leaving keep the text."
+        },
+        "forms-autocomplete--required": {
+          "id": "forms-autocomplete--required",
+          "name": "Required",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvAutocomplete } from './autocomplete.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvAutocomplete],\n  template: `\n    <lv-autocomplete\n      [value]=\"'France'\"\n      [required]=\"true\"\n      [disabled]=\"false\"\n      [options]=\"options\"\n      [search]=\"null\"\n      [minChars]=\"0\"\n      [freeText]=\"false\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  options = `Albania Algeria Andorra Angola Argentina Armenia Australia Austria Bahrain Bangladesh Belgium\n    Benin Bhutan Bolivia Botswana Brazil Bulgaria Cambodia Cameroon Canada Chad Chile China Colombia\n    Croatia Cuba Cyprus Czechia Côte_d’Ivoire Denmark Ecuador Egypt Estonia Ethiopia Finland France\n    Germany Ghana Greece Hungary Iceland India Indonesia Ireland Italy Jamaica Japan Jordan Kenya\n    Latvia Lithuania Luxembourg Malta Mexico Morocco Nepal Netherlands New_Zealand Norway Peru\n    Poland Portugal Romania Senegal Spain Sweden Switzerland Tunisia Vietnam`\n    .split(/\\s+/)\n    .map((name) => name.replace('_', ' '));\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <lv-autocomplete-story ${STORY_FORM_BINDINGS} [options]=\"options\" [search]=\"search\" [minChars]=\"minChars\" [freeText]=\"freeText\" [label]=\"label\" [hint]=\"hint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `touched`, `errors`, `label`, `hint`, `readOnly`, `disabledReason` could not be bound, since LvAutocomplete declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvAutocomplete } from './autocomplete.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvAutocomplete],\n  template: `\n    <lv-autocomplete\n      [value]=\"",
+            {
+              "kind": "bind",
+              "arg": "value",
+              "text": "'France'"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "true"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"\n      [options]=\"options\"\n      [search]=\"",
+            {
+              "kind": "bind",
+              "arg": "search",
+              "text": "null"
+            },
+            "\"\n      [minChars]=\"",
+            {
+              "kind": "bind",
+              "arg": "minChars",
+              "text": "0"
+            },
+            "\"\n      [freeText]=\"",
+            {
+              "kind": "bind",
+              "arg": "freeText",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "aria-describedby",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "aria-label",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "aria-labelledby",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "compareWith",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "displayWith",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "readonly",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  options = ",
+            {
+              "kind": "field",
+              "arg": "options",
+              "text": "`Albania Algeria Andorra Angola Argentina Armenia Australia Austria Bahrain Bangladesh Belgium\n    Benin Bhutan Bolivia Botswana Brazil Bulgaria Cambodia Cameroon Canada Chad Chile China Colombia\n    Croatia Cuba Cyprus Czechia Côte_d’Ivoire Denmark Ecuador Egypt Estonia Ethiopia Finland France\n    Germany Ghana Greece Hungary Iceland India Indonesia Ireland Italy Jamaica Japan Jordan Kenya\n    Latvia Lithuania Luxembourg Malta Mexico Morocco Nepal Netherlands New_Zealand Norway Peru\n    Poland Portugal Romania Senegal Spain Sweden Switzerland Tunisia Vietnam`\n    .split(/\\s+/)\n    .map((name) => name.replace('_', ' '))"
+            },
+            ";\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}"
+          ],
+          "description": "Required: no clear button, but the text can be emptied."
+        },
+        "forms-autocomplete--invalid": {
+          "id": "forms-autocomplete--invalid",
+          "name": "Invalid",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvAutocomplete } from './autocomplete.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvAutocomplete],\n  template: `\n    <lv-autocomplete\n      [value]=\"null\"\n      [required]=\"true\"\n      [disabled]=\"false\"\n      [options]=\"options\"\n      [search]=\"null\"\n      [minChars]=\"0\"\n      [freeText]=\"false\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  options = `Albania Algeria Andorra Angola Argentina Armenia Australia Austria Bahrain Bangladesh Belgium\n    Benin Bhutan Bolivia Botswana Brazil Bulgaria Cambodia Cameroon Canada Chad Chile China Colombia\n    Croatia Cuba Cyprus Czechia Côte_d’Ivoire Denmark Ecuador Egypt Estonia Ethiopia Finland France\n    Germany Ghana Greece Hungary Iceland India Indonesia Ireland Italy Jamaica Japan Jordan Kenya\n    Latvia Lithuania Luxembourg Malta Mexico Morocco Nepal Netherlands New_Zealand Norway Peru\n    Poland Portugal Romania Senegal Spain Sweden Switzerland Tunisia Vietnam`\n    .split(/\\s+/)\n    .map((name) => name.replace('_', ' '));\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <lv-autocomplete-story ${STORY_FORM_BINDINGS} [options]=\"options\" [search]=\"search\" [minChars]=\"minChars\" [freeText]=\"freeText\" [label]=\"label\" [hint]=\"hint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `touched`, `errors`, `label`, `hint`, `readOnly`, `disabledReason` could not be bound, since LvAutocomplete declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvAutocomplete } from './autocomplete.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvAutocomplete],\n  template: `\n    <lv-autocomplete\n      [value]=\"",
+            {
+              "kind": "bind",
+              "arg": "value",
+              "text": "null"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "true"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"\n      [options]=\"options\"\n      [search]=\"",
+            {
+              "kind": "bind",
+              "arg": "search",
+              "text": "null"
+            },
+            "\"\n      [minChars]=\"",
+            {
+              "kind": "bind",
+              "arg": "minChars",
+              "text": "0"
+            },
+            "\"\n      [freeText]=\"",
+            {
+              "kind": "bind",
+              "arg": "freeText",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "aria-describedby",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "aria-label",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "aria-labelledby",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "compareWith",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "displayWith",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "readonly",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  options = ",
+            {
+              "kind": "field",
+              "arg": "options",
+              "text": "`Albania Algeria Andorra Angola Argentina Armenia Australia Austria Bahrain Bangladesh Belgium\n    Benin Bhutan Bolivia Botswana Brazil Bulgaria Cambodia Cameroon Canada Chad Chile China Colombia\n    Croatia Cuba Cyprus Czechia Côte_d’Ivoire Denmark Ecuador Egypt Estonia Ethiopia Finland France\n    Germany Ghana Greece Hungary Iceland India Indonesia Ireland Italy Jamaica Japan Jordan Kenya\n    Latvia Lithuania Luxembourg Malta Mexico Morocco Nepal Netherlands New_Zealand Norway Peru\n    Poland Portugal Romania Senegal Spain Sweden Switzerland Tunisia Vietnam`\n    .split(/\\s+/)\n    .map((name) => name.replace('_', ' '))"
+            },
+            ";\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}"
+          ],
+          "description": "Text that was not picked is no value: leaving shows the error."
+        },
+        "forms-autocomplete--disabled": {
+          "id": "forms-autocomplete--disabled",
+          "name": "Disabled",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvAutocomplete } from './autocomplete.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvAutocomplete],\n  template: `\n    <lv-autocomplete\n      [value]=\"'France'\"\n      [required]=\"false\"\n      [disabled]=\"false\"\n      [options]=\"options\"\n      [search]=\"null\"\n      [minChars]=\"0\"\n      [freeText]=\"false\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  options = `Albania Algeria Andorra Angola Argentina Armenia Australia Austria Bahrain Bangladesh Belgium\n    Benin Bhutan Bolivia Botswana Brazil Bulgaria Cambodia Cameroon Canada Chad Chile China Colombia\n    Croatia Cuba Cyprus Czechia Côte_d’Ivoire Denmark Ecuador Egypt Estonia Ethiopia Finland France\n    Germany Ghana Greece Hungary Iceland India Indonesia Ireland Italy Jamaica Japan Jordan Kenya\n    Latvia Lithuania Luxembourg Malta Mexico Morocco Nepal Netherlands New_Zealand Norway Peru\n    Poland Portugal Romania Senegal Spain Sweden Switzerland Tunisia Vietnam`\n    .split(/\\s+/)\n    .map((name) => name.replace('_', ' '));\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <lv-autocomplete-story ${STORY_FORM_BINDINGS} [options]=\"options\" [search]=\"search\" [minChars]=\"minChars\" [freeText]=\"freeText\" [label]=\"label\" [hint]=\"hint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `touched`, `errors`, `label`, `hint`, `readOnly`, `disabledReason` could not be bound, since LvAutocomplete declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvAutocomplete } from './autocomplete.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvAutocomplete],\n  template: `\n    <lv-autocomplete\n      [value]=\"",
+            {
+              "kind": "bind",
+              "arg": "value",
+              "text": "'France'"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "false"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"\n      [options]=\"options\"\n      [search]=\"",
+            {
+              "kind": "bind",
+              "arg": "search",
+              "text": "null"
+            },
+            "\"\n      [minChars]=\"",
+            {
+              "kind": "bind",
+              "arg": "minChars",
+              "text": "0"
+            },
+            "\"\n      [freeText]=\"",
+            {
+              "kind": "bind",
+              "arg": "freeText",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "aria-describedby",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "aria-label",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "aria-labelledby",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "compareWith",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "displayWith",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "readonly",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  options = ",
+            {
+              "kind": "field",
+              "arg": "options",
+              "text": "`Albania Algeria Andorra Angola Argentina Armenia Australia Austria Bahrain Bangladesh Belgium\n    Benin Bhutan Bolivia Botswana Brazil Bulgaria Cambodia Cameroon Canada Chad Chile China Colombia\n    Croatia Cuba Cyprus Czechia Côte_d’Ivoire Denmark Ecuador Egypt Estonia Ethiopia Finland France\n    Germany Ghana Greece Hungary Iceland India Indonesia Ireland Italy Jamaica Japan Jordan Kenya\n    Latvia Lithuania Luxembourg Malta Mexico Morocco Nepal Netherlands New_Zealand Norway Peru\n    Poland Portugal Romania Senegal Spain Sweden Switzerland Tunisia Vietnam`\n    .split(/\\s+/)\n    .map((name) => name.replace('_', ' '))"
+            },
+            ";\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}"
+          ]
+        },
+        "forms-autocomplete--read-only": {
+          "id": "forms-autocomplete--read-only",
+          "name": "Read Only",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvAutocomplete } from './autocomplete.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvAutocomplete],\n  template: `\n    <lv-autocomplete\n      [value]=\"'France'\"\n      [required]=\"false\"\n      [disabled]=\"false\"\n      [options]=\"options\"\n      [search]=\"null\"\n      [minChars]=\"0\"\n      [freeText]=\"false\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  options = `Albania Algeria Andorra Angola Argentina Armenia Australia Austria Bahrain Bangladesh Belgium\n    Benin Bhutan Bolivia Botswana Brazil Bulgaria Cambodia Cameroon Canada Chad Chile China Colombia\n    Croatia Cuba Cyprus Czechia Côte_d’Ivoire Denmark Ecuador Egypt Estonia Ethiopia Finland France\n    Germany Ghana Greece Hungary Iceland India Indonesia Ireland Italy Jamaica Japan Jordan Kenya\n    Latvia Lithuania Luxembourg Malta Mexico Morocco Nepal Netherlands New_Zealand Norway Peru\n    Poland Portugal Romania Senegal Spain Sweden Switzerland Tunisia Vietnam`\n    .split(/\\s+/)\n    .map((name) => name.replace('_', ' '));\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <lv-autocomplete-story ${STORY_FORM_BINDINGS} [options]=\"options\" [search]=\"search\" [minChars]=\"minChars\" [freeText]=\"freeText\" [label]=\"label\" [hint]=\"hint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `touched`, `errors`, `label`, `hint`, `readOnly`, `disabledReason` could not be bound, since LvAutocomplete declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvAutocomplete } from './autocomplete.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvAutocomplete],\n  template: `\n    <lv-autocomplete\n      [value]=\"",
+            {
+              "kind": "bind",
+              "arg": "value",
+              "text": "'France'"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "false"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"\n      [options]=\"options\"\n      [search]=\"",
+            {
+              "kind": "bind",
+              "arg": "search",
+              "text": "null"
+            },
+            "\"\n      [minChars]=\"",
+            {
+              "kind": "bind",
+              "arg": "minChars",
+              "text": "0"
+            },
+            "\"\n      [freeText]=\"",
+            {
+              "kind": "bind",
+              "arg": "freeText",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "aria-describedby",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "aria-label",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "aria-labelledby",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "compareWith",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "displayWith",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "readonly",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  options = ",
+            {
+              "kind": "field",
+              "arg": "options",
+              "text": "`Albania Algeria Andorra Angola Argentina Armenia Australia Austria Bahrain Bangladesh Belgium\n    Benin Bhutan Bolivia Botswana Brazil Bulgaria Cambodia Cameroon Canada Chad Chile China Colombia\n    Croatia Cuba Cyprus Czechia Côte_d’Ivoire Denmark Ecuador Egypt Estonia Ethiopia Finland France\n    Germany Ghana Greece Hungary Iceland India Indonesia Ireland Italy Jamaica Japan Jordan Kenya\n    Latvia Lithuania Luxembourg Malta Mexico Morocco Nepal Netherlands New_Zealand Norway Peru\n    Poland Portugal Romania Senegal Spain Sweden Switzerland Tunisia Vietnam`\n    .split(/\\s+/)\n    .map((name) => name.replace('_', ' '))"
+            },
+            ";\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}"
+          ],
+          "description": "Read-only: focusable, announced as read-only, and it doesn't open."
+        },
+        "forms-autocomplete--long-text": {
+          "id": "forms-autocomplete--long-text",
+          "name": "Long Text",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvAutocomplete } from './autocomplete.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvAutocomplete],\n  template: `\n    <lv-autocomplete\n      [value]=\"'United Kingdom of Great Britain and Northern Ireland'\"\n      [required]=\"false\"\n      [disabled]=\"false\"\n      [options]=\"[LONG, ...COUNTRIES.slice(0, 5)]\"\n      [search]=\"null\"\n      [minChars]=\"0\"\n      [freeText]=\"false\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <lv-autocomplete-story ${STORY_FORM_BINDINGS} [options]=\"options\" [search]=\"search\" [minChars]=\"minChars\" [freeText]=\"freeText\" [label]=\"label\" [hint]=\"hint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> ``, `LONG`, `COUNTRIES`, `[LONG, ...COUNTRIES.slice(0, 5)]` could not be resolved statically.\nIncomplete snippet: `touched`, `errors`, `label`, `hint`, `readOnly`, `disabledReason` could not be bound, since LvAutocomplete declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvAutocomplete } from './autocomplete.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvAutocomplete],\n  template: `\n    <lv-autocomplete\n      [value]=\"",
+            {
+              "kind": "bind",
+              "arg": "value",
+              "text": "'United Kingdom of Great Britain and Northern Ireland'"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "false"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"\n      [options]=\"",
+            {
+              "kind": "bind",
+              "arg": "options",
+              "text": "[LONG, ...COUNTRIES.slice(0, 5)]"
+            },
+            "\"\n      [search]=\"",
+            {
+              "kind": "bind",
+              "arg": "search",
+              "text": "null"
+            },
+            "\"\n      [minChars]=\"",
+            {
+              "kind": "bind",
+              "arg": "minChars",
+              "text": "0"
+            },
+            "\"\n      [freeText]=\"",
+            {
+              "kind": "bind",
+              "arg": "freeText",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "aria-describedby",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "aria-label",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "aria-labelledby",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "compareWith",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "displayWith",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "readonly",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}"
+          ],
+          "description": "A long value is shortened, so the field keeps its height; the list shows it whole."
+        },
+        "forms-autocomplete--phone": {
+          "id": "forms-autocomplete--phone",
+          "name": "Phone",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvAutocomplete } from './autocomplete.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvAutocomplete],\n  template: `\n    <lv-autocomplete\n      [value]=\"null\"\n      [required]=\"false\"\n      [disabled]=\"false\"\n      [options]=\"options\"\n      [search]=\"null\"\n      [minChars]=\"0\"\n      [freeText]=\"false\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  options = `Albania Algeria Andorra Angola Argentina Armenia Australia Austria Bahrain Bangladesh Belgium\n    Benin Bhutan Bolivia Botswana Brazil Bulgaria Cambodia Cameroon Canada Chad Chile China Colombia\n    Croatia Cuba Cyprus Czechia Côte_d’Ivoire Denmark Ecuador Egypt Estonia Ethiopia Finland France\n    Germany Ghana Greece Hungary Iceland India Indonesia Ireland Italy Jamaica Japan Jordan Kenya\n    Latvia Lithuania Luxembourg Malta Mexico Morocco Nepal Netherlands New_Zealand Norway Peru\n    Poland Portugal Romania Senegal Spain Sweden Switzerland Tunisia Vietnam`\n    .split(/\\s+/)\n    .map((name) => name.replace('_', ' '));\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <lv-autocomplete-story ${STORY_FORM_BINDINGS} [options]=\"options\" [search]=\"search\" [minChars]=\"minChars\" [freeText]=\"freeText\" [label]=\"label\" [hint]=\"hint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `touched`, `errors`, `label`, `hint`, `readOnly`, `disabledReason` could not be bound, since LvAutocomplete declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvAutocomplete } from './autocomplete.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvAutocomplete],\n  template: `\n    <lv-autocomplete\n      [value]=\"",
+            {
+              "kind": "bind",
+              "arg": "value",
+              "text": "null"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "false"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"\n      [options]=\"options\"\n      [search]=\"",
+            {
+              "kind": "bind",
+              "arg": "search",
+              "text": "null"
+            },
+            "\"\n      [minChars]=\"",
+            {
+              "kind": "bind",
+              "arg": "minChars",
+              "text": "0"
+            },
+            "\"\n      [freeText]=\"",
+            {
+              "kind": "bind",
+              "arg": "freeText",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "aria-describedby",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "aria-label",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "aria-labelledby",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "compareWith",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "displayWith",
+              "text": "",
+              "space": "\n      "
+            },
+            {
+              "kind": "prop",
+              "arg": "readonly",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  options = ",
+            {
+              "kind": "field",
+              "arg": "options",
+              "text": "`Albania Algeria Andorra Angola Argentina Armenia Australia Austria Bahrain Bangladesh Belgium\n    Benin Bhutan Bolivia Botswana Brazil Bulgaria Cambodia Cameroon Canada Chad Chile China Colombia\n    Croatia Cuba Cyprus Czechia Côte_d’Ivoire Denmark Ecuador Egypt Estonia Ethiopia Finland France\n    Germany Ghana Greece Hungary Iceland India Indonesia Ireland Italy Jamaica Japan Jordan Kenya\n    Latvia Lithuania Luxembourg Malta Mexico Morocco Nepal Netherlands New_Zealand Norway Peru\n    Poland Portugal Romania Senegal Spain Sweden Switzerland Tunisia Vietnam`\n    .split(/\\s+/)\n    .map((name) => name.replace('_', ' '))"
+            },
+            ";\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}"
+          ],
+          "description": "On a phone the list keeps to the room beside the field, and scrolls."
+        },
+        "forms-autocomplete--right-to-left": {
+          "id": "forms-autocomplete--right-to-left",
+          "name": "Right To Left",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvAutocomplete } from './autocomplete.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvAutocomplete],\n  template: `\n    <div dir=\"rtl\">\n      <lv-autocomplete-story [value]=\"value\" [label]=\"label\" [hint]=\"hint\" />\n    </div>`,\n})\nexport class DemoComponent {\n  value = 'France';\n  label = 'Country';\n  hint = 'Where you live';\n}",
+          "warning": "Incomplete snippet: `touched`, `errors`, `readOnly`, `disabledReason` could not be bound, since LvAutocomplete declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvAutocomplete } from './autocomplete.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvAutocomplete],\n  template: `\n    <div dir=\"rtl\">\n      <lv-autocomplete-story [value]=\"value\" [label]=\"label\" [hint]=\"hint\" />\n    </div>`,\n})\nexport class DemoComponent {\n  value = ",
+            {
+              "kind": "field",
+              "arg": "value",
+              "text": "'France'"
+            },
+            ";\n  label = ",
+            {
+              "kind": "field",
+              "arg": "label",
+              "text": "'Country'"
+            },
+            ";\n  hint = ",
+            {
+              "kind": "field",
+              "arg": "hint",
+              "text": "'Where you live'"
+            },
+            ";\n}"
+          ]
+        },
+        "forms-autocomplete--alone": {
+          "id": "forms-autocomplete--alone",
+          "name": "Alone",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvAutocomplete } from './autocomplete.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvAutocomplete],\n  template: `\n    <lv-autocomplete\n      aria-label=\"Unit\"\n      value=\"Metre\"\n      [options]=\"units\"\n      class=\"unit\"\n    />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `units` could not be provided, since the story declares no such arg.\nIncomplete snippet: `touched`, `errors`, `label`, `hint`, `readOnly`, `disabledReason` could not be bound, since LvAutocomplete declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvAutocomplete } from './autocomplete.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvAutocomplete],\n  template: `\n    <lv-autocomplete\n      aria-label=\"Unit\"\n      value=\"Metre\"\n      [options]=\"units\"\n      class=\"unit\"\n    />`,\n})\nexport class DemoComponent {}"
+          ],
+          "description": "Alone, outside a form field: named by its `aria-label`, with a box of its own."
+        },
+        "forms-autocomplete--alone-states": {
+          "id": "forms-autocomplete--alone-states",
+          "name": "Alone States",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvAutocomplete } from './autocomplete.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvAutocomplete],\n  template: `\n    <div class=\"states\">\n      @for (state of ['Required', 'Read-only', 'Disabled']; track state) {\n      <lv-autocomplete\n        [aria-label]=\"state\"\n        [value]=\"state\"\n        [required]=\"state === 'Required'\"\n        [readonly]=\"state === 'Read-only'\"\n        [disabled]=\"state === 'Disabled'\"\n      />\n      }\n    </div>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `touched`, `errors`, `label`, `hint`, `readOnly`, `disabledReason` could not be bound, since LvAutocomplete declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvAutocomplete } from './autocomplete.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvAutocomplete],\n  template: `\n    <div class=\"states\">\n      @for (state of ['Required', 'Read-only', 'Disabled']; track state) {\n      <lv-autocomplete\n        [aria-label]=\"state\"\n        [value]=\"state\"\n        [required]=\"state === 'Required'\"\n        [readonly]=\"state === 'Read-only'\"\n        [disabled]=\"state === 'Disabled'\"\n      />\n      }\n    </div>`,\n})\nexport class DemoComponent {}"
+          ],
+          "description": "Alone, it draws each state on its own box."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

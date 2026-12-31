@@ -1,0 +1,480 @@
+{
+  "components": {
+    "actions-button": {
+      "id": "actions-button",
+      "name": "Button",
+      "path": "./projects/ui/src/lib/button/button.component.stories.ts",
+      "stories": {
+        "actions-button--primary": {
+          "id": "actions-button--primary",
+          "name": "Primary",
+          "snippet": "import { Component } from '@angular/core';\nimport { Button } from './button.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Button],\n  template: `\n    <button lvButton\n      [variant]=\"'primary'\"\n      [size]=\"'md'\"\n      [block]=\"false\"\n      [loading]=\"false\"\n    >\n    </button>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `BUTTON_TEMPLATE`, `fn()` could not be resolved statically.\nIncomplete snippet: `label`, `element`, `href`, `disabled`, `onClick`, `onSubmit` could not be bound, since Button declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Button } from './button.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Button],\n  template: `\n    <button lvButton\n      [variant]=\"",
+            {
+              "kind": "bind",
+              "arg": "variant",
+              "text": "'primary'"
+            },
+            "\"\n      [size]=\"",
+            {
+              "kind": "bind",
+              "arg": "size",
+              "text": "'md'"
+            },
+            "\"\n      [block]=\"",
+            {
+              "kind": "bind",
+              "arg": "block",
+              "text": "false"
+            },
+            "\"\n      [loading]=\"",
+            {
+              "kind": "bind",
+              "arg": "loading",
+              "text": "false"
+            },
+            "\"\n    >\n    </button>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "actions-button--secondary": {
+          "id": "actions-button--secondary",
+          "name": "Secondary",
+          "snippet": "import { Component } from '@angular/core';\nimport { Button } from './button.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Button],\n  template: `\n    <button lvButton\n      [variant]=\"'secondary'\"\n      [size]=\"'md'\"\n      [block]=\"false\"\n      [loading]=\"false\"\n    >\n    </button>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `BUTTON_TEMPLATE`, `fn()` could not be resolved statically.\nIncomplete snippet: `label`, `element`, `href`, `disabled`, `onClick`, `onSubmit` could not be bound, since Button declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Button } from './button.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Button],\n  template: `\n    <button lvButton\n      [variant]=\"",
+            {
+              "kind": "bind",
+              "arg": "variant",
+              "text": "'secondary'"
+            },
+            "\"\n      [size]=\"",
+            {
+              "kind": "bind",
+              "arg": "size",
+              "text": "'md'"
+            },
+            "\"\n      [block]=\"",
+            {
+              "kind": "bind",
+              "arg": "block",
+              "text": "false"
+            },
+            "\"\n      [loading]=\"",
+            {
+              "kind": "bind",
+              "arg": "loading",
+              "text": "false"
+            },
+            "\"\n    >\n    </button>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "actions-button--ghost": {
+          "id": "actions-button--ghost",
+          "name": "Ghost",
+          "snippet": "import { Component } from '@angular/core';\nimport { Button } from './button.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Button],\n  template: `\n    <button lvButton\n      [variant]=\"'ghost'\"\n      [size]=\"'md'\"\n      [block]=\"false\"\n      [loading]=\"false\"\n    >\n    </button>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `BUTTON_TEMPLATE`, `fn()` could not be resolved statically.\nIncomplete snippet: `label`, `element`, `href`, `disabled`, `onClick`, `onSubmit` could not be bound, since Button declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Button } from './button.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Button],\n  template: `\n    <button lvButton\n      [variant]=\"",
+            {
+              "kind": "bind",
+              "arg": "variant",
+              "text": "'ghost'"
+            },
+            "\"\n      [size]=\"",
+            {
+              "kind": "bind",
+              "arg": "size",
+              "text": "'md'"
+            },
+            "\"\n      [block]=\"",
+            {
+              "kind": "bind",
+              "arg": "block",
+              "text": "false"
+            },
+            "\"\n      [loading]=\"",
+            {
+              "kind": "bind",
+              "arg": "loading",
+              "text": "false"
+            },
+            "\"\n    >\n    </button>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "actions-button--danger": {
+          "id": "actions-button--danger",
+          "name": "Danger",
+          "snippet": "import { Component } from '@angular/core';\nimport { Button } from './button.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Button],\n  template: `\n    <button lvButton\n      [variant]=\"'danger'\"\n      [size]=\"'md'\"\n      [block]=\"false\"\n      [loading]=\"false\"\n    >\n    </button>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `BUTTON_TEMPLATE`, `fn()` could not be resolved statically.\nIncomplete snippet: `label`, `element`, `href`, `disabled`, `onClick`, `onSubmit` could not be bound, since Button declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Button } from './button.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Button],\n  template: `\n    <button lvButton\n      [variant]=\"",
+            {
+              "kind": "bind",
+              "arg": "variant",
+              "text": "'danger'"
+            },
+            "\"\n      [size]=\"",
+            {
+              "kind": "bind",
+              "arg": "size",
+              "text": "'md'"
+            },
+            "\"\n      [block]=\"",
+            {
+              "kind": "bind",
+              "arg": "block",
+              "text": "false"
+            },
+            "\"\n      [loading]=\"",
+            {
+              "kind": "bind",
+              "arg": "loading",
+              "text": "false"
+            },
+            "\"\n    >\n    </button>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "actions-button--with-action": {
+          "id": "actions-button--with-action",
+          "name": "With Action",
+          "snippet": "import { Component } from '@angular/core';\nimport { Button } from './button.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Button],\n  template: `\n    <button lvButton\n      [variant]=\"'secondary'\"\n      [size]=\"'md'\"\n      [block]=\"false\"\n      [loading]=\"false\"\n    >\n    </button>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `ACTION_TEMPLATE`, `fn()` could not be resolved statically.\nIncomplete snippet: `label`, `element`, `href`, `disabled`, `onClick`, `onSubmit` could not be bound, since Button declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Button } from './button.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Button],\n  template: `\n    <button lvButton\n      [variant]=\"",
+            {
+              "kind": "bind",
+              "arg": "variant",
+              "text": "'secondary'"
+            },
+            "\"\n      [size]=\"",
+            {
+              "kind": "bind",
+              "arg": "size",
+              "text": "'md'"
+            },
+            "\"\n      [block]=\"",
+            {
+              "kind": "bind",
+              "arg": "block",
+              "text": "false"
+            },
+            "\"\n      [loading]=\"",
+            {
+              "kind": "bind",
+              "arg": "loading",
+              "text": "false"
+            },
+            "\"\n    >\n    </button>`,\n})\nexport class DemoComponent {}"
+          ],
+          "description": "A secondary Button can end with an action: mark it `button-action`. It gets a pill of its own under the pointer, or always on a\ntouch screen, and in the Lumen feel light passes through the Button."
+        },
+        "actions-button--variants-by-size": {
+          "id": "actions-button--variants-by-size",
+          "name": "Variants By Size",
+          "snippet": "import { Component } from '@angular/core';\nimport { Button } from './button.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Button],\n  template: `\n    <button lvButton\n      [variant]=\"'primary'\"\n      [size]=\"'md'\"\n      [block]=\"false\"\n      [loading]=\"false\"\n    >\n    </button>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <div class=\"matrix\"> @for (variant of variants; track variant) { @for (size of sizes; track size) { ${MATRIX_BUTTON} } } </div> ``, `fn()` could not be resolved statically.\nIncomplete snippet: `label`, `element`, `href`, `disabled`, `onClick`, `onSubmit` could not be bound, since Button declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Button } from './button.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Button],\n  template: `\n    <button lvButton\n      [variant]=\"",
+            {
+              "kind": "bind",
+              "arg": "variant",
+              "text": "'primary'"
+            },
+            "\"\n      [size]=\"",
+            {
+              "kind": "bind",
+              "arg": "size",
+              "text": "'md'"
+            },
+            "\"\n      [block]=\"",
+            {
+              "kind": "bind",
+              "arg": "block",
+              "text": "false"
+            },
+            "\"\n      [loading]=\"",
+            {
+              "kind": "bind",
+              "arg": "loading",
+              "text": "false"
+            },
+            "\"\n    >\n    </button>`,\n})\nexport class DemoComponent {}"
+          ],
+          "description": "Every variant at every size, on a `<button>` (or an `<a>` when `element` is `link`)."
+        },
+        "actions-button--variants-by-size-as-links": {
+          "id": "actions-button--variants-by-size-as-links",
+          "name": "Variants By Size As Links",
+          "snippet": "import { Component } from '@angular/core';\nimport { Button } from './button.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Button],\n  template: `\n    <button lvButton\n      [variant]=\"'primary'\"\n      [size]=\"'md'\"\n      [block]=\"false\"\n      [loading]=\"false\"\n    >\n    </button>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <div class=\"matrix\"> @for (variant of variants; track variant) { @for (size of sizes; track size) { ${MATRIX_BUTTON} } } </div> ``, `fn()` could not be resolved statically.\nIncomplete snippet: `label`, `element`, `href`, `disabled`, `onClick`, `onSubmit` could not be bound, since Button declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Button } from './button.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Button],\n  template: `\n    <button lvButton\n      [variant]=\"",
+            {
+              "kind": "bind",
+              "arg": "variant",
+              "text": "'primary'"
+            },
+            "\"\n      [size]=\"",
+            {
+              "kind": "bind",
+              "arg": "size",
+              "text": "'md'"
+            },
+            "\"\n      [block]=\"",
+            {
+              "kind": "bind",
+              "arg": "block",
+              "text": "false"
+            },
+            "\"\n      [loading]=\"",
+            {
+              "kind": "bind",
+              "arg": "loading",
+              "text": "false"
+            },
+            "\"\n    >\n    </button>`,\n})\nexport class DemoComponent {}"
+          ],
+          "description": "The same matrix with each Button rendered as a link."
+        },
+        "actions-button--disabled": {
+          "id": "actions-button--disabled",
+          "name": "Disabled",
+          "snippet": "import { Component } from '@angular/core';\nimport { Button } from './button.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Button],\n  template: `\n    <button lvButton\n      [variant]=\"'primary'\"\n      [size]=\"'md'\"\n      [block]=\"false\"\n      [loading]=\"false\"\n    >\n    </button>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `BUTTON_TEMPLATE`, `fn()` could not be resolved statically.\nIncomplete snippet: `label`, `element`, `href`, `disabled`, `onClick`, `onSubmit` could not be bound, since Button declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Button } from './button.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Button],\n  template: `\n    <button lvButton\n      [variant]=\"",
+            {
+              "kind": "bind",
+              "arg": "variant",
+              "text": "'primary'"
+            },
+            "\"\n      [size]=\"",
+            {
+              "kind": "bind",
+              "arg": "size",
+              "text": "'md'"
+            },
+            "\"\n      [block]=\"",
+            {
+              "kind": "bind",
+              "arg": "block",
+              "text": "false"
+            },
+            "\"\n      [loading]=\"",
+            {
+              "kind": "bind",
+              "arg": "loading",
+              "text": "false"
+            },
+            "\"\n    >\n    </button>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "actions-button--loading": {
+          "id": "actions-button--loading",
+          "name": "Loading",
+          "snippet": "import { Component } from '@angular/core';\nimport { Button } from './button.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Button],\n  template: `\n    <button lvButton\n      [variant]=\"'primary'\"\n      [size]=\"'md'\"\n      [block]=\"false\"\n      [loading]=\"true\"\n    >\n    </button>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `BUTTON_TEMPLATE`, `fn()` could not be resolved statically.\nIncomplete snippet: `label`, `element`, `href`, `disabled`, `onClick`, `onSubmit` could not be bound, since Button declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Button } from './button.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Button],\n  template: `\n    <button lvButton\n      [variant]=\"",
+            {
+              "kind": "bind",
+              "arg": "variant",
+              "text": "'primary'"
+            },
+            "\"\n      [size]=\"",
+            {
+              "kind": "bind",
+              "arg": "size",
+              "text": "'md'"
+            },
+            "\"\n      [block]=\"",
+            {
+              "kind": "bind",
+              "arg": "block",
+              "text": "false"
+            },
+            "\"\n      [loading]=\"",
+            {
+              "kind": "bind",
+              "arg": "loading",
+              "text": "true"
+            },
+            "\"\n    >\n    </button>`,\n})\nexport class DemoComponent {}"
+          ],
+          "description": "Shows the spinner, keeps focus and ignores activation until loading ends."
+        },
+        "actions-button--loading-as-link": {
+          "id": "actions-button--loading-as-link",
+          "name": "Loading As Link",
+          "snippet": "import { Component } from '@angular/core';\nimport { Button } from './button.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Button],\n  template: `\n    <button lvButton\n      [variant]=\"'primary'\"\n      [size]=\"'md'\"\n      [block]=\"false\"\n      [loading]=\"true\"\n    >\n    </button>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `BUTTON_TEMPLATE`, `fn()` could not be resolved statically.\nIncomplete snippet: `label`, `element`, `href`, `disabled`, `onClick`, `onSubmit` could not be bound, since Button declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Button } from './button.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Button],\n  template: `\n    <button lvButton\n      [variant]=\"",
+            {
+              "kind": "bind",
+              "arg": "variant",
+              "text": "'primary'"
+            },
+            "\"\n      [size]=\"",
+            {
+              "kind": "bind",
+              "arg": "size",
+              "text": "'md'"
+            },
+            "\"\n      [block]=\"",
+            {
+              "kind": "bind",
+              "arg": "block",
+              "text": "false"
+            },
+            "\"\n      [loading]=\"",
+            {
+              "kind": "bind",
+              "arg": "loading",
+              "text": "true"
+            },
+            "\"\n    >\n    </button>`,\n})\nexport class DemoComponent {}"
+          ],
+          "description": "A loading link stays a link that can take focus, but goes nowhere."
+        },
+        "actions-button--loading-submit": {
+          "id": "actions-button--loading-submit",
+          "name": "Loading Submit",
+          "snippet": "import { Component } from '@angular/core';\nimport { Button } from './button.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Button],\n  template: `\n    <form (submit)=\"onSubmit($event)\" class=\"form\">\n      <input aria-label=\"Name\" />\n      <button\n        lvButton\n        type=\"submit\"\n        [variant]=\"variant\"\n        [size]=\"size\"\n        [loading]=\"loading\"\n      >\n        {{ label }}\n      </button>\n    </form>`,\n})\nexport class DemoComponent {\n  variant = 'primary';\n  size = 'md';\n  loading = false;\n  label = 'Send';\n}",
+          "warning": "Incomplete snippet: `fn()` could not be resolved statically.\nIncomplete snippet: `element`, `href`, `disabled`, `onClick` could not be bound, since Button declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Button } from './button.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Button],\n  template: `\n    <form (submit)=\"onSubmit($event)\" class=\"form\">\n      <input aria-label=\"Name\" />\n      <button\n        lvButton\n        type=\"submit\"\n        [variant]=\"variant\"\n        [size]=\"size\"\n        [loading]=\"loading\"\n      >\n        {{ label }}\n      </button>\n    </form>`,\n})\nexport class DemoComponent {\n  variant = ",
+            {
+              "kind": "field",
+              "arg": "variant",
+              "text": "'primary'"
+            },
+            ";\n  size = ",
+            {
+              "kind": "field",
+              "arg": "size",
+              "text": "'md'"
+            },
+            ";\n  loading = ",
+            {
+              "kind": "field",
+              "arg": "loading",
+              "text": "false"
+            },
+            ";\n  label = ",
+            {
+              "kind": "field",
+              "arg": "label",
+              "text": "'Send'"
+            },
+            ";\n}"
+          ],
+          "description": "A submit Button that turns loading when pressed: it keeps focus, and the form submits once."
+        },
+        "actions-button--block": {
+          "id": "actions-button--block",
+          "name": "Block",
+          "snippet": "import { Component } from '@angular/core';\nimport { Button } from './button.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Button],\n  template: `\n    <button lvButton\n      [variant]=\"'primary'\"\n      [size]=\"'md'\"\n      [block]=\"true\"\n      [loading]=\"false\"\n    >\n    </button>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `BUTTON_TEMPLATE`, `fn()` could not be resolved statically.\nIncomplete snippet: `label`, `element`, `href`, `disabled`, `onClick`, `onSubmit` could not be bound, since Button declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Button } from './button.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Button],\n  template: `\n    <button lvButton\n      [variant]=\"",
+            {
+              "kind": "bind",
+              "arg": "variant",
+              "text": "'primary'"
+            },
+            "\"\n      [size]=\"",
+            {
+              "kind": "bind",
+              "arg": "size",
+              "text": "'md'"
+            },
+            "\"\n      [block]=\"",
+            {
+              "kind": "bind",
+              "arg": "block",
+              "text": "true"
+            },
+            "\"\n      [loading]=\"",
+            {
+              "kind": "bind",
+              "arg": "loading",
+              "text": "false"
+            },
+            "\"\n    >\n    </button>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "actions-button--long-label": {
+          "id": "actions-button--long-label",
+          "name": "Long Label",
+          "snippet": "import { Component } from '@angular/core';\nimport { Button } from './button.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Button],\n  template: `\n    <button lvButton\n      [variant]=\"'primary'\"\n      [size]=\"'md'\"\n      [block]=\"false\"\n      [loading]=\"false\"\n    >\n    </button>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `BUTTON_TEMPLATE`, `fn()` could not be resolved statically.\nIncomplete snippet: `label`, `element`, `href`, `disabled`, `onClick`, `onSubmit` could not be bound, since Button declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Button } from './button.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Button],\n  template: `\n    <button lvButton\n      [variant]=\"",
+            {
+              "kind": "bind",
+              "arg": "variant",
+              "text": "'primary'"
+            },
+            "\"\n      [size]=\"",
+            {
+              "kind": "bind",
+              "arg": "size",
+              "text": "'md'"
+            },
+            "\"\n      [block]=\"",
+            {
+              "kind": "bind",
+              "arg": "block",
+              "text": "false"
+            },
+            "\"\n      [loading]=\"",
+            {
+              "kind": "bind",
+              "arg": "loading",
+              "text": "false"
+            },
+            "\"\n    >\n    </button>`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "actions-button--as-link": {
+          "id": "actions-button--as-link",
+          "name": "As Link",
+          "snippet": "import { Component } from '@angular/core';\nimport { Button } from './button.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Button],\n  template: `\n    <button lvButton\n      [variant]=\"'secondary'\"\n      [size]=\"'md'\"\n      [block]=\"false\"\n      [loading]=\"false\"\n    >\n    </button>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `BUTTON_TEMPLATE`, `fn()` could not be resolved statically.\nIncomplete snippet: `label`, `element`, `href`, `disabled`, `onClick`, `onSubmit` could not be bound, since Button declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { Button } from './button.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [Button],\n  template: `\n    <button lvButton\n      [variant]=\"",
+            {
+              "kind": "bind",
+              "arg": "variant",
+              "text": "'secondary'"
+            },
+            "\"\n      [size]=\"",
+            {
+              "kind": "bind",
+              "arg": "size",
+              "text": "'md'"
+            },
+            "\"\n      [block]=\"",
+            {
+              "kind": "bind",
+              "arg": "block",
+              "text": "false"
+            },
+            "\"\n      [loading]=\"",
+            {
+              "kind": "bind",
+              "arg": "loading",
+              "text": "false"
+            },
+            "\"\n    >\n    </button>`,\n})\nexport class DemoComponent {}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

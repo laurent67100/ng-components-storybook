@@ -1,0 +1,246 @@
+{
+  "v": 1,
+  "components": {
+    "theming-feels": {
+      "id": "theming-feels",
+      "name": "theming-feels",
+      "stories": {
+        "$ref": "../services/core/story-docs/theming-feels.json#/components/theming-feels"
+      }
+    },
+    "theming-overview": {
+      "id": "theming-overview",
+      "name": "theming-overview",
+      "stories": {
+        "$ref": "../services/core/story-docs/theming-overview.json#/components/theming-overview"
+      }
+    },
+    "theming-themes": {
+      "id": "theming-themes",
+      "name": "theming-themes",
+      "stories": {
+        "$ref": "../services/core/story-docs/theming-themes.json#/components/theming-themes"
+      }
+    },
+    "actions-button": {
+      "id": "actions-button",
+      "name": "Button",
+      "description": "Button styling applied to a native `<button>` or `<a>` via an attribute selector, so it\nkeeps full native semantics, focus behaviour and (for links) routing. Themed entirely\nthrough `--lv-*` tokens.",
+      "docgen": {
+        "$ref": "../services/core/docgen/actions-button.json#/components/actions-button"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/actions-button.json#/components/actions-button"
+      }
+    },
+    "display-card": {
+      "id": "display-card",
+      "name": "Card",
+      "description": "A generic surface container for grouping content, with optional padding and hover ring.\nHeader / body / footer are projected; use named slots for structured layouts. A heading in the\nheader looks like a title, unless the app styles it.",
+      "docgen": {
+        "$ref": "../services/core/docgen/display-card.json#/components/display-card"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/display-card.json#/components/display-card"
+      }
+    },
+    "display-file-size-pipe": {
+      "id": "display-file-size-pipe",
+      "name": "display-file-size-pipe",
+      "stories": {
+        "$ref": "../services/core/story-docs/display-file-size-pipe.json#/components/display-file-size-pipe"
+      }
+    },
+    "display-photo-card": {
+      "id": "display-photo-card",
+      "name": "PhotoCard",
+      "description": "A single photo tile for a gallery grid.\n\nRenders an image through `NgOptimizedImage` in `fill` mode — the intrinsic\ndimensions are unknown, so the surrounding frame defines the box and the image covers\nit. The consuming application provides an `IMAGE_LOADER`, which turns `src` plus each\nresponsive width into a real URL; that is what drives the `srcset`. The library itself\nstays backend-agnostic.",
+      "docgen": {
+        "$ref": "../services/core/docgen/display-photo-card.json#/components/display-photo-card"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/display-photo-card.json#/components/display-photo-card"
+      }
+    },
+    "display-photo-grid": {
+      "id": "display-photo-grid",
+      "name": "PhotoGrid",
+      "description": "Responsive grid container that lays out projected content (typically `PhotoCard` tiles)\ninto auto-filled columns. Layout-only: it owns no data.",
+      "docgen": {
+        "$ref": "../services/core/docgen/display-photo-grid.json#/components/display-photo-grid"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/display-photo-grid.json#/components/display-photo-grid"
+      }
+    },
+    "display-spinner": {
+      "id": "display-spinner",
+      "name": "Spinner",
+      "description": "A small loading spinner in the accent colour, with a label for screen readers.",
+      "docgen": {
+        "$ref": "../services/core/docgen/display-spinner.json#/components/display-spinner"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/display-spinner.json#/components/display-spinner"
+      }
+    },
+    "display-tag": {
+      "id": "display-tag",
+      "name": "Tag",
+      "description": "A small inline badge for a status or a category.",
+      "docgen": {
+        "$ref": "../services/core/docgen/display-tag.json#/components/display-tag"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/display-tag.json#/components/display-tag"
+      }
+    },
+    "forms-textarea": {
+      "id": "forms-textarea",
+      "name": "TextArea",
+      "description": "A labelled multi-line text area that integrates with Angular **signal forms** via\n{@link FormValueControl}. Bind with `[formField]`; mirrors {@link TextField} with a\nconfigurable row count. No `ControlValueAccessor`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/forms-textarea.json#/components/forms-textarea"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/forms-textarea.json#/components/forms-textarea"
+      }
+    },
+    "forms-textfield": {
+      "id": "forms-textfield",
+      "name": "TextField",
+      "description": "A labelled single-line text input that integrates with Angular **signal forms** by\nimplementing {@link FormValueControl}. Bind it with the `[formField]` directive — value,\nerrors, disabled, touched and required state are wired automatically:",
+      "docgen": {
+        "$ref": "../services/core/docgen/forms-textfield.json#/components/forms-textfield"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/forms-textfield.json#/components/forms-textfield"
+      }
+    },
+    "forms-autocomplete": {
+      "id": "forms-autocomplete",
+      "name": "LvAutocomplete",
+      "description": "A text input that suggests items as you type: a **Custom control** whose value is the picked\nitem, `T | null`. Give it the items, `[options]`, which it filters itself (ignoring case and\naccents), or `[search]`, a function that asks your server. The value changes only when an item\nis picked or the field is emptied: leaving the field never picks, and puts back the text of the\nvalue. With `[freeText]`, text that was not picked becomes a value too.\n\nBind it with `[formField]` inside an `lv-form-field`, whose `lv-label` names it; or use it\nalone with `[(value)]` or `[formField]` and an `aria-label`.\n\nA click, typing or the down arrow opens the list, the arrows move in it, Enter picks and Escape\ncloses it. It shows at most 50 results, then asks to keep typing.\n\nTokens: `--lv-text`, `--lv-text-muted`, `--lv-surface`, `--lv-surface-sunken`, `--lv-border`,\n`--lv-border-strong`, `--lv-danger`, `--lv-accent`, `--lv-accent-soft`, `--lv-radius`,\n`--lv-font`, `--lv-shadow-hover`,\n`--lv-field-height`, `--lv-field-padding`, `--lv-surface-opacity`, `--lv-surface-blur`,\n`--lv-depth`, `--lv-outline-width`, `--lv-shadow-offset`, `--lv-field-underline`, `--lv-glow`,\n`--lv-glow-strength`, `--lv-glow-strength-rest`, `--lv-glow-hue-spread`.\n\nIts text sizes, spacing and motion are the steps that every component shares, such as `--lv-font-size-md`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/forms-autocomplete.json#/components/forms-autocomplete"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/forms-autocomplete.json#/components/forms-autocomplete"
+      }
+    },
+    "forms-checkbox-group": {
+      "id": "forms-checkbox-group",
+      "name": "LvCheckboxGroup",
+      "description": "Several checkboxes that edit one list: a **Custom control** whose value is a `T[]`, empty\n`[]`. Checking an item adds its value at the end, unchecking removes it, and values that match\nno item are kept, so stored data survives a changed item list.\n\nBind it with `[formField]` inside an `lv-form-field`, whose `lv-label` names the group; or use\nit alone with `[(value)]` or `[formField]` and an `aria-label`. For a list that must not be\nempty, use `requiredItems()` in the schema: Angular's `required()` accepts an empty list.\n\n`role=\"group\"` supports neither `aria-required` nor `aria-invalid`, so \"required\" is part of\nthe group's name (its description without an `lv-label`), and the form field marks each\ncheckbox invalid, described by the error message, while that message shows. The field is\ntouched once focus leaves the whole group. A hint describes the group and its first enabled\ncheckbox, because NVDA's browse mode doesn't read a group's own description; \"read-only\"\ndescribes each enabled checkbox while the group is read-only.\n\nTokens: those of `lv-checkbox`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/forms-checkbox-group.json#/components/forms-checkbox-group"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/forms-checkbox-group.json#/components/forms-checkbox-group"
+      }
+    },
+    "forms-checkbox": {
+      "id": "forms-checkbox",
+      "name": "LvCheckbox",
+      "description": "The library's look on a native `<input type=\"checkbox\">`, which the consumer writes and binds\nwith `[formField]`; the value is a `boolean`. The projected text is its label, and a click on\nit toggles the checkbox. Without text, name it with the form field's `lv-label` or an\n`aria-label`.\n\nInside an `lv-form-field`, the hint and error describe the checkbox. When it has its own\ntext, an `lv-label` names the field instead, as a `role=\"group\"` around the checkbox.\n\nMixed state is the native `indeterminate` property. A `readonly` rule in the schema refuses\nevery change, which browsers don't do for a checkbox, and \"read-only\" is part of its spoken\ndescription.\nIt needs `[formField]`: the native `readonly` attribute still does nothing.\n\nTokens: `--lv-text`, `--lv-text-muted`, `--lv-accent`, `--lv-accent-contrast`, `--lv-danger`,\n`--lv-font`, `--lv-depth`, `--lv-outline-width` and, with either, `--lv-surface-sunken`.\n\nIts text sizes, spacing and motion are the steps that every component shares, such as `--lv-font-size-md`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/forms-checkbox.json#/components/forms-checkbox"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/forms-checkbox.json#/components/forms-checkbox"
+      }
+    },
+    "forms-failed-submit": {
+      "id": "forms-failed-submit",
+      "name": "LvErrorSummary",
+      "description": "The list of every **Error message** after a failed submit, each a \"Label: message\" link that\nmoves focus to its field. Place it inside a `form[lvFocusOnInvalid]`, usually at the top: it\ntakes no space until a submit fails, then shows and takes focus in place of the first invalid\nfield. It follows the form: a fixed error leaves the list, and it disappears with the last one.\n\nIts title is the **Library text** \"3 errors to fix\" (`errorsToFix`), which also names\nit for screen readers.\n\nTokens: `--lv-text`, `--lv-danger`, `--lv-accent` (focus), `--lv-surface-sunken`,\n`--lv-radius`, `--lv-font`, `--lv-font-heading`, `--lv-font-weight-heading`.\n\nIts text sizes and spacing are the steps that every component shares, such as `--lv-font-size-md`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/forms-failed-submit.json#/components/forms-failed-submit"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/forms-failed-submit.json#/components/forms-failed-submit"
+      }
+    },
+    "forms-form-field": {
+      "id": "forms-form-field",
+      "name": "LvFormField",
+      "description": "Gives one **Control** its label, **Hint** and **Error message**, and ties them to it for\nassistive technology: the label names the control, the hint (or a disabled field's reason)\nor the error message describes it, keeping any `aria-describedby` ids of the consumer's own,\nand `aria-invalid` is true only while the error message shows. Around an `lvInput`,\nan `lv-select` or an `lv-autocomplete` it draws the box.\n\nThe control is the element bound with `[formField]`: a native `<input lvInput>` or\n`<textarea lvInput>`, the input inside an `lv-checkbox`, `lv-switch` or `lv-slider`, or a\ncustom control: an `lv-checkbox-group`, `lv-radio-group`, `lv-select` or `lv-autocomplete`,\nor your own, whose focus target carries `lvFieldControl`. Around a checkbox or switch with its\nown text, an `lv-label` names the field, as a `role=\"group\"`, instead of the control.\n\nErrors show once the field is touched, by a failed submit or 150 ms after focus leaves it (so\nthat a screen reader reads the next control undisturbed), one at a time, worded by the first\nof: the form field's `lvError` template, the schema rule's `message`, the current translation\n(`provideLvFormTexts`), English, then \"Invalid value\". Each new error is announced once through\none shared announcer. While an async check runs, a spinner shows and the previous error stays\nuntil it resolves.\n\nThe message line eases open and closed over `--lv-duration-normal`, moving what is below it,\nunless the user prefers reduced motion or the line is `fixed`.\n\nTokens: `--lv-text`, `--lv-text-muted`, `--lv-border-strong`, `--lv-danger`, `--lv-accent`,\n`--lv-surface-sunken`, `--lv-radius`, `--lv-field-height`, `--lv-field-padding`, `--lv-font`,\n`--lv-depth`, `--lv-outline-width`, `--lv-field-underline`, `--lv-glow`,\n`--lv-glow-strength`, `--lv-glow-strength-rest`, `--lv-glow-hue-spread`.\n\nIts text sizes, spacing and motion are the steps that every component shares, such as `--lv-font-size-md`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/forms-form-field.json#/components/forms-form-field"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/forms-form-field.json#/components/forms-form-field"
+      }
+    },
+    "forms-date-and-time": {
+      "id": "forms-date-and-time",
+      "name": "LvInput",
+      "description": "The library's look on a native `<input>` or `<textarea>`, which keeps every native attribute\nand behaviour (`type`, `autocomplete`, `inputmode`, autofill). Bind its value with\n`[formField]`: text inputs hold a `string` (empty `''`), number inputs a `number | null`\nwhen the model starts as a number or `null`. Date and time inputs hold an ISO `string`\n(`2026-12-21`, `14:30`, empty `''`), shown and picked in the browser's language; bound them with\n`minIsoDate`, `maxIsoDate`, `minIsoTime` and `maxIsoTime`. Without `[formField]`, an empty one\nisn't muted and a half-filled one isn't reported. The other date types get only the look and the\nspoken \"read-only\".\n\nInside an `lv-form-field`, the field draws the box and wires the label, hint and error.\nAlone, it draws its own border and needs an accessible name, such as an `aria-label`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/forms-date-and-time.json#/components/forms-date-and-time"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/forms-date-and-time.json#/components/forms-date-and-time"
+      }
+    },
+    "forms-radio-group": {
+      "id": "forms-radio-group",
+      "name": "LvRadioGroup",
+      "description": "A choice of one option: a **Custom control** whose value is the chosen `lv-radio`'s `[value]`,\nor `null`. Place the `lv-radio`s anywhere inside, in your own layout or components: directly\ninside, they stack. A value that matches no option is kept, and no radio is checked.\n\nBind it with `[formField]` inside an `lv-form-field`, whose `lv-label` names the group; or use\nit alone with `[(value)]` or `[formField]` and an `aria-label`. Angular's `required()` counts\n`false` and `''` as missing, so don't use them as the value of an option of a required group.\n\nThe radios are native: the group is one tab stop, and the arrow keys move and select. The\nfield is touched once focus leaves the whole group. Read-only is part of the group's\ndescription besides `aria-readonly`, which NVDA doesn't read on a `role=\"radiogroup\"`.\n\nTokens: those of `lv-radio`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/forms-radio-group.json#/components/forms-radio-group"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/forms-radio-group.json#/components/forms-radio-group"
+      }
+    },
+    "forms-select": {
+      "id": "forms-select",
+      "name": "LvSelect",
+      "description": "A choice from a list that opens in a popup: a **Custom control** whose value is the chosen\n`lv-option`'s `[value]`, or `null`. With `multi` it is a list, `T[]`, in the order picked,\nshown as chips that can each be removed. They stay on one line: a \"+N\" counts those that don't\nfit. `V` is the type of the whole value: `T | null` or `T[]`. A value that matches no option is\nkept, and shown once its option arrives.\n\nBind it with `[formField]` inside an `lv-form-field`, whose `lv-label` names it; or use it\nalone with `[(value)]` or `[formField]` and an `aria-label`. For a `multi` select that must not\nbe empty, use `requiredItems()` in the schema: Angular's `required()` accepts an empty list.\n\nIt is one tab stop. Enter, Space or the down arrow opens the list, the arrows and typing move\nin it, and Enter or Space picks. Unless the select is required, Delete clears it, as its clear\nbutton does. Backspace clears a single select too, and takes a `multi` one's last pick back.\n\nTokens: `--lv-text`, `--lv-text-muted`, `--lv-surface`, `--lv-surface-sunken`, `--lv-border`,\n`--lv-border-strong`, `--lv-accent`, `--lv-accent-soft`, `--lv-radius`, `--lv-font`,\n`--lv-shadow-hover`,\n`--lv-field-height`, `--lv-field-padding`, `--lv-surface-opacity`, `--lv-surface-blur`,\n`--lv-depth`, `--lv-outline-width`, `--lv-shadow-offset`, `--lv-field-underline`, `--lv-glow`,\n`--lv-glow-strength`, `--lv-glow-strength-rest`, `--lv-glow-hue-spread`.\n\nIts text sizes, spacing and motion are the steps that every component shares, such as `--lv-font-size-md`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/forms-select.json#/components/forms-select"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/forms-select.json#/components/forms-select"
+      }
+    },
+    "forms-slider": {
+      "id": "forms-slider",
+      "name": "LvSlider",
+      "description": "The library's look on a native `<input type=\"range\">`, which the consumer writes and binds\nwith `[formField]`; the value is a `number`. A bubble above the track shows the value.\n\nThe range comes from the schema's `min` and `max` rules (the browser's 0 and 100 without\nthem). Signal forms have no rule for the step: write the native `step` attribute, or the\nbrowser rounds to whole numbers.\n\n`displayWith` words the value, both in the bubble and for screen readers (`aria-valuetext`).\n\nName it with the form field's `lv-label` or, alone, with an `aria-label`. A `readonly` rule in\nthe schema refuses every change and is announced, which browsers don't do for a range input.\nIt needs `[formField]`: the native `readonly` attribute still does nothing.\n\nTokens: `--lv-text`, `--lv-text-muted`, `--lv-border`, `--lv-accent`, `--lv-danger`,\n`--lv-tooltip-bg`, `--lv-tooltip-fg` (the bubble), `--lv-radius`, `--lv-radius-pill`, `--lv-font`,\n`--lv-depth`, `--lv-outline-width` and, with thick outlines, `--lv-surface-sunken`.\n\nIts text sizes, spacing and motion are the steps that every component shares, such as `--lv-font-size-md`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/forms-slider.json#/components/forms-slider"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/forms-slider.json#/components/forms-slider"
+      }
+    },
+    "forms-switch": {
+      "id": "forms-switch",
+      "name": "LvSwitch",
+      "description": "The library's look for an on/off setting, on a native `<input type=\"checkbox\" role=\"switch\">`\nthat the consumer writes and binds with `[formField]`; the value is a `boolean`. Write the\n`role`: it is what makes screen readers say \"switch, on\" instead of \"checkbox, checked\".\n\nLabel, form field and read-only work as in `lv-checkbox`. A switch has no mixed state.\n\nTokens: `--lv-text`, `--lv-text-muted`, `--lv-surface-sunken`, `--lv-accent`,\n`--lv-accent-contrast`, `--lv-danger`, `--lv-radius-pill`, `--lv-font`, `--lv-depth`,\n`--lv-outline-width`.\n\nIts text sizes, spacing and motion are the steps that every component shares, such as `--lv-font-size-md`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/forms-switch.json#/components/forms-switch"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/forms-switch.json#/components/forms-switch"
+      }
+    },
+    "overlays-dialog": {
+      "id": "overlays-dialog",
+      "name": "LvDialog",
+      "description": "A **Dialog**: a window over the page, which can't be used or scrolled until it is closed. It is\nopen as long as it is in the page: place it in an `@if`, and end that when `closed` says that the\nuser closed it. It is the browser's own `<dialog>`, so nothing on the page can cover it.\n\nOn opening, the focus goes to the element marked `autofocus`, else to the first field, else to\nthe close button. On closing, it returns to where it was, or, if that is gone, to a dialog still\nopen below. A click outside does nothing.\n\nBack closes the topmost dialog and stays on the page, on a phone and on a computer. For that, a dialog\nadds a step to the browser's history while it is open, at the same address. Angular's router ignores it.\nWith its `onSameUrlNavigation` set to `'reload'`, it navigates to that address in Chrome and Edge when a\ndialog closes.\n\nThe name of its close button is the **Library text** `close` ({@link provideLvOverlayTexts}).\n\nIts title and its buttons stay in place while a long content scrolls. It comes in with a light\nspring, or slides up where it fills a phone's screen, and leaves faster. It doesn't move for people who\nprefer less motion. Inside a component of your own that you take out of the page, it leaves at once:\nAngular doesn't wait for it there.\n\nTokens: `--lv-text`, `--lv-text-muted`, `--lv-surface`, `--lv-surface-header`, `--lv-backdrop`,\n`--lv-border`, `--lv-accent` (focus), `--lv-radius`, `--lv-radius-card`,\n`--lv-card-padding`, `--lv-font`, `--lv-font-heading`, `--lv-font-weight-heading`,\n`--lv-shadow-hover`, `--lv-surface-opacity`, `--lv-surface-blur`, `--lv-depth`,\n`--lv-outline-width`, `--lv-shadow-offset`.\n\nIts text sizes, spacing and motion are the steps that every component shares, such as `--lv-font-size-md`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/overlays-dialog.json#/components/overlays-dialog"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/overlays-dialog.json#/components/overlays-dialog"
+      }
+    }
+  },
+  "meta": {
+    "docgen": "angular-component-meta",
+    "durationMs": 0
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "components": {
+    "internal-introduction": {
+      "id": "internal-introduction",
+      "name": "Introduction",
+      "path": "./.storybook/introduction.stories.ts",
+      "stories": {}
+    }
+  },
+  "nonManifestStories": {
+    "internal-introduction": {
+      "internal-introduction--component-wall": {
+        "id": "internal-introduction--component-wall",
+        "name": "Component Wall"
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "components": {
+    "internal-guide-build-your-own-component": {
+      "id": "internal-guide-build-your-own-component",
+      "name": "Guide,buildyourowncomponent",
+      "path": "./.storybook/guide/component.stories.ts",
+      "stories": {}
+    }
+  },
+  "nonManifestStories": {
+    "internal-guide-build-your-own-component": {
+      "internal-guide-build-your-own-component--in-two-feels": {
+        "id": "internal-guide-build-your-own-component--in-two-feels",
+        "name": "In Two Feels"
+      }
+    }
+  }
+}

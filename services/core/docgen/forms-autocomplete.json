@@ -1,0 +1,678 @@
+{
+  "components": {
+    "forms-autocomplete": {
+      "id": "forms-autocomplete",
+      "path": "./projects/ui/forms/src/autocomplete/autocomplete.component.stories.ts",
+      "name": "LvAutocomplete",
+      "description": "A text input that suggests items as you type: a **Custom control** whose value is the picked\nitem, `T | null`. Give it the items, `[options]`, which it filters itself (ignoring case and\naccents), or `[search]`, a function that asks your server. The value changes only when an item\nis picked or the field is emptied: leaving the field never picks, and puts back the text of the\nvalue. With `[freeText]`, text that was not picked becomes a value too.\n\nBind it with `[formField]` inside an `lv-form-field`, whose `lv-label` names it; or use it\nalone with `[(value)]` or `[formField]` and an `aria-label`.\n\nA click, typing or the down arrow opens the list, the arrows move in it, Enter picks and Escape\ncloses it. It shows at most 50 results, then asks to keep typing.\n\nTokens: `--lv-text`, `--lv-text-muted`, `--lv-surface`, `--lv-surface-sunken`, `--lv-border`,\n`--lv-border-strong`, `--lv-danger`, `--lv-accent`, `--lv-accent-soft`, `--lv-radius`,\n`--lv-font`, `--lv-shadow-hover`,\n`--lv-field-height`, `--lv-field-padding`, `--lv-surface-opacity`, `--lv-surface-blur`,\n`--lv-depth`, `--lv-outline-width`, `--lv-shadow-offset`, `--lv-field-underline`, `--lv-glow`,\n`--lv-glow-strength`, `--lv-glow-strength-rest`, `--lv-glow-hue-spread`.\n\nIts text sizes, spacing and motion are the steps that every component shares, such as `--lv-font-size-md`.",
+      "jsDocTags": {
+        "example": [
+          "```html\n<lv-form-field>\n  <lv-label>City</lv-label>\n  <lv-autocomplete\n    [formField]=\"form.city\"\n    [search]=\"searchCities\"\n    [displayWith]=\"cityName\"\n    minChars=\"2\"\n  />\n</lv-form-field>\n```\n\n```ts\nreadonly cityName = (city: City) => city.name;\nreadonly searchCities: LvAutocompleteSearch<City> = ({ params }) =>\n  this.http.get<City[]>('/api/cities', { params });\n```"
+        ]
+      },
+      "argTypes": {
+        "arrowIcon": {
+          "name": "arrowIcon",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        },
+        "checkIcon": {
+          "name": "checkIcon",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        },
+        "chosen": {
+          "name": "chosen",
+          "description": "The value as Aria's listbox wants it: only when it can show it, because it drops others.",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "Signal<T[]>"
+            },
+            "defaultValue": {}
+          }
+        },
+        "clearable": {
+          "name": "clearable",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "Signal<boolean>"
+            },
+            "defaultValue": {}
+          }
+        },
+        "closeIcon": {
+          "name": "closeIcon",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        },
+        "current": {
+          "name": "current",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "Signal<string | undefined>"
+            },
+            "defaultValue": {}
+          }
+        },
+        "editable": {
+          "name": "editable",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "Signal<boolean>"
+            },
+            "defaultValue": {}
+          }
+        },
+        "expanded": {
+          "name": "expanded",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "WritableSignal<boolean>"
+            },
+            "defaultValue": {}
+          }
+        },
+        "field": {
+          "name": "field",
+          "description": "The form field around it, if any.",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "LvFormFieldContext | null"
+            },
+            "defaultValue": {}
+          }
+        },
+        "idle": {
+          "name": "idle",
+          "description": "With free text no option is current at first, so that Enter keeps the text.",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "Signal<boolean>"
+            },
+            "defaultValue": {}
+          }
+        },
+        "listLabelledby": {
+          "name": "listLabelledby",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "Signal<string | null>"
+            },
+            "defaultValue": {}
+          }
+        },
+        "origin": {
+          "name": "origin",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "Signal<HTMLElement>"
+            },
+            "defaultValue": {}
+          }
+        },
+        "readonlyId": {
+          "name": "readonlyId",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        },
+        "rows": {
+          "name": "rows",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "Signal<Row<T>[]>"
+            },
+            "defaultValue": {}
+          }
+        },
+        "showReadonly": {
+          "name": "showReadonly",
+          "description": "As in the form field, disabled goes before read-only.",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "Signal<boolean>"
+            },
+            "defaultValue": {}
+          }
+        },
+        "state": {
+          "name": "state",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "Signal<\"error\" | \"loading\" | \"tooShort\" | \"more\" | \"noOptions\" | \"results\" | \"noResults\">"
+            },
+            "defaultValue": {}
+          }
+        },
+        "status": {
+          "name": "status",
+          "description": "The line that says so, below the results or in their place.",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "Signal<string>"
+            },
+            "defaultValue": {}
+          }
+        },
+        "text": {
+          "name": "text",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "Signal<string>"
+            },
+            "defaultValue": {}
+          }
+        },
+        "texts": {
+          "name": "texts",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "{ text: <K extends keyof LvFormUiTexts>(key: K) => LvFormUiTexts[K]; message: (error: ValidationError) => string; }"
+            },
+            "defaultValue": {}
+          }
+        },
+        "aria-describedby": {
+          "name": "aria-describedby",
+          "description": "Ids of your own that describe the autocomplete, besides the form field's.",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string | null"
+            },
+            "defaultValue": {
+              "summary": null
+            }
+          }
+        },
+        "aria-label": {
+          "name": "aria-label",
+          "description": "Names the autocomplete outside a form field.",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string | null"
+            },
+            "defaultValue": {
+              "summary": null
+            }
+          }
+        },
+        "aria-labelledby": {
+          "name": "aria-labelledby",
+          "description": "Names the autocomplete by other elements' ids, outside a form field.",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string | null"
+            },
+            "defaultValue": {
+              "summary": null
+            }
+          }
+        },
+        "compareWith": {
+          "name": "compareWith",
+          "description": "Whether two items are the same, to tick the value in the list: identity (`===`) by default.\nCompare ids when `search` answers with new objects each time.",
+          "type": {
+            "name": "function"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "(a: T, b: T) => boolean"
+            },
+            "defaultValue": {}
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "Set by `[formField]`, like the inputs below; set it yourself only without one.",
+          "type": {
+            "name": "boolean"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": false
+            }
+          }
+        },
+        "displayWith": {
+          "name": "displayWith",
+          "description": "An item's text, in the list and in the field. Needed unless the items are strings.",
+          "type": {
+            "name": "function"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "(item: T) => string"
+            },
+            "defaultValue": {}
+          }
+        },
+        "freeText": {
+          "name": "freeText",
+          "description": "Accepts text that was not picked, by turning it into a value: on Enter while no option is\ncurrent, and when focus leaves the field. No option is current then until a key moves in the\nlist.",
+          "type": {
+            "name": "function"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "((text: string) => T | null) | null"
+            },
+            "defaultValue": {
+              "summary": null
+            }
+          }
+        },
+        "minChars": {
+          "name": "minChars",
+          "description": "How many characters must be typed before the list shows results.",
+          "type": {
+            "name": "number"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": 0
+            }
+          }
+        },
+        "options": {
+          "name": "options",
+          "description": "The items to choose from, filtered here by their text. Ignored when `search` is given.",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "readonly T[]"
+            },
+            "defaultValue": {
+              "summary": "[]"
+            }
+          }
+        },
+        "readonly": {
+          "name": "readonly",
+          "description": "Refuses every change; the autocomplete stays focusable, and read-only is announced.",
+          "type": {
+            "name": "boolean"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": false
+            }
+          }
+        },
+        "required": {
+          "name": "required",
+          "description": "Announces it as required and hides its clear button; it checks nothing itself.",
+          "type": {
+            "name": "boolean"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": false
+            }
+          }
+        },
+        "search": {
+          "name": "search",
+          "description": "Finds the items for a text instead of `options`, as a promise or an observable. It is called\nonce typing pauses, and when the list opens; an answer that comes too late is dropped.",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "LvAutocompleteSearch<T> | null"
+            },
+            "defaultValue": {
+              "summary": null
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "The picked item, or `null`; with `freeText`, also what that made of the typed text. To refuse a\npick, accept it first, then set your own value back after the next render (`afterNextRender`):\nif you set it back at once, Angular doesn't pass it down.",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "T | null"
+            },
+            "defaultValue": {
+              "summary": null
+            }
+          }
+        },
+        "touch": {
+          "name": "touch",
+          "description": "Emits when focus leaves the whole autocomplete.",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "action": "touch",
+          "table": {
+            "category": "outputs",
+            "type": {
+              "summary": "void"
+            },
+            "defaultValue": {}
+          }
+        },
+        "valueChange": {
+          "name": "valueChange",
+          "description": "The picked item, or `null`; with `freeText`, also what that made of the typed text. To refuse a\npick, accept it first, then set your own value back after the next render (`afterNextRender`):\nif you set it back at once, Angular doesn't pass it down.",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "action": "valueChange",
+          "table": {
+            "category": "outputs",
+            "type": {
+              "summary": "(e: T | null) => void"
+            }
+          }
+        },
+        "clear": {
+          "name": "clear",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "table": {
+            "category": "methods",
+            "type": {
+              "summary": "() => void"
+            },
+            "defaultValue": {}
+          }
+        },
+        "focus": {
+          "name": "focus",
+          "description": "Focuses the input.",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "table": {
+            "category": "methods",
+            "type": {
+              "summary": "(options?: FocusOptions) => void"
+            },
+            "defaultValue": {}
+          }
+        },
+        "keepFocus": {
+          "name": "keepFocus",
+          "description": "Pressing anything but the input leaves focus where it is.",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "table": {
+            "category": "methods",
+            "type": {
+              "summary": "(event: Event) => void"
+            },
+            "defaultValue": {}
+          }
+        },
+        "openOrToggle": {
+          "name": "openOrToggle",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "table": {
+            "category": "methods",
+            "type": {
+              "summary": "({ target }: Event) => void"
+            },
+            "defaultValue": {}
+          }
+        },
+        "pickClicked": {
+          "name": "pickClicked",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "table": {
+            "category": "methods",
+            "type": {
+              "summary": "({ target }: Event) => void"
+            },
+            "defaultValue": {}
+          }
+        },
+        "pickOrMove": {
+          "name": "pickOrMove",
+          "description": "Enter picks the current option or settles free text; another key has moved in the list. The\ncombobox passes the keys on to the list, which has already handled them here.",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "table": {
+            "category": "methods",
+            "type": {
+              "summary": "({ key }: KeyboardEvent) => void"
+            },
+            "defaultValue": {}
+          }
+        },
+        "setText": {
+          "name": "setText",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "table": {
+            "category": "methods",
+            "type": {
+              "summary": "(text: string) => void"
+            },
+            "defaultValue": {}
+          }
+        },
+        "settleOnLeave": {
+          "name": "settleOnLeave",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "table": {
+            "category": "methods",
+            "type": {
+              "summary": "({ relatedTarget }: FocusEvent) => void"
+            },
+            "defaultValue": {}
+          }
+        },
+        "settleOrOpen": {
+          "name": "settleOrOpen",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "table": {
+            "category": "methods",
+            "type": {
+              "summary": "(event: KeyboardEvent) => void"
+            },
+            "defaultValue": {}
+          }
+        }
+      },
+      "apiDescription": "## Inputs\n\n```\nexport type LvAutocompleteInputs = {\n  /**\n   * Ids of your own that describe the autocomplete, besides the form field's.\n   *\n   * @default null\n   */\n  \"aria-describedby\"?: string | null;\n  /**\n   * Names the autocomplete outside a form field.\n   *\n   * @default null\n   */\n  \"aria-label\"?: string | null;\n  /**\n   * Names the autocomplete by other elements' ids, outside a form field.\n   *\n   * @default null\n   */\n  \"aria-labelledby\"?: string | null;\n  /**\n   * Whether two items are the same, to tick the value in the list: identity (`===`) by default.\n   * Compare ids when `search` answers with new objects each time.\n   */\n  compareWith?: (a: T, b: T) => boolean;\n  /**\n   * Set by `[formField]`, like the inputs below; set it yourself only without one.\n   *\n   * @default false\n   */\n  disabled?: boolean;\n  /** An item's text, in the list and in the field. Needed unless the items are strings. */\n  displayWith?: (item: T) => string;\n  /**\n   * Accepts text that was not picked, by turning it into a value: on Enter while no option is\n   * current, and when focus leaves the field. No option is current then until a key moves in the\n   * list.\n   *\n   * @default null\n   */\n  freeText?: ((text: string) => T | null) | null;\n  /**\n   * How many characters must be typed before the list shows results.\n   *\n   * @default 0\n   */\n  minChars?: number;\n  /**\n   * The items to choose from, filtered here by their text. Ignored when `search` is given.\n   *\n   * @default []\n   */\n  options?: readonly T[];\n  /**\n   * Refuses every change; the autocomplete stays focusable, and read-only is announced.\n   *\n   * @default false\n   */\n  readonly?: boolean;\n  /**\n   * Announces it as required and hides its clear button; it checks nothing itself.\n   *\n   * @default false\n   */\n  required?: boolean;\n  /**\n   * Finds the items for a text instead of `options`, as a promise or an observable. It is called\n   * once typing pauses, and when the list opens; an answer that comes too late is dropped.\n   *\n   * @default null\n   */\n  search?: LvAutocompleteSearch<T> | null;\n  /**\n   * The picked item, or `null`; with `freeText`, also what that made of the typed text. To refuse a\n   * pick, accept it first, then set your own value back after the next render (`afterNextRender`):\n   * if you set it back at once, Angular doesn't pass it down.\n   *\n   * @default null\n   */\n  value?: T | null; // two-way: [(value)]\n}\n```\n\n## Outputs\n\n```\nexport type LvAutocompleteOutputs = {\n  /** Emits when focus leaves the whole autocomplete. */\n  touch: void;\n  /**\n   * The picked item, or `null`; with `freeText`, also what that made of the typed text. To refuse a\n   * pick, accept it first, then set your own value back after the next render (`afterNextRender`):\n   * if you set it back at once, Angular doesn't pass it down.\n   */\n  valueChange: (e: T | null) => void;\n}\n```",
+      "angularComponentMeta": {
+        "name": "LvAutocomplete",
+        "selector": "lv-autocomplete",
+        "standalone": true,
+        "inputs": [
+          "aria-describedby",
+          "aria-label",
+          "aria-labelledby",
+          "compareWith",
+          "disabled",
+          "displayWith",
+          "freeText",
+          "minChars",
+          "options",
+          "readonly",
+          "required",
+          "search",
+          "value"
+        ],
+        "outputs": [
+          "touch",
+          "valueChange"
+        ],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

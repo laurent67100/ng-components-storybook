@@ -1,0 +1,18 @@
+{
+  "components": {
+    "internal-preferences-picker": {
+      "id": "internal-preferences-picker",
+      "name": "Preferencespicker",
+      "path": "./.storybook/guide/picker.stories.ts",
+      "stories": {}
+    }
+  },
+  "nonManifestStories": {
+    "internal-preferences-picker": {
+      "internal-preferences-picker--preferences-picker": {
+        "id": "internal-preferences-picker--preferences-picker",
+        "name": "Preferences Picker"
+      }
+    }
+  }
+}

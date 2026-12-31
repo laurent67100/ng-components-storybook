@@ -1,0 +1,141 @@
+{
+  "components": {
+    "display-photo-card": {
+      "id": "display-photo-card",
+      "path": "./projects/ui/src/lib/photo-card/photo-card.component.stories.ts",
+      "name": "PhotoCard",
+      "description": "A single photo tile for a gallery grid.\n\nRenders an image through `NgOptimizedImage` in `fill` mode — the intrinsic\ndimensions are unknown, so the surrounding frame defines the box and the image covers\nit. The consuming application provides an `IMAGE_LOADER`, which turns `src` plus each\nresponsive width into a real URL; that is what drives the `srcset`. The library itself\nstays backend-agnostic.",
+      "jsDocTags": {},
+      "argTypes": {
+        "alt": {
+          "name": "alt",
+          "description": "Alternative text for the image. Required for accessibility.",
+          "type": {
+            "name": "string",
+            "required": true
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        },
+        "aspectRatio": {
+          "name": "aspectRatio",
+          "description": "CSS `aspect-ratio` for the frame. Defaults to a square for a uniform grid.",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "1 / 1"
+            }
+          }
+        },
+        "caption": {
+          "name": "caption",
+          "description": "Optional title shown in the caption (e.g. the filename).",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": ""
+            }
+          }
+        },
+        "meta": {
+          "name": "meta",
+          "description": "Optional secondary line in the caption (e.g. size / date).",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": ""
+            }
+          }
+        },
+        "priority": {
+          "name": "priority",
+          "description": "Mark above-the-fold tiles as priority to optimise LCP (preloads, skips lazy-loading).",
+          "type": {
+            "name": "boolean"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": false
+            }
+          }
+        },
+        "sizes": {
+          "name": "sizes",
+          "description": "Responsive `sizes` hint forwarded to NgOptimizedImage, which refuses widths in `px`.",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "(max-width: 600px) 50vw, (max-width: 1200px) 33vw, 25vw"
+            }
+          }
+        },
+        "src": {
+          "name": "src",
+          "description": "Value handed to the configured image loader (e.g. a photo id or a URL).",
+          "type": {
+            "name": "string",
+            "required": true
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        }
+      },
+      "apiDescription": "## Inputs\n\n```\nexport type PhotoCardInputs = {\n  /** Alternative text for the image. Required for accessibility. */\n  alt: string;\n  /**\n   * CSS `aspect-ratio` for the frame. Defaults to a square for a uniform grid.\n   *\n   * @default 1 / 1\n   */\n  aspectRatio?: string;\n  /**\n   * Optional title shown in the caption (e.g. the filename).\n   *\n   * @default ''\n   */\n  caption?: string;\n  /**\n   * Optional secondary line in the caption (e.g. size / date).\n   *\n   * @default ''\n   */\n  meta?: string;\n  /**\n   * Mark above-the-fold tiles as priority to optimise LCP (preloads, skips lazy-loading).\n   *\n   * @default false\n   */\n  priority?: boolean;\n  /**\n   * Responsive `sizes` hint forwarded to NgOptimizedImage, which refuses widths in `px`.\n   *\n   * @default (max-width: 600px) 50vw, (max-width: 1200px) 33vw, 25vw\n   */\n  sizes?: string;\n  /** Value handed to the configured image loader (e.g. a photo id or a URL). */\n  src: string;\n}\n```",
+      "angularComponentMeta": {
+        "name": "PhotoCard",
+        "selector": "lv-photo-card",
+        "standalone": true,
+        "inputs": [
+          "alt",
+          "aspectRatio",
+          "caption",
+          "meta",
+          "priority",
+          "sizes",
+          "src"
+        ],
+        "outputs": [],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

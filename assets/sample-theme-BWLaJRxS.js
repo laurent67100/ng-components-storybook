@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-Cn6zMrT5.js";function sampleTheme(e){return(e.theme??`fallback`)===`fallback`?`slate`:null}function init_sample_theme(){return(init_sample_theme=e((()=>{})))()}export{sampleTheme as n,init_sample_theme as t};

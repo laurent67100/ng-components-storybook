@@ -1,0 +1,30 @@
+{
+  "components": {
+    "internal-guide-every-token": {
+      "id": "internal-guide-every-token",
+      "name": "Guide,everyToken",
+      "path": "./.storybook/guide/tokens.stories.ts",
+      "stories": {}
+    }
+  },
+  "nonManifestStories": {
+    "internal-guide-every-token": {
+      "internal-guide-every-token--derived": {
+        "id": "internal-guide-every-token--derived",
+        "name": "Derived"
+      },
+      "internal-guide-every-token--colours": {
+        "id": "internal-guide-every-token--colours",
+        "name": "Colours"
+      },
+      "internal-guide-every-token--shapes": {
+        "id": "internal-guide-every-token--shapes",
+        "name": "Shapes"
+      },
+      "internal-guide-every-token--layout": {
+        "id": "internal-guide-every-token--layout",
+        "name": "Layout"
+      }
+    }
+  }
+}

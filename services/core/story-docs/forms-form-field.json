@@ -1,0 +1,370 @@
+{
+  "components": {
+    "forms-form-field": {
+      "id": "forms-form-field",
+      "name": "LvFormField",
+      "path": "./projects/ui/forms/src/form-field/form-field.component.stories.ts",
+      "stories": {
+        "forms-form-field--empty": {
+          "id": "forms-form-field--empty",
+          "name": "Empty",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvFormField } from './form-field.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvFormField],\n  template: `<lv-form-field [hint]=\"''\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <lv-form-field-story ${STORY_FORM_BINDINGS} [label]=\"label\" [hint]=\"hint\" [control]=\"control\" [type]=\"type\" [placeholder]=\"placeholder\" [autocomplete]=\"autocomplete\" [countHint]=\"countHint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" [errorTemplate]=\"errorTemplate\" [asyncCheck]=\"asyncCheck\" /> `` could not be resolved statically.\nIncomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `label`, `control`, `type`, `placeholder`, `autocomplete`, `countHint`, `readOnly`, `disabledReason`, `errorTemplate`, `asyncCheck` could not be bound, since LvFormField declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvFormField } from './form-field.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvFormField],\n  template: `<lv-form-field [hint]=\"",
+            {
+              "kind": "bind",
+              "arg": "hint",
+              "text": "''"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ],
+          "description": "With nothing to say, the `dynamic` message line (the default) takes no space."
+        },
+        "forms-form-field--typing": {
+          "id": "forms-form-field--typing",
+          "name": "Typing",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvFormField } from './form-field.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvFormField],\n  template: `<lv-form-field [hint]=\"''\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <lv-form-field-story ${STORY_FORM_BINDINGS} [label]=\"label\" [hint]=\"hint\" [control]=\"control\" [type]=\"type\" [placeholder]=\"placeholder\" [autocomplete]=\"autocomplete\" [countHint]=\"countHint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" [errorTemplate]=\"errorTemplate\" [asyncCheck]=\"asyncCheck\" /> `` could not be resolved statically.\nIncomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `label`, `control`, `type`, `placeholder`, `autocomplete`, `countHint`, `readOnly`, `disabledReason`, `errorTemplate`, `asyncCheck` could not be bound, since LvFormField declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvFormField } from './form-field.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvFormField],\n  template: `<lv-form-field [hint]=\"",
+            {
+              "kind": "bind",
+              "arg": "hint",
+              "text": "''"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ],
+          "description": "Typing updates the signal form's value."
+        },
+        "forms-form-field--filled": {
+          "id": "forms-form-field--filled",
+          "name": "Filled",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvFormField } from './form-field.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvFormField],\n  template: `<lv-form-field [hint]=\"''\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <lv-form-field-story ${STORY_FORM_BINDINGS} [label]=\"label\" [hint]=\"hint\" [control]=\"control\" [type]=\"type\" [placeholder]=\"placeholder\" [autocomplete]=\"autocomplete\" [countHint]=\"countHint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" [errorTemplate]=\"errorTemplate\" [asyncCheck]=\"asyncCheck\" /> `` could not be resolved statically.\nIncomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `label`, `control`, `type`, `placeholder`, `autocomplete`, `countHint`, `readOnly`, `disabledReason`, `errorTemplate`, `asyncCheck` could not be bound, since LvFormField declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvFormField } from './form-field.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvFormField],\n  template: `<lv-form-field [hint]=\"",
+            {
+              "kind": "bind",
+              "arg": "hint",
+              "text": "''"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "forms-form-field--with-hint": {
+          "id": "forms-form-field--with-hint",
+          "name": "With Hint",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvFormField } from './form-field.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvFormField],\n  template: `<lv-form-field [hint]=\"'We only use it to reply to you.'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <lv-form-field-story ${STORY_FORM_BINDINGS} [label]=\"label\" [hint]=\"hint\" [control]=\"control\" [type]=\"type\" [placeholder]=\"placeholder\" [autocomplete]=\"autocomplete\" [countHint]=\"countHint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" [errorTemplate]=\"errorTemplate\" [asyncCheck]=\"asyncCheck\" /> `` could not be resolved statically.\nIncomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `label`, `control`, `type`, `placeholder`, `autocomplete`, `countHint`, `readOnly`, `disabledReason`, `errorTemplate`, `asyncCheck` could not be bound, since LvFormField declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvFormField } from './form-field.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvFormField],\n  template: `<lv-form-field [hint]=\"",
+            {
+              "kind": "bind",
+              "arg": "hint",
+              "text": "'We only use it to reply to you.'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ],
+          "description": "The hint describes the control."
+        },
+        "forms-form-field--hint-from-schema": {
+          "id": "forms-form-field--hint-from-schema",
+          "name": "Hint From Schema",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvFormField } from './form-field.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvFormField],\n  template: `<lv-form-field [hint]=\"''\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <lv-form-field-story ${STORY_FORM_BINDINGS} [label]=\"label\" [hint]=\"hint\" [control]=\"control\" [type]=\"type\" [placeholder]=\"placeholder\" [autocomplete]=\"autocomplete\" [countHint]=\"countHint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" [errorTemplate]=\"errorTemplate\" [asyncCheck]=\"asyncCheck\" /> `` could not be resolved statically.\nIncomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `label`, `control`, `type`, `placeholder`, `autocomplete`, `countHint`, `readOnly`, `disabledReason`, `errorTemplate`, `asyncCheck` could not be bound, since LvFormField declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvFormField } from './form-field.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvFormField],\n  template: `<lv-form-field [hint]=\"",
+            {
+              "kind": "bind",
+              "arg": "hint",
+              "text": "''"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ],
+          "description": "A hint that follows the value, set through `LV_HINT` in the schema."
+        },
+        "forms-form-field--required": {
+          "id": "forms-form-field--required",
+          "name": "Required",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvFormField } from './form-field.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvFormField],\n  template: `<lv-form-field [hint]=\"''\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <lv-form-field-story ${STORY_FORM_BINDINGS} [label]=\"label\" [hint]=\"hint\" [control]=\"control\" [type]=\"type\" [placeholder]=\"placeholder\" [autocomplete]=\"autocomplete\" [countHint]=\"countHint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" [errorTemplate]=\"errorTemplate\" [asyncCheck]=\"asyncCheck\" /> `` could not be resolved statically.\nIncomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `label`, `control`, `type`, `placeholder`, `autocomplete`, `countHint`, `readOnly`, `disabledReason`, `errorTemplate`, `asyncCheck` could not be bound, since LvFormField declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvFormField } from './form-field.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvFormField],\n  template: `<lv-form-field [hint]=\"",
+            {
+              "kind": "bind",
+              "arg": "hint",
+              "text": "''"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ],
+          "description": "The marker is visible; screen readers hear \"required\" from the control itself."
+        },
+        "forms-form-field--required-marker-hidden": {
+          "id": "forms-form-field--required-marker-hidden",
+          "name": "Required Marker Hidden",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvFormField } from './form-field.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvFormField],\n  template: `<lv-form-field [hint]=\"''\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <lv-form-field-story ${STORY_FORM_BINDINGS} [label]=\"label\" [hint]=\"hint\" [control]=\"control\" [type]=\"type\" [placeholder]=\"placeholder\" [autocomplete]=\"autocomplete\" [countHint]=\"countHint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" [errorTemplate]=\"errorTemplate\" [asyncCheck]=\"asyncCheck\" /> `` could not be resolved statically.\nIncomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `label`, `control`, `type`, `placeholder`, `autocomplete`, `countHint`, `readOnly`, `disabledReason`, `errorTemplate`, `asyncCheck` could not be bound, since LvFormField declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvFormField } from './form-field.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvFormField],\n  template: `<lv-form-field [hint]=\"",
+            {
+              "kind": "bind",
+              "arg": "hint",
+              "text": "''"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ],
+          "description": "`provideLvFormFieldOptions({ requiredMarker: false })`: no marker, still announced."
+        },
+        "forms-form-field--disabled": {
+          "id": "forms-form-field--disabled",
+          "name": "Disabled",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvFormField } from './form-field.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvFormField],\n  template: `<lv-form-field [hint]=\"'We only use it to reply to you.'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <lv-form-field-story ${STORY_FORM_BINDINGS} [label]=\"label\" [hint]=\"hint\" [control]=\"control\" [type]=\"type\" [placeholder]=\"placeholder\" [autocomplete]=\"autocomplete\" [countHint]=\"countHint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" [errorTemplate]=\"errorTemplate\" [asyncCheck]=\"asyncCheck\" /> `` could not be resolved statically.\nIncomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `label`, `control`, `type`, `placeholder`, `autocomplete`, `countHint`, `readOnly`, `disabledReason`, `errorTemplate`, `asyncCheck` could not be bound, since LvFormField declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvFormField } from './form-field.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvFormField],\n  template: `<lv-form-field [hint]=\"",
+            {
+              "kind": "bind",
+              "arg": "hint",
+              "text": "'We only use it to reply to you.'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ],
+          "description": "A disabled field shows the schema's reason in place of its hint."
+        },
+        "forms-form-field--read-only": {
+          "id": "forms-form-field--read-only",
+          "name": "Read Only",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvFormField } from './form-field.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvFormField],\n  template: `<lv-form-field [hint]=\"'Set by your organisation'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <lv-form-field-story ${STORY_FORM_BINDINGS} [label]=\"label\" [hint]=\"hint\" [control]=\"control\" [type]=\"type\" [placeholder]=\"placeholder\" [autocomplete]=\"autocomplete\" [countHint]=\"countHint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" [errorTemplate]=\"errorTemplate\" [asyncCheck]=\"asyncCheck\" /> `` could not be resolved statically.\nIncomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `label`, `control`, `type`, `placeholder`, `autocomplete`, `countHint`, `readOnly`, `disabledReason`, `errorTemplate`, `asyncCheck` could not be bound, since LvFormField declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvFormField } from './form-field.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvFormField],\n  template: `<lv-form-field [hint]=\"",
+            {
+              "kind": "bind",
+              "arg": "hint",
+              "text": "'Set by your organisation'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ],
+          "description": "A read-only field keeps its value at full contrast, with a dashed border and no fill."
+        },
+        "forms-form-field--error-after-touch": {
+          "id": "forms-form-field--error-after-touch",
+          "name": "Error After Touch",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvFormField } from './form-field.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvFormField],\n  template: `<lv-form-field [hint]=\"''\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <lv-form-field-story ${STORY_FORM_BINDINGS} [label]=\"label\" [hint]=\"hint\" [control]=\"control\" [type]=\"type\" [placeholder]=\"placeholder\" [autocomplete]=\"autocomplete\" [countHint]=\"countHint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" [errorTemplate]=\"errorTemplate\" [asyncCheck]=\"asyncCheck\" /> `` could not be resolved statically.\nIncomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `label`, `control`, `type`, `placeholder`, `autocomplete`, `countHint`, `readOnly`, `disabledReason`, `errorTemplate`, `asyncCheck` could not be bound, since LvFormField declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvFormField } from './form-field.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvFormField],\n  template: `<lv-form-field [hint]=\"",
+            {
+              "kind": "bind",
+              "arg": "hint",
+              "text": "''"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ],
+          "description": "A required field shows its error only once touched: not while it is edited and emptied, only\nafter focus leaves it. The error then describes the field, which is marked invalid, and is\nannounced once through the shared announcer."
+        },
+        "forms-form-field--error-after-submit": {
+          "id": "forms-form-field--error-after-submit",
+          "name": "Error After Submit",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvFormField } from './form-field.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvFormField],\n  template: `<lv-form-field [hint]=\"''\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <lv-form-field-story ${STORY_FORM_BINDINGS} [label]=\"label\" [hint]=\"hint\" [control]=\"control\" [type]=\"type\" [placeholder]=\"placeholder\" [autocomplete]=\"autocomplete\" [countHint]=\"countHint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" [errorTemplate]=\"errorTemplate\" [asyncCheck]=\"asyncCheck\" /> `` could not be resolved statically.\nIncomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `label`, `control`, `type`, `placeholder`, `autocomplete`, `countHint`, `readOnly`, `disabledReason`, `errorTemplate`, `asyncCheck` could not be bound, since LvFormField declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvFormField } from './form-field.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvFormField],\n  template: `<lv-form-field [hint]=\"",
+            {
+              "kind": "bind",
+              "arg": "hint",
+              "text": "''"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ],
+          "description": "A failed submit touches every field, so their errors show."
+        },
+        "forms-form-field--error-updates-while-editing": {
+          "id": "forms-form-field--error-updates-while-editing",
+          "name": "Error Updates While Editing",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvFormField } from './form-field.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvFormField],\n  template: `<lv-form-field [hint]=\"''\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <lv-form-field-story ${STORY_FORM_BINDINGS} [label]=\"label\" [hint]=\"hint\" [control]=\"control\" [type]=\"type\" [placeholder]=\"placeholder\" [autocomplete]=\"autocomplete\" [countHint]=\"countHint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" [errorTemplate]=\"errorTemplate\" [asyncCheck]=\"asyncCheck\" /> `` could not be resolved statically.\nIncomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `label`, `control`, `type`, `placeholder`, `autocomplete`, `countHint`, `readOnly`, `disabledReason`, `errorTemplate`, `asyncCheck` could not be bound, since LvFormField declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvFormField } from './form-field.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvFormField],\n  template: `<lv-form-field [hint]=\"",
+            {
+              "kind": "bind",
+              "arg": "hint",
+              "text": "''"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ],
+          "description": "One error at a time, the first, updated as the user edits."
+        },
+        "forms-form-field--error-from-template": {
+          "id": "forms-form-field--error-from-template",
+          "name": "Error From Template",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvFormField } from './form-field.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvFormField],\n  template: `<lv-form-field [hint]=\"''\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <lv-form-field-story ${STORY_FORM_BINDINGS} [label]=\"label\" [hint]=\"hint\" [control]=\"control\" [type]=\"type\" [placeholder]=\"placeholder\" [autocomplete]=\"autocomplete\" [countHint]=\"countHint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" [errorTemplate]=\"errorTemplate\" [asyncCheck]=\"asyncCheck\" /> `` could not be resolved statically.\nIncomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `label`, `control`, `type`, `placeholder`, `autocomplete`, `countHint`, `readOnly`, `disabledReason`, `errorTemplate`, `asyncCheck` could not be bound, since LvFormField declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvFormField } from './form-field.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvFormField],\n  template: `<lv-form-field [hint]=\"",
+            {
+              "kind": "bind",
+              "arg": "hint",
+              "text": "''"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ],
+          "description": "The field's own `lvError` template wins over every other wording."
+        },
+        "forms-form-field--checking": {
+          "id": "forms-form-field--checking",
+          "name": "Checking",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvFormField } from './form-field.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvFormField],\n  template: `<lv-form-field [hint]=\"''\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <lv-form-field-story ${STORY_FORM_BINDINGS} [label]=\"label\" [hint]=\"hint\" [control]=\"control\" [type]=\"type\" [placeholder]=\"placeholder\" [autocomplete]=\"autocomplete\" [countHint]=\"countHint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" [errorTemplate]=\"errorTemplate\" [asyncCheck]=\"asyncCheck\" /> `` could not be resolved statically.\nIncomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `label`, `control`, `type`, `placeholder`, `autocomplete`, `countHint`, `readOnly`, `disabledReason`, `errorTemplate`, `asyncCheck` could not be bound, since LvFormField declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvFormField } from './form-field.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvFormField],\n  template: `<lv-form-field [hint]=\"",
+            {
+              "kind": "bind",
+              "arg": "hint",
+              "text": "''"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ],
+          "description": "An async check runs: a spinner with a spoken name shows until it answers."
+        },
+        "forms-form-field--checking-keeps-the-error": {
+          "id": "forms-form-field--checking-keeps-the-error",
+          "name": "Checking Keeps The Error",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvFormField } from './form-field.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvFormField],\n  template: `<lv-form-field [hint]=\"''\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <lv-form-field-story ${STORY_FORM_BINDINGS} [label]=\"label\" [hint]=\"hint\" [control]=\"control\" [type]=\"type\" [placeholder]=\"placeholder\" [autocomplete]=\"autocomplete\" [countHint]=\"countHint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" [errorTemplate]=\"errorTemplate\" [asyncCheck]=\"asyncCheck\" /> `` could not be resolved statically.\nIncomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `label`, `control`, `type`, `placeholder`, `autocomplete`, `countHint`, `readOnly`, `disabledReason`, `errorTemplate`, `asyncCheck` could not be bound, since LvFormField declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvFormField } from './form-field.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvFormField],\n  template: `<lv-form-field [hint]=\"",
+            {
+              "kind": "bind",
+              "arg": "hint",
+              "text": "''"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ],
+          "description": "The previous error stays while the check runs again, so it neither flickers nor repeats."
+        },
+        "forms-form-field--long-message": {
+          "id": "forms-form-field--long-message",
+          "name": "Long Message",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvFormField } from './form-field.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvFormField],\n  template: `<lv-form-field [hint]=\"hint\" />`,\n})\nexport class DemoComponent {\n  hint = 'We use your email address only to reply to this message and never share it with anyone, ' +\n  'including https://a-very-long-domain-name-that-has-no-break-opportunity.example.com.';\n}",
+          "warning": "Incomplete snippet: `` <lv-form-field-story ${STORY_FORM_BINDINGS} [label]=\"label\" [hint]=\"hint\" [control]=\"control\" [type]=\"type\" [placeholder]=\"placeholder\" [autocomplete]=\"autocomplete\" [countHint]=\"countHint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" [errorTemplate]=\"errorTemplate\" [asyncCheck]=\"asyncCheck\" /> `` could not be resolved statically.\nIncomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `label`, `control`, `type`, `placeholder`, `autocomplete`, `countHint`, `readOnly`, `disabledReason`, `errorTemplate`, `asyncCheck` could not be bound, since LvFormField declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvFormField } from './form-field.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvFormField],\n  template: `<lv-form-field [hint]=\"hint\" />`,\n})\nexport class DemoComponent {\n  hint = ",
+            {
+              "kind": "field",
+              "arg": "hint",
+              "text": "'We use your email address only to reply to this message and never share it with anyone, ' +\n  'including https://a-very-long-domain-name-that-has-no-break-opportunity.example.com.'"
+            },
+            ";\n}"
+          ],
+          "description": "Long messages wrap, never cut off, even a long unbroken URL."
+        },
+        "forms-form-field--fixed-message-line": {
+          "id": "forms-form-field--fixed-message-line",
+          "name": "Fixed Message Line",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvFormField } from './form-field.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvFormField],\n  template: `<lv-form-field [hint]=\"''\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <lv-form-field-story ${STORY_FORM_BINDINGS} [label]=\"label\" [hint]=\"hint\" [control]=\"control\" [type]=\"type\" [placeholder]=\"placeholder\" [autocomplete]=\"autocomplete\" [countHint]=\"countHint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" [errorTemplate]=\"errorTemplate\" [asyncCheck]=\"asyncCheck\" /> `` could not be resolved statically.\nIncomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `label`, `control`, `type`, `placeholder`, `autocomplete`, `countHint`, `readOnly`, `disabledReason`, `errorTemplate`, `asyncCheck` could not be bound, since LvFormField declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvFormField } from './form-field.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvFormField],\n  template: `<lv-form-field [hint]=\"",
+            {
+              "kind": "bind",
+              "arg": "hint",
+              "text": "''"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ],
+          "description": "`provideLvFormFieldOptions({ messageLine: 'fixed' })`: the line keeps its space."
+        },
+        "forms-form-field--messages-in-a-form": {
+          "id": "forms-form-field--messages-in-a-form",
+          "name": "Messages In A Form",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvFormField } from './form-field.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvFormField],\n  template: `<lv-messages-in-a-form-story />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `label`, `control`, `type`, `placeholder`, `autocomplete`, `countHint`, `readOnly`, `disabledReason`, `errorTemplate`, `asyncCheck` could not be bound, since LvFormField declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvFormField } from './form-field.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvFormField],\n  template: `<lv-messages-in-a-form-story />`,\n})\nexport class DemoComponent {}"
+          ],
+          "description": "An error message eases what is below it down, and back up when it goes. Where there is a hint,\nthe error fades in over it, and the line grows only if the error needs more lines. With reduced\nmotion both show at once."
+        },
+        "forms-form-field--messages-ease-in-and-out": {
+          "id": "forms-form-field--messages-ease-in-and-out",
+          "name": "Messages Ease In And Out",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvFormField } from './form-field.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvFormField],\n  template: `<lv-messages-in-a-form-story />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `label`, `control`, `type`, `placeholder`, `autocomplete`, `countHint`, `readOnly`, `disabledReason`, `errorTemplate`, `asyncCheck` could not be bound, since LvFormField declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvFormField } from './form-field.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvFormField],\n  template: `<lv-messages-in-a-form-story />`,\n})\nexport class DemoComponent {}"
+          ],
+          "description": "Halfway through opening and closing, over a hint and without one."
+        },
+        "forms-form-field--textarea": {
+          "id": "forms-form-field--textarea",
+          "name": "Textarea",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvFormField } from './form-field.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvFormField],\n  template: `<lv-form-field [hint]=\"'Keep it short'\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <lv-form-field-story ${STORY_FORM_BINDINGS} [label]=\"label\" [hint]=\"hint\" [control]=\"control\" [type]=\"type\" [placeholder]=\"placeholder\" [autocomplete]=\"autocomplete\" [countHint]=\"countHint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" [errorTemplate]=\"errorTemplate\" [asyncCheck]=\"asyncCheck\" /> `` could not be resolved statically.\nIncomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `label`, `control`, `type`, `placeholder`, `autocomplete`, `countHint`, `readOnly`, `disabledReason`, `errorTemplate`, `asyncCheck` could not be bound, since LvFormField declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvFormField } from './form-field.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvFormField],\n  template: `<lv-form-field [hint]=\"",
+            {
+              "kind": "bind",
+              "arg": "hint",
+              "text": "'Keep it short'"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "forms-form-field--french-texts": {
+          "id": "forms-form-field--french-texts",
+          "name": "French Texts",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvFormField } from './form-field.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvFormField],\n  template: `<lv-form-field [hint]=\"''\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <lv-form-field-story ${STORY_FORM_BINDINGS} [label]=\"label\" [hint]=\"hint\" [control]=\"control\" [type]=\"type\" [placeholder]=\"placeholder\" [autocomplete]=\"autocomplete\" [countHint]=\"countHint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" [errorTemplate]=\"errorTemplate\" [asyncCheck]=\"asyncCheck\" /> `` could not be resolved statically.\nIncomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `label`, `control`, `type`, `placeholder`, `autocomplete`, `countHint`, `readOnly`, `disabledReason`, `errorTemplate`, `asyncCheck` could not be bound, since LvFormField declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvFormField } from './form-field.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvFormField],\n  template: `<lv-form-field [hint]=\"",
+            {
+              "kind": "bind",
+              "arg": "hint",
+              "text": "''"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ],
+          "description": "The French texts (`lvFormsFr`) given to `provideLvFormTexts`."
+        },
+        "forms-form-field--number-input": {
+          "id": "forms-form-field--number-input",
+          "name": "Number Input",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvFormField } from './form-field.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvFormField],\n  template: `<lv-number-field-story />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `label`, `control`, `type`, `placeholder`, `autocomplete`, `countHint`, `readOnly`, `disabledReason`, `errorTemplate`, `asyncCheck` could not be bound, since LvFormField declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvFormField } from './form-field.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvFormField],\n  template: `<lv-number-field-story />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "forms-form-field--number-input-states": {
+          "id": "forms-form-field--number-input-states",
+          "name": "Number Input States",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvFormField } from './form-field.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvFormField],\n  template: `<lv-number-states-story />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `label`, `control`, `type`, `placeholder`, `autocomplete`, `countHint`, `readOnly`, `disabledReason`, `errorTemplate`, `asyncCheck` could not be bound, since LvFormField declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvFormField } from './form-field.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvFormField],\n  template: `<lv-number-states-story />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "forms-form-field--input-alone": {
+          "id": "forms-form-field--input-alone",
+          "name": "Input Alone",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvFormField } from './form-field.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvFormField],\n  template: `<lv-search-story />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `label`, `control`, `type`, `placeholder`, `autocomplete`, `countHint`, `readOnly`, `disabledReason`, `errorTemplate`, `asyncCheck` could not be bound, since LvFormField declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvFormField } from './form-field.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvFormField],\n  template: `<lv-search-story />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "forms-form-field--custom-control": {
+          "id": "forms-form-field--custom-control",
+          "name": "Custom Control",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvFormField } from './form-field.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvFormField],\n  template: `<lv-custom-control-story />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `label`, `control`, `type`, `placeholder`, `autocomplete`, `countHint`, `readOnly`, `disabledReason`, `errorTemplate`, `asyncCheck` could not be bound, since LvFormField declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvFormField } from './form-field.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvFormField],\n  template: `<lv-custom-control-story />`,\n})\nexport class DemoComponent {}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

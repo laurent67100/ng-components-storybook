@@ -1,0 +1,107 @@
+{
+  "components": {
+    "actions-button": {
+      "id": "actions-button",
+      "path": "./projects/ui/src/lib/button/button.component.stories.ts",
+      "name": "Button",
+      "description": "Button styling applied to a native `<button>` or `<a>` via an attribute selector, so it\nkeeps full native semantics, focus behaviour and (for links) routing. Themed entirely\nthrough `--lv-*` tokens.",
+      "jsDocTags": {
+        "example": [
+          "```html\n<button lvButton variant=\"primary\" (click)=\"save()\">Save</button>\n<a lvButton variant=\"ghost\" routerLink=\"/contact\">Contact</a>\n```\n\nA secondary button can end with what it does, marked `button-action`: a pill of its own under the pointer. In a feel\nwith light, such as Lumen, such a button has the light too, which a plain secondary or a danger button never has.\n\n```html\n<button lvButton variant=\"secondary\">Let us choose <span button-action>Try it</span></button>\n```"
+        ]
+      },
+      "argTypes": {
+        "block": {
+          "name": "block",
+          "description": "Stretch to the full width of the container.",
+          "type": {
+            "name": "boolean"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": false
+            }
+          }
+        },
+        "loading": {
+          "name": "loading",
+          "description": "Show a spinner, mark the control busy and unavailable to assistive technology, and block its\nactivation: no click, form submission or navigation. It keeps focus, unlike a `disabled` one.",
+          "type": {
+            "name": "boolean"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": false
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "Size preset.",
+          "type": {
+            "name": "enum",
+            "value": [
+              "sm",
+              "md",
+              "lg"
+            ]
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "ButtonSize"
+            },
+            "defaultValue": {
+              "summary": "md"
+            }
+          }
+        },
+        "variant": {
+          "name": "variant",
+          "description": "Visual style.",
+          "type": {
+            "name": "enum",
+            "value": [
+              "primary",
+              "secondary",
+              "ghost",
+              "danger"
+            ]
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "ButtonVariant"
+            },
+            "defaultValue": {
+              "summary": "primary"
+            }
+          }
+        }
+      },
+      "apiDescription": "## Inputs\n\n```\nexport type ButtonInputs = {\n  /**\n   * Stretch to the full width of the container.\n   *\n   * @default false\n   */\n  block?: boolean;\n  /**\n   * Show a spinner, mark the control busy and unavailable to assistive technology, and block its\n   * activation: no click, form submission or navigation. It keeps focus, unlike a `disabled` one.\n   *\n   * @default false\n   */\n  loading?: boolean;\n  /**\n   * Size preset.\n   *\n   * @default md\n   */\n  size?: ButtonSize;\n  /**\n   * Visual style.\n   *\n   * @default primary\n   */\n  variant?: ButtonVariant;\n}\n```",
+      "angularComponentMeta": {
+        "name": "Button",
+        "selector": "button[lvButton], a[lvButton]",
+        "standalone": true,
+        "inputs": [
+          "block",
+          "loading",
+          "size",
+          "variant"
+        ],
+        "outputs": [],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

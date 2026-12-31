@@ -1,0 +1,164 @@
+{
+  "components": {
+    "forms-date-and-time": {
+      "id": "forms-date-and-time",
+      "name": "LvInput",
+      "path": "./projects/ui/forms/src/input/date-time.stories.ts",
+      "stories": {
+        "forms-date-and-time--empty": {
+          "id": "forms-date-and-time--empty",
+          "name": "Empty",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvInput } from './input.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvInput],\n  template: `<input lvInput />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <lv-date-time-story ${STORY_FORM_BINDINGS} [type]=\"type\" [label]=\"label\" [hint]=\"hint\" [min]=\"min\" [max]=\"max\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `type`, `label`, `hint`, `min`, `max`, `readOnly`, `disabledReason` could not be bound, since LvInput declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvInput } from './input.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvInput],\n  template: `<input lvInput />`,\n})\nexport class DemoComponent {}"
+          ],
+          "description": "Empty, the browser shows its date format, muted like a placeholder."
+        },
+        "forms-date-and-time--filled": {
+          "id": "forms-date-and-time--filled",
+          "name": "Filled",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvInput } from './input.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvInput],\n  template: `<input lvInput />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <lv-date-time-story ${STORY_FORM_BINDINGS} [type]=\"type\" [label]=\"label\" [hint]=\"hint\" [min]=\"min\" [max]=\"max\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `type`, `label`, `hint`, `min`, `max`, `readOnly`, `disabledReason` could not be bound, since LvInput declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvInput } from './input.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvInput],\n  template: `<input lvInput />`,\n})\nexport class DemoComponent {}"
+          ],
+          "description": "The form holds an ISO string; the browser shows it in the user's own format."
+        },
+        "forms-date-and-time--editing": {
+          "id": "forms-date-and-time--editing",
+          "name": "Editing",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvInput } from './input.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvInput],\n  template: `<input lvInput />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <lv-date-time-story ${STORY_FORM_BINDINGS} [type]=\"type\" [label]=\"label\" [hint]=\"hint\" [min]=\"min\" [max]=\"max\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `type`, `label`, `hint`, `min`, `max`, `readOnly`, `disabledReason` could not be bound, since LvInput declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvInput } from './input.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvInput],\n  template: `<input lvInput />`,\n})\nexport class DemoComponent {}"
+          ],
+          "description": "A date picked in the browser's calendar, then cleared."
+        },
+        "forms-date-and-time--focused": {
+          "id": "forms-date-and-time--focused",
+          "name": "Focused",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvInput } from './input.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvInput],\n  template: `<input lvInput />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <lv-date-time-story ${STORY_FORM_BINDINGS} [type]=\"type\" [label]=\"label\" [hint]=\"hint\" [min]=\"min\" [max]=\"max\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `type`, `label`, `hint`, `min`, `max`, `readOnly`, `disabledReason` could not be bound, since LvInput declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvInput } from './input.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvInput],\n  template: `<input lvInput />`,\n})\nexport class DemoComponent {}"
+          ],
+          "description": "Focus highlights one part of the date, which the arrow keys change."
+        },
+        "forms-date-and-time--with-hint": {
+          "id": "forms-date-and-time--with-hint",
+          "name": "With Hint",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvInput } from './input.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvInput],\n  template: `<input lvInput />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <lv-date-time-story ${STORY_FORM_BINDINGS} [type]=\"type\" [label]=\"label\" [hint]=\"hint\" [min]=\"min\" [max]=\"max\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `type`, `label`, `hint`, `min`, `max`, `readOnly`, `disabledReason` could not be bound, since LvInput declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvInput } from './input.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvInput],\n  template: `<input lvInput />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "forms-date-and-time--required": {
+          "id": "forms-date-and-time--required",
+          "name": "Required",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvInput } from './input.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvInput],\n  template: `<input lvInput />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <lv-date-time-story ${STORY_FORM_BINDINGS} [type]=\"type\" [label]=\"label\" [hint]=\"hint\" [min]=\"min\" [max]=\"max\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `type`, `label`, `hint`, `min`, `max`, `readOnly`, `disabledReason` could not be bound, since LvInput declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvInput } from './input.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvInput],\n  template: `<input lvInput />`,\n})\nexport class DemoComponent {}"
+          ],
+          "description": "Not reported as invalid before its error shows, although the browser says so for a date."
+        },
+        "forms-date-and-time--invalid": {
+          "id": "forms-date-and-time--invalid",
+          "name": "Invalid",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvInput } from './input.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvInput],\n  template: `<input lvInput />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <lv-date-time-story ${STORY_FORM_BINDINGS} [type]=\"type\" [label]=\"label\" [hint]=\"hint\" [min]=\"min\" [max]=\"max\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `type`, `label`, `hint`, `min`, `max`, `readOnly`, `disabledReason` could not be bound, since LvInput declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvInput } from './input.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvInput],\n  template: `<input lvInput />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "forms-date-and-time--out-of-range": {
+          "id": "forms-date-and-time--out-of-range",
+          "name": "Out Of Range",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvInput } from './input.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvInput],\n  template: `<input lvInput />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <lv-date-time-story ${STORY_FORM_BINDINGS} [type]=\"type\" [label]=\"label\" [hint]=\"hint\" [min]=\"min\" [max]=\"max\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `type`, `label`, `hint`, `min`, `max`, `readOnly`, `disabledReason` could not be bound, since LvInput declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvInput } from './input.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvInput],\n  template: `<input lvInput />`,\n})\nexport class DemoComponent {}"
+          ],
+          "description": "The rules also set the input's `min` and `max`, so its calendar offers only these days."
+        },
+        "forms-date-and-time--disabled": {
+          "id": "forms-date-and-time--disabled",
+          "name": "Disabled",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvInput } from './input.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvInput],\n  template: `<input lvInput />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <lv-date-time-story ${STORY_FORM_BINDINGS} [type]=\"type\" [label]=\"label\" [hint]=\"hint\" [min]=\"min\" [max]=\"max\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `type`, `label`, `hint`, `min`, `max`, `readOnly`, `disabledReason` could not be bound, since LvInput declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvInput } from './input.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvInput],\n  template: `<input lvInput />`,\n})\nexport class DemoComponent {}"
+          ],
+          "description": "With a reason, shown in place of the hint."
+        },
+        "forms-date-and-time--read-only": {
+          "id": "forms-date-and-time--read-only",
+          "name": "Read Only",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvInput } from './input.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvInput],\n  template: `<input lvInput />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <lv-date-time-story ${STORY_FORM_BINDINGS} [type]=\"type\" [label]=\"label\" [hint]=\"hint\" [min]=\"min\" [max]=\"max\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `type`, `label`, `hint`, `min`, `max`, `readOnly`, `disabledReason` could not be bound, since LvInput declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvInput } from './input.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvInput],\n  template: `<input lvInput />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "forms-date-and-time--time": {
+          "id": "forms-date-and-time--time",
+          "name": "Time",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvInput } from './input.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvInput],\n  template: `<input lvInput />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <lv-date-time-story ${STORY_FORM_BINDINGS} [type]=\"type\" [label]=\"label\" [hint]=\"hint\" [min]=\"min\" [max]=\"max\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `type`, `label`, `hint`, `min`, `max`, `readOnly`, `disabledReason` could not be bound, since LvInput declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvInput } from './input.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvInput],\n  template: `<input lvInput />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "forms-date-and-time--empty-time": {
+          "id": "forms-date-and-time--empty-time",
+          "name": "Empty Time",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvInput } from './input.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvInput],\n  template: `<input lvInput />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <lv-date-time-story ${STORY_FORM_BINDINGS} [type]=\"type\" [label]=\"label\" [hint]=\"hint\" [min]=\"min\" [max]=\"max\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `type`, `label`, `hint`, `min`, `max`, `readOnly`, `disabledReason` could not be bound, since LvInput declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvInput } from './input.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvInput],\n  template: `<input lvInput />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "forms-date-and-time--time-out-of-range": {
+          "id": "forms-date-and-time--time-out-of-range",
+          "name": "Time Out Of Range",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvInput } from './input.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvInput],\n  template: `<input lvInput />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <lv-date-time-story ${STORY_FORM_BINDINGS} [type]=\"type\" [label]=\"label\" [hint]=\"hint\" [min]=\"min\" [max]=\"max\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `type`, `label`, `hint`, `min`, `max`, `readOnly`, `disabledReason` could not be bound, since LvInput declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvInput } from './input.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvInput],\n  template: `<input lvInput />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "forms-date-and-time--french-texts": {
+          "id": "forms-date-and-time--french-texts",
+          "name": "French Texts",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvInput } from './input.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvInput],\n  template: `<input lvInput />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <lv-date-time-story ${STORY_FORM_BINDINGS} [type]=\"type\" [label]=\"label\" [hint]=\"hint\" [min]=\"min\" [max]=\"max\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `type`, `label`, `hint`, `min`, `max`, `readOnly`, `disabledReason` could not be bound, since LvInput declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvInput } from './input.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvInput],\n  template: `<input lvInput />`,\n})\nexport class DemoComponent {}"
+          ],
+          "description": "The error in French; the date itself follows the browser's language, not the texts'."
+        },
+        "forms-date-and-time--date-range": {
+          "id": "forms-date-and-time--date-range",
+          "name": "Date Range",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvInput } from './input.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvInput],\n  template: `<lv-date-range-story />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `type`, `label`, `hint`, `min`, `max`, `readOnly`, `disabledReason` could not be bound, since LvInput declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvInput } from './input.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvInput],\n  template: `<lv-date-range-story />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "forms-date-and-time--alone": {
+          "id": "forms-date-and-time--alone",
+          "name": "Alone",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvInput } from './input.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvInput],\n  template: `<lv-date-alone-story />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `type`, `label`, `hint`, `min`, `max`, `readOnly`, `disabledReason` could not be bound, since LvInput declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvInput } from './input.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvInput],\n  template: `<lv-date-alone-story />`,\n})\nexport class DemoComponent {}"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

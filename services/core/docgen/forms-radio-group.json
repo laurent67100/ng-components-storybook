@@ -1,0 +1,321 @@
+{
+  "components": {
+    "forms-radio-group": {
+      "id": "forms-radio-group",
+      "path": "./projects/ui/forms/src/radio-group/radio-group.component.stories.ts",
+      "name": "LvRadioGroup",
+      "description": "A choice of one option: a **Custom control** whose value is the chosen `lv-radio`'s `[value]`,\nor `null`. Place the `lv-radio`s anywhere inside, in your own layout or components: directly\ninside, they stack. A value that matches no option is kept, and no radio is checked.\n\nBind it with `[formField]` inside an `lv-form-field`, whose `lv-label` names the group; or use\nit alone with `[(value)]` or `[formField]` and an `aria-label`. Angular's `required()` counts\n`false` and `''` as missing, so don't use them as the value of an option of a required group.\n\nThe radios are native: the group is one tab stop, and the arrow keys move and select. The\nfield is touched once focus leaves the whole group. Read-only is part of the group's\ndescription besides `aria-readonly`, which NVDA doesn't read on a `role=\"radiogroup\"`.\n\nTokens: those of `lv-radio`.",
+      "jsDocTags": {
+        "example": [
+          "```html\n<lv-form-field hint=\"You can change it later\">\n  <lv-label>Plan</lv-label>\n  <lv-radio-group [formField]=\"form.plan\">\n    <lv-radio value=\"free\">Free</lv-radio>\n    <lv-radio value=\"team\">Team</lv-radio>\n  </lv-radio-group>\n</lv-form-field>\n```"
+        ]
+      },
+      "argTypes": {
+        "inField": {
+          "name": "inField",
+          "type": {
+            "name": "boolean"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {}
+          }
+        },
+        "readonlyId": {
+          "name": "readonlyId",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        },
+        "showReadonly": {
+          "name": "showReadonly",
+          "description": "As in the form field, disabled goes before read-only.",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "Signal<boolean>"
+            },
+            "defaultValue": {}
+          }
+        },
+        "texts": {
+          "name": "texts",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "{ text: <K extends keyof LvFormUiTexts>(key: K) => LvFormUiTexts[K]; message: (error: ValidationError) => string; }"
+            },
+            "defaultValue": {}
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "Set by `[formField]`, like the inputs below; set it yourself only without one.",
+          "type": {
+            "name": "boolean"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": false
+            }
+          }
+        },
+        "readonly": {
+          "name": "readonly",
+          "description": "Refuses every change; the options stay focusable, and read-only is announced.",
+          "type": {
+            "name": "boolean"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": false
+            }
+          }
+        },
+        "required": {
+          "name": "required",
+          "description": "Announces the group as required; it checks nothing itself.",
+          "type": {
+            "name": "boolean"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": false
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "The chosen option's value, compared by identity (`===`), or `null`. To refuse a choice,\naccept it first, then set your own value back after the next render (`afterNextRender`): if you\nset it back at once, Angular doesn't pass it down.",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "T | null"
+            },
+            "defaultValue": {
+              "summary": null
+            }
+          }
+        },
+        "touch": {
+          "name": "touch",
+          "description": "Emits when focus leaves the whole group.",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "action": "touch",
+          "table": {
+            "category": "outputs",
+            "type": {
+              "summary": "void"
+            },
+            "defaultValue": {}
+          }
+        },
+        "valueChange": {
+          "name": "valueChange",
+          "description": "The chosen option's value, compared by identity (`===`), or `null`. To refuse a choice,\naccept it first, then set your own value back after the next render (`afterNextRender`): if you\nset it back at once, Angular doesn't pass it down.",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "action": "valueChange",
+          "table": {
+            "category": "outputs",
+            "type": {
+              "summary": "(e: T | null) => void"
+            }
+          }
+        },
+        "animate": {
+          "name": "animate",
+          "description": "Turns the transitions on at the user's first action, so nothing animates on first render.\nSet directly, not through a host binding, which would come after the click's state change.",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "table": {
+            "category": "methods",
+            "type": {
+              "summary": "() => void"
+            },
+            "defaultValue": {}
+          }
+        },
+        "focus": {
+          "name": "focus",
+          "description": "Focuses the checked radio or, without one, the first enabled radio.",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "table": {
+            "category": "methods",
+            "type": {
+              "summary": "(options?: FocusOptions) => void"
+            },
+            "defaultValue": {}
+          }
+        },
+        "keepFocus": {
+          "name": "keepFocus",
+          "description": "Pressing an option leaves focus where it is; the click then moves it (`focusClicked`).",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "table": {
+            "category": "methods",
+            "type": {
+              "summary": "(event: Event) => void"
+            },
+            "defaultValue": {}
+          }
+        },
+        "touchOnLeave": {
+          "name": "touchOnLeave",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "table": {
+            "category": "methods",
+            "type": {
+              "summary": "({ relatedTarget }: FocusEvent) => void"
+            },
+            "defaultValue": {}
+          }
+        }
+      },
+      "apiDescription": "## Inputs\n\n```\nexport type LvRadioGroupInputs = {\n  /**\n   * Set by `[formField]`, like the inputs below; set it yourself only without one.\n   *\n   * @default false\n   */\n  disabled?: boolean;\n  /**\n   * Refuses every change; the options stay focusable, and read-only is announced.\n   *\n   * @default false\n   */\n  readonly?: boolean;\n  /**\n   * Announces the group as required; it checks nothing itself.\n   *\n   * @default false\n   */\n  required?: boolean;\n  /**\n   * The chosen option's value, compared by identity (`===`), or `null`. To refuse a choice,\n   * accept it first, then set your own value back after the next render (`afterNextRender`): if you\n   * set it back at once, Angular doesn't pass it down.\n   *\n   * @default null\n   */\n  value?: T | null; // two-way: [(value)]\n}\n```\n\n## Outputs\n\n```\nexport type LvRadioGroupOutputs = {\n  /** Emits when focus leaves the whole group. */\n  touch: void;\n  /**\n   * The chosen option's value, compared by identity (`===`), or `null`. To refuse a choice,\n   * accept it first, then set your own value back after the next render (`afterNextRender`): if you\n   * set it back at once, Angular doesn't pass it down.\n   */\n  valueChange: (e: T | null) => void;\n}\n```",
+      "angularComponentMeta": {
+        "name": "LvRadioGroup",
+        "selector": "lv-radio-group",
+        "standalone": true,
+        "inputs": [
+          "disabled",
+          "readonly",
+          "required",
+          "value"
+        ],
+        "outputs": [
+          "touch",
+          "valueChange"
+        ],
+        "enums": []
+      },
+      "renderer": "angular",
+      "subcomponents": {
+        "LvRadio": {
+          "name": "LvRadio",
+          "description": "One option of an `lv-radio-group`, anywhere inside it: a native radio, whose projected content\nis its label. A click on the label chooses it.\n\nTokens: `--lv-text`, `--lv-text-muted`, `--lv-accent`, `--lv-danger`, `--lv-font`,\n`--lv-depth`, `--lv-outline-width` and, with either, `--lv-surface-sunken`.\n\nIts text sizes, spacing and motion are the steps that every component shares, such as `--lv-font-size-md`.",
+          "jsDocTags": {
+            "example": [
+              "```html\n<lv-radio [value]=\"plan.id\" [disabled]=\"plan.soldOut\">{{ plan.name }}</lv-radio>\n```"
+            ]
+          },
+          "argTypes": {
+            "checked": {
+              "name": "checked",
+              "type": {
+                "name": "other",
+                "value": "empty-enum"
+              },
+              "table": {
+                "category": "properties",
+                "type": {
+                  "summary": "Signal<boolean>"
+                },
+                "defaultValue": {}
+              }
+            },
+            "group": {
+              "name": "group",
+              "type": {
+                "name": "other",
+                "value": "empty-enum"
+              },
+              "table": {
+                "category": "properties",
+                "type": {
+                  "summary": "LvRadioGroup<T>"
+                },
+                "defaultValue": {}
+              }
+            },
+            "disabled": {
+              "name": "disabled",
+              "description": "Disables this option alone; a checked one stays the value.",
+              "type": {
+                "name": "boolean"
+              },
+              "table": {
+                "category": "inputs",
+                "type": {
+                  "summary": "boolean"
+                },
+                "defaultValue": {
+                  "summary": false
+                }
+              }
+            },
+            "value": {
+              "name": "value",
+              "description": "What the group's value holds while this option is chosen.",
+              "type": {
+                "name": "other",
+                "value": "empty-enum",
+                "required": true
+              },
+              "table": {
+                "category": "inputs",
+                "type": {
+                  "summary": "T"
+                },
+                "defaultValue": {}
+              }
+            }
+          },
+          "apiDescription": "## Inputs\n\n```\nexport type LvRadioInputs = {\n  /**\n   * Disables this option alone; a checked one stays the value.\n   *\n   * @default false\n   */\n  disabled?: boolean;\n  /** What the group's value holds while this option is chosen. */\n  value: T;\n}\n```",
+          "path": "./projects/ui/forms/src/radio-group/radio.component.ts",
+          "renderer": "angular"
+        }
+      }
+    }
+  }
+}

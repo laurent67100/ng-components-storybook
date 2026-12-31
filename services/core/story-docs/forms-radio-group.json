@@ -1,0 +1,413 @@
+{
+  "components": {
+    "forms-radio-group": {
+      "id": "forms-radio-group",
+      "name": "LvRadioGroup",
+      "path": "./projects/ui/forms/src/radio-group/radio-group.component.stories.ts",
+      "stories": {
+        "forms-radio-group--empty": {
+          "id": "forms-radio-group--empty",
+          "name": "Empty",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvRadioGroup } from './radio-group.component';\nimport { LvRadio } from './radio.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvRadioGroup, LvRadio],\n  template: `\n    <lv-radio-group\n      [value]=\"null\"\n      [required]=\"false\"\n      [disabled]=\"false\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <lv-radio-group-story ${STORY_FORM_BINDINGS} [options]=\"options\" [label]=\"label\" [hint]=\"hint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `touched`, `errors`, `options`, `label`, `hint`, `readOnly`, `disabledReason` could not be bound, since LvRadioGroup declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvRadioGroup } from './radio-group.component';\nimport { LvRadio } from './radio.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvRadioGroup, LvRadio],\n  template: `\n    <lv-radio-group\n      [value]=\"",
+            {
+              "kind": "bind",
+              "arg": "value",
+              "text": "null"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "false"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "readonly",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}"
+          ],
+          "description": "A click on a radio or its label chooses it; the arrow keys move and choose."
+        },
+        "forms-radio-group--checked": {
+          "id": "forms-radio-group--checked",
+          "name": "Checked",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvRadioGroup } from './radio-group.component';\nimport { LvRadio } from './radio.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvRadioGroup, LvRadio],\n  template: `\n    <lv-radio-group\n      [value]=\"'team'\"\n      [required]=\"false\"\n      [disabled]=\"false\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <lv-radio-group-story ${STORY_FORM_BINDINGS} [options]=\"options\" [label]=\"label\" [hint]=\"hint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `touched`, `errors`, `options`, `label`, `hint`, `readOnly`, `disabledReason` could not be bound, since LvRadioGroup declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvRadioGroup } from './radio-group.component';\nimport { LvRadio } from './radio.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvRadioGroup, LvRadio],\n  template: `\n    <lv-radio-group\n      [value]=\"",
+            {
+              "kind": "bind",
+              "arg": "value",
+              "text": "'team'"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "false"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "readonly",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}"
+          ]
+        },
+        "forms-radio-group--value-without-an-option": {
+          "id": "forms-radio-group--value-without-an-option",
+          "name": "Value Without An Option",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvRadioGroup } from './radio-group.component';\nimport { LvRadio } from './radio.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvRadioGroup, LvRadio],\n  template: `\n    <lv-radio-group\n      [value]=\"'archive'\"\n      [required]=\"false\"\n      [disabled]=\"false\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <lv-radio-group-story ${STORY_FORM_BINDINGS} [options]=\"options\" [label]=\"label\" [hint]=\"hint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `touched`, `errors`, `options`, `label`, `hint`, `readOnly`, `disabledReason` could not be bound, since LvRadioGroup declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvRadioGroup } from './radio-group.component';\nimport { LvRadio } from './radio.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvRadioGroup, LvRadio],\n  template: `\n    <lv-radio-group\n      [value]=\"",
+            {
+              "kind": "bind",
+              "arg": "value",
+              "text": "'archive'"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "false"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "readonly",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}"
+          ],
+          "description": "A stored value that no option offers any more is kept until another one is chosen."
+        },
+        "forms-radio-group--required": {
+          "id": "forms-radio-group--required",
+          "name": "Required",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvRadioGroup } from './radio-group.component';\nimport { LvRadio } from './radio.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvRadioGroup, LvRadio],\n  template: `\n    <lv-radio-group\n      [value]=\"null\"\n      [required]=\"true\"\n      [disabled]=\"false\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <lv-radio-group-story ${STORY_FORM_BINDINGS} [options]=\"options\" [label]=\"label\" [hint]=\"hint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `touched`, `errors`, `options`, `label`, `hint`, `readOnly`, `disabledReason` could not be bound, since LvRadioGroup declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvRadioGroup } from './radio-group.component';\nimport { LvRadio } from './radio.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvRadioGroup, LvRadio],\n  template: `\n    <lv-radio-group\n      [value]=\"",
+            {
+              "kind": "bind",
+              "arg": "value",
+              "text": "null"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "true"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "readonly",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}"
+          ]
+        },
+        "forms-radio-group--invalid": {
+          "id": "forms-radio-group--invalid",
+          "name": "Invalid",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvRadioGroup } from './radio-group.component';\nimport { LvRadio } from './radio.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvRadioGroup, LvRadio],\n  template: `\n    <lv-radio-group\n      [value]=\"null\"\n      [required]=\"true\"\n      [disabled]=\"false\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <lv-radio-group-story ${STORY_FORM_BINDINGS} [options]=\"options\" [label]=\"label\" [hint]=\"hint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `touched`, `errors`, `options`, `label`, `hint`, `readOnly`, `disabledReason` could not be bound, since LvRadioGroup declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvRadioGroup } from './radio-group.component';\nimport { LvRadio } from './radio.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvRadioGroup, LvRadio],\n  template: `\n    <lv-radio-group\n      [value]=\"",
+            {
+              "kind": "bind",
+              "arg": "value",
+              "text": "null"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "true"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "readonly",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}"
+          ],
+          "description": "Leaving the whole group empty shows the error; moving inside it shows nothing yet."
+        },
+        "forms-radio-group--checked-invalid": {
+          "id": "forms-radio-group--checked-invalid",
+          "name": "Checked Invalid",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvRadioGroup } from './radio-group.component';\nimport { LvRadio } from './radio.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvRadioGroup, LvRadio],\n  template: `\n    <lv-radio-group\n      [value]=\"'team'\"\n      [required]=\"false\"\n      [disabled]=\"false\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <lv-radio-group-story ${STORY_FORM_BINDINGS} [options]=\"options\" [label]=\"label\" [hint]=\"hint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `touched`, `errors`, `options`, `label`, `hint`, `readOnly`, `disabledReason` could not be bound, since LvRadioGroup declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvRadioGroup } from './radio-group.component';\nimport { LvRadio } from './radio.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvRadioGroup, LvRadio],\n  template: `\n    <lv-radio-group\n      [value]=\"",
+            {
+              "kind": "bind",
+              "arg": "value",
+              "text": "'team'"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "false"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "readonly",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}"
+          ],
+          "description": "An error on a chosen option, as from a server."
+        },
+        "forms-radio-group--disabled": {
+          "id": "forms-radio-group--disabled",
+          "name": "Disabled",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvRadioGroup } from './radio-group.component';\nimport { LvRadio } from './radio.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvRadioGroup, LvRadio],\n  template: `\n    <lv-radio-group\n      [value]=\"'free'\"\n      [required]=\"false\"\n      [disabled]=\"false\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <lv-radio-group-story ${STORY_FORM_BINDINGS} [options]=\"options\" [label]=\"label\" [hint]=\"hint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `touched`, `errors`, `options`, `label`, `hint`, `readOnly`, `disabledReason` could not be bound, since LvRadioGroup declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvRadioGroup } from './radio-group.component';\nimport { LvRadio } from './radio.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvRadioGroup, LvRadio],\n  template: `\n    <lv-radio-group\n      [value]=\"",
+            {
+              "kind": "bind",
+              "arg": "value",
+              "text": "'free'"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "false"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "readonly",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}"
+          ]
+        },
+        "forms-radio-group--disabled-option": {
+          "id": "forms-radio-group--disabled-option",
+          "name": "Disabled Option",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvRadioGroup } from './radio-group.component';\nimport { LvRadio } from './radio.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvRadioGroup, LvRadio],\n  template: `\n    <lv-radio-group\n      [value]=\"'free'\"\n      [required]=\"false\"\n      [disabled]=\"false\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <lv-radio-group-story ${STORY_FORM_BINDINGS} [options]=\"options\" [label]=\"label\" [hint]=\"hint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> ``, `PLANS`, `[PLANS[0], { value: 'team', label: 'Team (sold out)', disabled: true }, PLANS[2]]` could not be resolved statically.\nIncomplete snippet: `touched`, `errors`, `options`, `label`, `hint`, `readOnly`, `disabledReason` could not be bound, since LvRadioGroup declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvRadioGroup } from './radio-group.component';\nimport { LvRadio } from './radio.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvRadioGroup, LvRadio],\n  template: `\n    <lv-radio-group\n      [value]=\"",
+            {
+              "kind": "bind",
+              "arg": "value",
+              "text": "'free'"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "false"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "readonly",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}"
+          ],
+          "description": "One option disabled on its own; the others can still be chosen."
+        },
+        "forms-radio-group--read-only": {
+          "id": "forms-radio-group--read-only",
+          "name": "Read Only",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvRadioGroup } from './radio-group.component';\nimport { LvRadio } from './radio.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvRadioGroup, LvRadio],\n  template: `\n    <lv-radio-group\n      [value]=\"'free'\"\n      [required]=\"false\"\n      [disabled]=\"false\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <lv-radio-group-story ${STORY_FORM_BINDINGS} [options]=\"options\" [label]=\"label\" [hint]=\"hint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `touched`, `errors`, `options`, `label`, `hint`, `readOnly`, `disabledReason` could not be bound, since LvRadioGroup declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvRadioGroup } from './radio-group.component';\nimport { LvRadio } from './radio.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvRadioGroup, LvRadio],\n  template: `\n    <lv-radio-group\n      [value]=\"",
+            {
+              "kind": "bind",
+              "arg": "value",
+              "text": "'free'"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "false"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "readonly",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}"
+          ],
+          "description": "Read-only refuses pointer and keyboard, and the group is announced as read-only."
+        },
+        "forms-radio-group--long-text": {
+          "id": "forms-radio-group--long-text",
+          "name": "Long Text",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvRadioGroup } from './radio-group.component';\nimport { LvRadio } from './radio.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvRadioGroup, LvRadio],\n  template: `\n    <lv-radio-group\n      [value]=\"null\"\n      [required]=\"false\"\n      [disabled]=\"false\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <lv-radio-group-story ${STORY_FORM_BINDINGS} [options]=\"options\" [label]=\"label\" [hint]=\"hint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> ``, `PLANS`, `[ { value: 'all', label: 'Everything we publish, including the changes to the conditions, one month before they apply', }, ...PLANS, ]` could not be resolved statically.\nIncomplete snippet: `touched`, `errors`, `options`, `label`, `hint`, `readOnly`, `disabledReason` could not be bound, since LvRadioGroup declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvRadioGroup } from './radio-group.component';\nimport { LvRadio } from './radio.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvRadioGroup, LvRadio],\n  template: `\n    <lv-radio-group\n      [value]=\"",
+            {
+              "kind": "bind",
+              "arg": "value",
+              "text": "null"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "false"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "readonly",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}"
+          ],
+          "description": "Long texts wrap beside their radio."
+        },
+        "forms-radio-group--right-to-left": {
+          "id": "forms-radio-group--right-to-left",
+          "name": "Right To Left",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvRadioGroup } from './radio-group.component';\nimport { LvRadio } from './radio.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvRadioGroup, LvRadio],\n  template: `\n    <lv-radio-group\n      [value]=\"'free'\"\n      [required]=\"true\"\n      [disabled]=\"false\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <lv-radio-group-story ${STORY_FORM_BINDINGS} [options]=\"options\" [label]=\"label\" [hint]=\"hint\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `touched`, `errors`, `options`, `label`, `hint`, `readOnly`, `disabledReason` could not be bound, since LvRadioGroup declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvRadioGroup } from './radio-group.component';\nimport { LvRadio } from './radio.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvRadioGroup, LvRadio],\n  template: `\n    <lv-radio-group\n      [value]=\"",
+            {
+              "kind": "bind",
+              "arg": "value",
+              "text": "'free'"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "true"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"",
+            {
+              "kind": "prop",
+              "arg": "readonly",
+              "text": "",
+              "space": "\n      "
+            },
+            "\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}"
+          ]
+        },
+        "forms-radio-group--own-layout": {
+          "id": "forms-radio-group--own-layout",
+          "name": "Own Layout",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvRadioGroup } from './radio-group.component';\nimport { LvRadio } from './radio.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvRadioGroup, LvRadio],\n  template: `\n    <lv-radio-group aria-label=\"Plan\" value=\"team\">\n      <div class=\"plans\">\n        @for (plan of plans; track plan.value) {\n        <div>\n          <lv-radio [value]=\"plan.value\">{{ plan.label }}</lv-radio>\n        </div>\n        }\n      </div>\n    </lv-radio-group>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `plans` could not be provided, since the story declares no such arg.\nIncomplete snippet: `touched`, `errors`, `options`, `label`, `hint`, `readOnly`, `disabledReason` could not be bound, since LvRadioGroup declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvRadioGroup } from './radio-group.component';\nimport { LvRadio } from './radio.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvRadioGroup, LvRadio],\n  template: `\n    <lv-radio-group aria-label=\"Plan\" value=\"team\">\n      <div class=\"plans\">\n        @for (plan of plans; track plan.value) {\n        <div>\n          <lv-radio [value]=\"plan.value\">{{ plan.label }}</lv-radio>\n        </div>\n        }\n      </div>\n    </lv-radio-group>`,\n})\nexport class DemoComponent {}"
+          ],
+          "description": "The options sit anywhere inside the group: here side by side, in the app's own markup."
+        },
+        "forms-radio-group--alone": {
+          "id": "forms-radio-group--alone",
+          "name": "Alone",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvRadioGroup } from './radio-group.component';\nimport { LvRadio } from './radio.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvRadioGroup, LvRadio],\n  template: `\n    <lv-radio-group aria-label=\"Plan\" value=\"free\" required>\n      <lv-radio value=\"free\">Free</lv-radio>\n      <lv-radio value=\"team\">Team</lv-radio>\n    </lv-radio-group>`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `touched`, `errors`, `options`, `label`, `hint`, `readOnly`, `disabledReason` could not be bound, since LvRadioGroup declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvRadioGroup } from './radio-group.component';\nimport { LvRadio } from './radio.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvRadioGroup, LvRadio],\n  template: `\n    <lv-radio-group aria-label=\"Plan\" value=\"free\" required>\n      <lv-radio value=\"free\">Free</lv-radio>\n      <lv-radio value=\"team\">Team</lv-radio>\n    </lv-radio-group>`,\n})\nexport class DemoComponent {}"
+          ],
+          "description": "Alone, outside a form field: named by its `aria-label`."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

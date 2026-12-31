@@ -1,0 +1,18 @@
+{
+  "components": {
+    "introduction--docs": {
+      "id": "introduction--docs",
+      "name": "introduction--docs",
+      "docs": {
+        "introduction--docs": {
+          "id": "introduction--docs",
+          "name": "Docs",
+          "path": "./.storybook/introduction.mdx",
+          "title": "Introduction",
+          "content": "import { Meta, Story } from '@storybook/addon-docs/blocks';\n\nimport './page.css';\nimport { ComponentWall } from './introduction.stories';\n\n<Meta title=\"Introduction\" />\n\n<div className=\"page sb-unstyled\">\n  <h1>Pick one up and try it.</h1>\n  <div className=\"page__lead\">\n    These are components of @laurent67100/ng-components, an Angular library for photos and forms. All of them\n    work here: change a value, or open a name to see every state and option.\n  </div>\n  <div className=\"page__links\">\n    <a href=\"./?path=/docs/get-started--docs\" target=\"_top\">\n      Get started\n    </a>\n  </div>\n  <Story of={ComponentWall} />\n  <h2>Make it look like your app</h2>\n  <div className=\"page__lead\">\n    Choose the colours and the shapes separately: twelve themes, each light and dark, and three\n    feels. Try them with the Theme, Feel and Scheme switches in the toolbar: every page follows them,\n    this one too. With nothing chosen, the components have the Fallback look, which needs no setup.\n  </div>\n  <div className=\"page__links\">\n    <a href=\"./?path=/docs/theming-choose-a-look--docs\" target=\"_top\">\n      Choose a look\n    </a>\n    <a href=\"./?path=/docs/theming-which-colour-when--docs\" target=\"_top\">\n      Which colour when\n    </a>\n    <a href=\"./?path=/docs/theming-make-your-own--docs\" target=\"_top\">\n      Make your own\n    </a>\n  </div>\n  <div className=\"page__lead\">\n    Every story is also an automated test, with an accessibility check in the Fallback look, in Amber\n    with the Soft feel, in Violet with the Glass feel, in Blush with the Plush feel, in Forest with the\n    Bold feel, in Market with the Editorial feel and in Teal with the Lumen feel, each light and dark.\n  </div>\n</div>\n",
+          "summary": "Pick one up and try it. These are components of @laurent67100/ng-components, an Angular li..."
+        }
+      }
+    }
+  }
+}

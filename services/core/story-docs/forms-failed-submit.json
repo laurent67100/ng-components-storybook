@@ -1,0 +1,309 @@
+{
+  "components": {
+    "forms-failed-submit": {
+      "id": "forms-failed-submit",
+      "name": "LvErrorSummary",
+      "path": "./projects/ui/forms/src/error-summary/error-summary.component.stories.ts",
+      "stories": {
+        "forms-failed-submit--before-submit": {
+          "id": "forms-failed-submit--before-submit",
+          "name": "Before Submit",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvErrorSummary } from './error-summary.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvErrorSummary],\n  template: `\n    <lv-failed-submit-story\n      [summary]=\"summary\"\n      [emailLabel]=\"emailLabel\"\n      [valid]=\"valid\"\n      [refused]=\"refused\"\n    />`,\n})\nexport class DemoComponent {\n  summary = true;\n  emailLabel = 'Email';\n  valid = false;\n  refused = false;\n}",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvErrorSummary } from './error-summary.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvErrorSummary],\n  template: `\n    <lv-failed-submit-story\n      [summary]=\"summary\"\n      [emailLabel]=\"emailLabel\"\n      [valid]=\"valid\"\n      [refused]=\"refused\"\n    />`,\n})\nexport class DemoComponent {\n  summary = ",
+            {
+              "kind": "field",
+              "arg": "summary",
+              "text": "true"
+            },
+            ";\n  emailLabel = ",
+            {
+              "kind": "field",
+              "arg": "emailLabel",
+              "text": "'Email'"
+            },
+            ";\n  valid = ",
+            {
+              "kind": "field",
+              "arg": "valid",
+              "text": "false"
+            },
+            ";\n  refused = ",
+            {
+              "kind": "field",
+              "arg": "refused",
+              "text": "false"
+            },
+            ";\n}"
+          ],
+          "description": "The summary takes no space until a submit fails."
+        },
+        "forms-failed-submit--summary": {
+          "id": "forms-failed-submit--summary",
+          "name": "Summary",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvErrorSummary } from './error-summary.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvErrorSummary],\n  template: `\n    <lv-failed-submit-story\n      [summary]=\"summary\"\n      [emailLabel]=\"emailLabel\"\n      [valid]=\"valid\"\n      [refused]=\"refused\"\n    />`,\n})\nexport class DemoComponent {\n  summary = true;\n  emailLabel = 'Email';\n  valid = false;\n  refused = false;\n}",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvErrorSummary } from './error-summary.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvErrorSummary],\n  template: `\n    <lv-failed-submit-story\n      [summary]=\"summary\"\n      [emailLabel]=\"emailLabel\"\n      [valid]=\"valid\"\n      [refused]=\"refused\"\n    />`,\n})\nexport class DemoComponent {\n  summary = ",
+            {
+              "kind": "field",
+              "arg": "summary",
+              "text": "true"
+            },
+            ";\n  emailLabel = ",
+            {
+              "kind": "field",
+              "arg": "emailLabel",
+              "text": "'Email'"
+            },
+            ";\n  valid = ",
+            {
+              "kind": "field",
+              "arg": "valid",
+              "text": "false"
+            },
+            ";\n  refused = ",
+            {
+              "kind": "field",
+              "arg": "refused",
+              "text": "false"
+            },
+            ";\n}"
+          ],
+          "description": "After a failed submit the summary shows, takes focus and links to each field."
+        },
+        "forms-failed-submit--link-focuses-its-field": {
+          "id": "forms-failed-submit--link-focuses-its-field",
+          "name": "Link Focuses Its Field",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvErrorSummary } from './error-summary.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvErrorSummary],\n  template: `\n    <lv-failed-submit-story\n      [summary]=\"summary\"\n      [emailLabel]=\"emailLabel\"\n      [valid]=\"valid\"\n      [refused]=\"refused\"\n    />`,\n})\nexport class DemoComponent {\n  summary = true;\n  emailLabel = 'Email';\n  valid = false;\n  refused = false;\n}",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvErrorSummary } from './error-summary.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvErrorSummary],\n  template: `\n    <lv-failed-submit-story\n      [summary]=\"summary\"\n      [emailLabel]=\"emailLabel\"\n      [valid]=\"valid\"\n      [refused]=\"refused\"\n    />`,\n})\nexport class DemoComponent {\n  summary = ",
+            {
+              "kind": "field",
+              "arg": "summary",
+              "text": "true"
+            },
+            ";\n  emailLabel = ",
+            {
+              "kind": "field",
+              "arg": "emailLabel",
+              "text": "'Email'"
+            },
+            ";\n  valid = ",
+            {
+              "kind": "field",
+              "arg": "valid",
+              "text": "false"
+            },
+            ";\n  refused = ",
+            {
+              "kind": "field",
+              "arg": "refused",
+              "text": "false"
+            },
+            ";\n}"
+          ],
+          "description": "A link moves focus to its field: here the first checkbox of a group."
+        },
+        "forms-failed-submit--follows-the-form": {
+          "id": "forms-failed-submit--follows-the-form",
+          "name": "Follows The Form",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvErrorSummary } from './error-summary.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvErrorSummary],\n  template: `\n    <lv-failed-submit-story\n      [summary]=\"summary\"\n      [emailLabel]=\"emailLabel\"\n      [valid]=\"valid\"\n      [refused]=\"refused\"\n    />`,\n})\nexport class DemoComponent {\n  summary = true;\n  emailLabel = 'Email';\n  valid = false;\n  refused = false;\n}",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvErrorSummary } from './error-summary.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvErrorSummary],\n  template: `\n    <lv-failed-submit-story\n      [summary]=\"summary\"\n      [emailLabel]=\"emailLabel\"\n      [valid]=\"valid\"\n      [refused]=\"refused\"\n    />`,\n})\nexport class DemoComponent {\n  summary = ",
+            {
+              "kind": "field",
+              "arg": "summary",
+              "text": "true"
+            },
+            ";\n  emailLabel = ",
+            {
+              "kind": "field",
+              "arg": "emailLabel",
+              "text": "'Email'"
+            },
+            ";\n  valid = ",
+            {
+              "kind": "field",
+              "arg": "valid",
+              "text": "false"
+            },
+            ";\n  refused = ",
+            {
+              "kind": "field",
+              "arg": "refused",
+              "text": "false"
+            },
+            ";\n}"
+          ],
+          "description": "A fixed error leaves the list."
+        },
+        "forms-failed-submit--without-summary": {
+          "id": "forms-failed-submit--without-summary",
+          "name": "Without Summary",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvErrorSummary } from './error-summary.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvErrorSummary],\n  template: `\n    <lv-failed-submit-story\n      [summary]=\"summary\"\n      [emailLabel]=\"emailLabel\"\n      [valid]=\"valid\"\n      [refused]=\"refused\"\n    />`,\n})\nexport class DemoComponent {\n  summary = false;\n  emailLabel = 'Email';\n  valid = false;\n  refused = false;\n}",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvErrorSummary } from './error-summary.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvErrorSummary],\n  template: `\n    <lv-failed-submit-story\n      [summary]=\"summary\"\n      [emailLabel]=\"emailLabel\"\n      [valid]=\"valid\"\n      [refused]=\"refused\"\n    />`,\n})\nexport class DemoComponent {\n  summary = ",
+            {
+              "kind": "field",
+              "arg": "summary",
+              "text": "false"
+            },
+            ";\n  emailLabel = ",
+            {
+              "kind": "field",
+              "arg": "emailLabel",
+              "text": "'Email'"
+            },
+            ";\n  valid = ",
+            {
+              "kind": "field",
+              "arg": "valid",
+              "text": "false"
+            },
+            ";\n  refused = ",
+            {
+              "kind": "field",
+              "arg": "refused",
+              "text": "false"
+            },
+            ";\n}"
+          ],
+          "description": "Without an `lv-error-summary`, the first invalid field takes focus."
+        },
+        "forms-failed-submit--submitting": {
+          "id": "forms-failed-submit--submitting",
+          "name": "Submitting",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvErrorSummary } from './error-summary.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvErrorSummary],\n  template: `\n    <lv-failed-submit-story\n      [summary]=\"summary\"\n      [emailLabel]=\"emailLabel\"\n      [valid]=\"valid\"\n      [refused]=\"refused\"\n    />`,\n})\nexport class DemoComponent {\n  summary = true;\n  emailLabel = 'Email';\n  valid = true;\n  refused = false;\n}",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvErrorSummary } from './error-summary.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvErrorSummary],\n  template: `\n    <lv-failed-submit-story\n      [summary]=\"summary\"\n      [emailLabel]=\"emailLabel\"\n      [valid]=\"valid\"\n      [refused]=\"refused\"\n    />`,\n})\nexport class DemoComponent {\n  summary = ",
+            {
+              "kind": "field",
+              "arg": "summary",
+              "text": "true"
+            },
+            ";\n  emailLabel = ",
+            {
+              "kind": "field",
+              "arg": "emailLabel",
+              "text": "'Email'"
+            },
+            ";\n  valid = ",
+            {
+              "kind": "field",
+              "arg": "valid",
+              "text": "true"
+            },
+            ";\n  refused = ",
+            {
+              "kind": "field",
+              "arg": "refused",
+              "text": "false"
+            },
+            ";\n}"
+          ],
+          "description": "The submit button stays enabled, and is `loading` while submitting, which makes it\n`aria-disabled`: `disabled` would drop focus."
+        },
+        "forms-failed-submit--server-errors": {
+          "id": "forms-failed-submit--server-errors",
+          "name": "Server Errors",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvErrorSummary } from './error-summary.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvErrorSummary],\n  template: `\n    <lv-failed-submit-story\n      [summary]=\"summary\"\n      [emailLabel]=\"emailLabel\"\n      [valid]=\"valid\"\n      [refused]=\"refused\"\n    />`,\n})\nexport class DemoComponent {\n  summary = true;\n  emailLabel = 'Email';\n  valid = true;\n  refused = true;\n}",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvErrorSummary } from './error-summary.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvErrorSummary],\n  template: `\n    <lv-failed-submit-story\n      [summary]=\"summary\"\n      [emailLabel]=\"emailLabel\"\n      [valid]=\"valid\"\n      [refused]=\"refused\"\n    />`,\n})\nexport class DemoComponent {\n  summary = ",
+            {
+              "kind": "field",
+              "arg": "summary",
+              "text": "true"
+            },
+            ";\n  emailLabel = ",
+            {
+              "kind": "field",
+              "arg": "emailLabel",
+              "text": "'Email'"
+            },
+            ";\n  valid = ",
+            {
+              "kind": "field",
+              "arg": "valid",
+              "text": "true"
+            },
+            ";\n  refused = ",
+            {
+              "kind": "field",
+              "arg": "refused",
+              "text": "true"
+            },
+            ";\n}"
+          ],
+          "description": "Errors the action returns are a failed submit too. One of the form itself has no label and comes\nlast."
+        },
+        "forms-failed-submit--long-text": {
+          "id": "forms-failed-submit--long-text",
+          "name": "Long Text",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvErrorSummary } from './error-summary.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvErrorSummary],\n  template: `\n    <lv-failed-submit-story\n      [summary]=\"summary\"\n      [emailLabel]=\"emailLabel\"\n      [valid]=\"valid\"\n      [refused]=\"refused\"\n    />`,\n})\nexport class DemoComponent {\n  summary = true;\n  emailLabel = 'The email address of the person to contact, as in https://a-very-long-domain-name-that-has-no-break-opportunity.example.com';\n  valid = false;\n  refused = false;\n}",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvErrorSummary } from './error-summary.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvErrorSummary],\n  template: `\n    <lv-failed-submit-story\n      [summary]=\"summary\"\n      [emailLabel]=\"emailLabel\"\n      [valid]=\"valid\"\n      [refused]=\"refused\"\n    />`,\n})\nexport class DemoComponent {\n  summary = ",
+            {
+              "kind": "field",
+              "arg": "summary",
+              "text": "true"
+            },
+            ";\n  emailLabel = ",
+            {
+              "kind": "field",
+              "arg": "emailLabel",
+              "text": "'The email address of the person to contact, as in https://a-very-long-domain-name-that-has-no-break-opportunity.example.com'"
+            },
+            ";\n  valid = ",
+            {
+              "kind": "field",
+              "arg": "valid",
+              "text": "false"
+            },
+            ";\n  refused = ",
+            {
+              "kind": "field",
+              "arg": "refused",
+              "text": "false"
+            },
+            ";\n}"
+          ],
+          "description": "Long labels and messages wrap, never cut off."
+        },
+        "forms-failed-submit--french-texts": {
+          "id": "forms-failed-submit--french-texts",
+          "name": "French Texts",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvErrorSummary } from './error-summary.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvErrorSummary],\n  template: `\n    <lv-failed-submit-story\n      [summary]=\"summary\"\n      [emailLabel]=\"emailLabel\"\n      [valid]=\"valid\"\n      [refused]=\"refused\"\n    />`,\n})\nexport class DemoComponent {\n  summary = true;\n  emailLabel = 'Email';\n  valid = false;\n  refused = false;\n}",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvErrorSummary } from './error-summary.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvErrorSummary],\n  template: `\n    <lv-failed-submit-story\n      [summary]=\"summary\"\n      [emailLabel]=\"emailLabel\"\n      [valid]=\"valid\"\n      [refused]=\"refused\"\n    />`,\n})\nexport class DemoComponent {\n  summary = ",
+            {
+              "kind": "field",
+              "arg": "summary",
+              "text": "true"
+            },
+            ";\n  emailLabel = ",
+            {
+              "kind": "field",
+              "arg": "emailLabel",
+              "text": "'Email'"
+            },
+            ";\n  valid = ",
+            {
+              "kind": "field",
+              "arg": "valid",
+              "text": "false"
+            },
+            ";\n  refused = ",
+            {
+              "kind": "field",
+              "arg": "refused",
+              "text": "false"
+            },
+            ";\n}"
+          ],
+          "description": "The French texts (`lvFormsFr`) given to `provideLvFormTexts`."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,590 @@
+{
+  "components": {
+    "forms-textfield": {
+      "id": "forms-textfield",
+      "name": "TextField",
+      "path": "./projects/ui/src/lib/text-field/text-field.component.stories.ts",
+      "stories": {
+        "forms-textfield--empty": {
+          "id": "forms-textfield--empty",
+          "name": "Empty",
+          "snippet": "import { Component } from '@angular/core';\nimport { TextField } from './text-field.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [TextField],\n  template: `\n    <lv-text-field\n      [value]=\"''\"\n      [required]=\"false\"\n      [disabled]=\"false\"\n      [touched]=\"false\"\n      [errors]=\"[]\"\n      [label]=\"'Email'\"\n      [type]=\"'email'\"\n      [placeholder]=\"'name@example.com'\"\n      [hint]=\"''\"\n      [autocomplete]=\"'email'\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <lv-text-field-story ${STORY_FORM_BINDINGS} [label]=\"label\" [type]=\"type\" [placeholder]=\"placeholder\" [hint]=\"hint\" [autocomplete]=\"autocomplete\" /> `` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { TextField } from './text-field.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [TextField],\n  template: `\n    <lv-text-field\n      [value]=\"",
+            {
+              "kind": "bind",
+              "arg": "value",
+              "text": "''"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "false"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"\n      [touched]=\"",
+            {
+              "kind": "bind",
+              "arg": "touched",
+              "text": "false"
+            },
+            "\"\n      [errors]=\"",
+            {
+              "kind": "bind",
+              "arg": "errors",
+              "text": "[]"
+            },
+            "\"\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Email'"
+            },
+            "\"\n      [type]=\"",
+            {
+              "kind": "bind",
+              "arg": "type",
+              "text": "'email'"
+            },
+            "\"\n      [placeholder]=\"",
+            {
+              "kind": "bind",
+              "arg": "placeholder",
+              "text": "'name@example.com'"
+            },
+            "\"\n      [hint]=\"",
+            {
+              "kind": "bind",
+              "arg": "hint",
+              "text": "''"
+            },
+            "\"\n      [autocomplete]=\"",
+            {
+              "kind": "bind",
+              "arg": "autocomplete",
+              "text": "'email'"
+            },
+            "\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}"
+          ]
+        },
+        "forms-textfield--typing": {
+          "id": "forms-textfield--typing",
+          "name": "Typing",
+          "snippet": "import { Component } from '@angular/core';\nimport { TextField } from './text-field.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [TextField],\n  template: `\n    <lv-text-field\n      [value]=\"''\"\n      [required]=\"false\"\n      [disabled]=\"false\"\n      [touched]=\"false\"\n      [errors]=\"[]\"\n      [label]=\"'Email'\"\n      [type]=\"'email'\"\n      [placeholder]=\"'name@example.com'\"\n      [hint]=\"''\"\n      [autocomplete]=\"'email'\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <lv-text-field-story ${STORY_FORM_BINDINGS} [label]=\"label\" [type]=\"type\" [placeholder]=\"placeholder\" [hint]=\"hint\" [autocomplete]=\"autocomplete\" /> `` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { TextField } from './text-field.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [TextField],\n  template: `\n    <lv-text-field\n      [value]=\"",
+            {
+              "kind": "bind",
+              "arg": "value",
+              "text": "''"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "false"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"\n      [touched]=\"",
+            {
+              "kind": "bind",
+              "arg": "touched",
+              "text": "false"
+            },
+            "\"\n      [errors]=\"",
+            {
+              "kind": "bind",
+              "arg": "errors",
+              "text": "[]"
+            },
+            "\"\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Email'"
+            },
+            "\"\n      [type]=\"",
+            {
+              "kind": "bind",
+              "arg": "type",
+              "text": "'email'"
+            },
+            "\"\n      [placeholder]=\"",
+            {
+              "kind": "bind",
+              "arg": "placeholder",
+              "text": "'name@example.com'"
+            },
+            "\"\n      [hint]=\"",
+            {
+              "kind": "bind",
+              "arg": "hint",
+              "text": "''"
+            },
+            "\"\n      [autocomplete]=\"",
+            {
+              "kind": "bind",
+              "arg": "autocomplete",
+              "text": "'email'"
+            },
+            "\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}"
+          ],
+          "description": "Typing updates the signal form's value."
+        },
+        "forms-textfield--filled": {
+          "id": "forms-textfield--filled",
+          "name": "Filled",
+          "snippet": "import { Component } from '@angular/core';\nimport { TextField } from './text-field.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [TextField],\n  template: `\n    <lv-text-field\n      [value]=\"'ada@example.com'\"\n      [required]=\"false\"\n      [disabled]=\"false\"\n      [touched]=\"false\"\n      [errors]=\"[]\"\n      [label]=\"'Email'\"\n      [type]=\"'email'\"\n      [placeholder]=\"'name@example.com'\"\n      [hint]=\"''\"\n      [autocomplete]=\"'email'\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <lv-text-field-story ${STORY_FORM_BINDINGS} [label]=\"label\" [type]=\"type\" [placeholder]=\"placeholder\" [hint]=\"hint\" [autocomplete]=\"autocomplete\" /> `` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { TextField } from './text-field.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [TextField],\n  template: `\n    <lv-text-field\n      [value]=\"",
+            {
+              "kind": "bind",
+              "arg": "value",
+              "text": "'ada@example.com'"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "false"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"\n      [touched]=\"",
+            {
+              "kind": "bind",
+              "arg": "touched",
+              "text": "false"
+            },
+            "\"\n      [errors]=\"",
+            {
+              "kind": "bind",
+              "arg": "errors",
+              "text": "[]"
+            },
+            "\"\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Email'"
+            },
+            "\"\n      [type]=\"",
+            {
+              "kind": "bind",
+              "arg": "type",
+              "text": "'email'"
+            },
+            "\"\n      [placeholder]=\"",
+            {
+              "kind": "bind",
+              "arg": "placeholder",
+              "text": "'name@example.com'"
+            },
+            "\"\n      [hint]=\"",
+            {
+              "kind": "bind",
+              "arg": "hint",
+              "text": "''"
+            },
+            "\"\n      [autocomplete]=\"",
+            {
+              "kind": "bind",
+              "arg": "autocomplete",
+              "text": "'email'"
+            },
+            "\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}"
+          ]
+        },
+        "forms-textfield--with-hint": {
+          "id": "forms-textfield--with-hint",
+          "name": "With Hint",
+          "snippet": "import { Component } from '@angular/core';\nimport { TextField } from './text-field.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [TextField],\n  template: `\n    <lv-text-field\n      [value]=\"''\"\n      [required]=\"false\"\n      [disabled]=\"false\"\n      [touched]=\"false\"\n      [errors]=\"[]\"\n      [label]=\"'Email'\"\n      [type]=\"'email'\"\n      [placeholder]=\"'name@example.com'\"\n      [hint]=\"'We only use it to reply to you.'\"\n      [autocomplete]=\"'email'\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <lv-text-field-story ${STORY_FORM_BINDINGS} [label]=\"label\" [type]=\"type\" [placeholder]=\"placeholder\" [hint]=\"hint\" [autocomplete]=\"autocomplete\" /> `` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { TextField } from './text-field.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [TextField],\n  template: `\n    <lv-text-field\n      [value]=\"",
+            {
+              "kind": "bind",
+              "arg": "value",
+              "text": "''"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "false"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"\n      [touched]=\"",
+            {
+              "kind": "bind",
+              "arg": "touched",
+              "text": "false"
+            },
+            "\"\n      [errors]=\"",
+            {
+              "kind": "bind",
+              "arg": "errors",
+              "text": "[]"
+            },
+            "\"\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Email'"
+            },
+            "\"\n      [type]=\"",
+            {
+              "kind": "bind",
+              "arg": "type",
+              "text": "'email'"
+            },
+            "\"\n      [placeholder]=\"",
+            {
+              "kind": "bind",
+              "arg": "placeholder",
+              "text": "'name@example.com'"
+            },
+            "\"\n      [hint]=\"",
+            {
+              "kind": "bind",
+              "arg": "hint",
+              "text": "'We only use it to reply to you.'"
+            },
+            "\"\n      [autocomplete]=\"",
+            {
+              "kind": "bind",
+              "arg": "autocomplete",
+              "text": "'email'"
+            },
+            "\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}"
+          ]
+        },
+        "forms-textfield--required": {
+          "id": "forms-textfield--required",
+          "name": "Required",
+          "snippet": "import { Component } from '@angular/core';\nimport { TextField } from './text-field.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [TextField],\n  template: `\n    <lv-text-field\n      [value]=\"''\"\n      [required]=\"true\"\n      [disabled]=\"false\"\n      [touched]=\"false\"\n      [errors]=\"[]\"\n      [label]=\"'Email'\"\n      [type]=\"'email'\"\n      [placeholder]=\"'name@example.com'\"\n      [hint]=\"''\"\n      [autocomplete]=\"'email'\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <lv-text-field-story ${STORY_FORM_BINDINGS} [label]=\"label\" [type]=\"type\" [placeholder]=\"placeholder\" [hint]=\"hint\" [autocomplete]=\"autocomplete\" /> `` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { TextField } from './text-field.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [TextField],\n  template: `\n    <lv-text-field\n      [value]=\"",
+            {
+              "kind": "bind",
+              "arg": "value",
+              "text": "''"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "true"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"\n      [touched]=\"",
+            {
+              "kind": "bind",
+              "arg": "touched",
+              "text": "false"
+            },
+            "\"\n      [errors]=\"",
+            {
+              "kind": "bind",
+              "arg": "errors",
+              "text": "[]"
+            },
+            "\"\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Email'"
+            },
+            "\"\n      [type]=\"",
+            {
+              "kind": "bind",
+              "arg": "type",
+              "text": "'email'"
+            },
+            "\"\n      [placeholder]=\"",
+            {
+              "kind": "bind",
+              "arg": "placeholder",
+              "text": "'name@example.com'"
+            },
+            "\"\n      [hint]=\"",
+            {
+              "kind": "bind",
+              "arg": "hint",
+              "text": "''"
+            },
+            "\"\n      [autocomplete]=\"",
+            {
+              "kind": "bind",
+              "arg": "autocomplete",
+              "text": "'email'"
+            },
+            "\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}"
+          ]
+        },
+        "forms-textfield--disabled": {
+          "id": "forms-textfield--disabled",
+          "name": "Disabled",
+          "snippet": "import { Component } from '@angular/core';\nimport { TextField } from './text-field.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [TextField],\n  template: `\n    <lv-text-field\n      [value]=\"'ada@example.com'\"\n      [required]=\"false\"\n      [disabled]=\"true\"\n      [touched]=\"false\"\n      [errors]=\"[]\"\n      [label]=\"'Email'\"\n      [type]=\"'email'\"\n      [placeholder]=\"'name@example.com'\"\n      [hint]=\"''\"\n      [autocomplete]=\"'email'\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <lv-text-field-story ${STORY_FORM_BINDINGS} [label]=\"label\" [type]=\"type\" [placeholder]=\"placeholder\" [hint]=\"hint\" [autocomplete]=\"autocomplete\" /> `` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { TextField } from './text-field.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [TextField],\n  template: `\n    <lv-text-field\n      [value]=\"",
+            {
+              "kind": "bind",
+              "arg": "value",
+              "text": "'ada@example.com'"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "false"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "true"
+            },
+            "\"\n      [touched]=\"",
+            {
+              "kind": "bind",
+              "arg": "touched",
+              "text": "false"
+            },
+            "\"\n      [errors]=\"",
+            {
+              "kind": "bind",
+              "arg": "errors",
+              "text": "[]"
+            },
+            "\"\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Email'"
+            },
+            "\"\n      [type]=\"",
+            {
+              "kind": "bind",
+              "arg": "type",
+              "text": "'email'"
+            },
+            "\"\n      [placeholder]=\"",
+            {
+              "kind": "bind",
+              "arg": "placeholder",
+              "text": "'name@example.com'"
+            },
+            "\"\n      [hint]=\"",
+            {
+              "kind": "bind",
+              "arg": "hint",
+              "text": "''"
+            },
+            "\"\n      [autocomplete]=\"",
+            {
+              "kind": "bind",
+              "arg": "autocomplete",
+              "text": "'email'"
+            },
+            "\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}"
+          ],
+          "description": "A disabled field cannot be typed in, and the form value stays as it was."
+        },
+        "forms-textfield--error-after-touch": {
+          "id": "forms-textfield--error-after-touch",
+          "name": "Error After Touch",
+          "snippet": "import { Component } from '@angular/core';\nimport { TextField } from './text-field.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [TextField],\n  template: `\n    <lv-text-field\n      [value]=\"''\"\n      [required]=\"true\"\n      [disabled]=\"false\"\n      [touched]=\"false\"\n      [errors]=\"[]\"\n      [label]=\"'Email'\"\n      [type]=\"'email'\"\n      [placeholder]=\"'name@example.com'\"\n      [hint]=\"''\"\n      [autocomplete]=\"'email'\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <lv-text-field-story ${STORY_FORM_BINDINGS} [label]=\"label\" [type]=\"type\" [placeholder]=\"placeholder\" [hint]=\"hint\" [autocomplete]=\"autocomplete\" /> `` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { TextField } from './text-field.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [TextField],\n  template: `\n    <lv-text-field\n      [value]=\"",
+            {
+              "kind": "bind",
+              "arg": "value",
+              "text": "''"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "true"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"\n      [touched]=\"",
+            {
+              "kind": "bind",
+              "arg": "touched",
+              "text": "false"
+            },
+            "\"\n      [errors]=\"",
+            {
+              "kind": "bind",
+              "arg": "errors",
+              "text": "[]"
+            },
+            "\"\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Email'"
+            },
+            "\"\n      [type]=\"",
+            {
+              "kind": "bind",
+              "arg": "type",
+              "text": "'email'"
+            },
+            "\"\n      [placeholder]=\"",
+            {
+              "kind": "bind",
+              "arg": "placeholder",
+              "text": "'name@example.com'"
+            },
+            "\"\n      [hint]=\"",
+            {
+              "kind": "bind",
+              "arg": "hint",
+              "text": "''"
+            },
+            "\"\n      [autocomplete]=\"",
+            {
+              "kind": "bind",
+              "arg": "autocomplete",
+              "text": "'email'"
+            },
+            "\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}"
+          ],
+          "description": "A required field shows its error only once touched: not while it is\nfocused or edited, but as soon as focus leaves it."
+        },
+        "forms-textfield--error-after-submit": {
+          "id": "forms-textfield--error-after-submit",
+          "name": "Error After Submit",
+          "snippet": "import { Component } from '@angular/core';\nimport { TextField } from './text-field.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [TextField],\n  template: `\n    <lv-text-field\n      [value]=\"''\"\n      [required]=\"true\"\n      [disabled]=\"false\"\n      [touched]=\"false\"\n      [errors]=\"[]\"\n      [label]=\"'Email'\"\n      [type]=\"'email'\"\n      [placeholder]=\"'name@example.com'\"\n      [hint]=\"''\"\n      [autocomplete]=\"'email'\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <lv-text-field-story ${STORY_FORM_BINDINGS} [label]=\"label\" [type]=\"type\" [placeholder]=\"placeholder\" [hint]=\"hint\" [autocomplete]=\"autocomplete\" /> `` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { TextField } from './text-field.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [TextField],\n  template: `\n    <lv-text-field\n      [value]=\"",
+            {
+              "kind": "bind",
+              "arg": "value",
+              "text": "''"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "true"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"\n      [touched]=\"",
+            {
+              "kind": "bind",
+              "arg": "touched",
+              "text": "false"
+            },
+            "\"\n      [errors]=\"",
+            {
+              "kind": "bind",
+              "arg": "errors",
+              "text": "[]"
+            },
+            "\"\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Email'"
+            },
+            "\"\n      [type]=\"",
+            {
+              "kind": "bind",
+              "arg": "type",
+              "text": "'email'"
+            },
+            "\"\n      [placeholder]=\"",
+            {
+              "kind": "bind",
+              "arg": "placeholder",
+              "text": "'name@example.com'"
+            },
+            "\"\n      [hint]=\"",
+            {
+              "kind": "bind",
+              "arg": "hint",
+              "text": "''"
+            },
+            "\"\n      [autocomplete]=\"",
+            {
+              "kind": "bind",
+              "arg": "autocomplete",
+              "text": "'email'"
+            },
+            "\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}"
+          ],
+          "description": "Submitting the form shows the error of a field that was never visited."
+        },
+        "forms-textfield--input-types": {
+          "id": "forms-textfield--input-types",
+          "name": "Input Types",
+          "snippet": "import { Component } from '@angular/core';\nimport { TextField } from './text-field.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [TextField],\n  template: `\n    <div class=\"fields\">\n      @for (field of fields; track field.type) {\n      <lv-text-field-story\n        [type]=\"field.type\"\n        [label]=\"field.label\"\n        [autocomplete]=\"field.autocomplete\"\n        [value]=\"field.value\"\n        [required]=\"required\"\n        [disabled]=\"disabled\"\n      />\n      }\n    </div>`,\n})\nexport class DemoComponent {\n  required = false;\n  disabled = false;\n}",
+          "warning": "Incomplete snippet: `fields` could not be provided, since the story declares no such arg.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { TextField } from './text-field.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [TextField],\n  template: `\n    <div class=\"fields\">\n      @for (field of fields; track field.type) {\n      <lv-text-field-story\n        [type]=\"field.type\"\n        [label]=\"field.label\"\n        [autocomplete]=\"field.autocomplete\"\n        [value]=\"field.value\"\n        [required]=\"required\"\n        [disabled]=\"disabled\"\n      />\n      }\n    </div>`,\n})\nexport class DemoComponent {\n  required = ",
+            {
+              "kind": "field",
+              "arg": "required",
+              "text": "false"
+            },
+            ";\n  disabled = ",
+            {
+              "kind": "field",
+              "arg": "disabled",
+              "text": "false"
+            },
+            ";\n}"
+          ],
+          "description": "One filled TextField per input type, each on its own signal form."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

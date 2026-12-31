@@ -1,0 +1,283 @@
+{
+  "components": {
+    "forms-textfield": {
+      "id": "forms-textfield",
+      "path": "./projects/ui/src/lib/text-field/text-field.component.stories.ts",
+      "name": "TextField",
+      "description": "A labelled single-line text input that integrates with Angular **signal forms** by\nimplementing {@link FormValueControl}. Bind it with the `[formField]` directive — value,\nerrors, disabled, touched and required state are wired automatically:",
+      "jsDocTags": {
+        "example": [
+          "```html\n<lv-text-field [formField]=\"contactForm.email\" label=\"Email\" type=\"email\" />\n```\n\nNo `ControlValueAccessor` — the only required contract member is the `value` model."
+        ],
+        "deprecated": [
+          "Since 0.4.0, removed in 1.0.0. Use `lv-form-field` with a native\n`<input lvInput>` from `@laurent67100/ng-components/forms` instead:\n`<lv-form-field><lv-label>Email</lv-label><input lvInput type=\"email\" [formField]=\"form.email\" /></lv-form-field>`."
+        ]
+      },
+      "argTypes": {
+        "errorText": {
+          "name": "errorText",
+          "description": "First error message, shown only once the field has been touched.",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "Signal<string>"
+            },
+            "defaultValue": {}
+          }
+        },
+        "id": {
+          "name": "id",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "properties",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {}
+          }
+        },
+        "autocomplete": {
+          "name": "autocomplete",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": ""
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "type": {
+            "name": "boolean"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": false
+            }
+          }
+        },
+        "errors": {
+          "name": "errors",
+          "type": {
+            "name": "other",
+            "value": "empty-enum"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "readonly ValidationError.WithOptionalFieldTree[]"
+            },
+            "defaultValue": {
+              "summary": "[]"
+            }
+          }
+        },
+        "hint": {
+          "name": "hint",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": ""
+            }
+          }
+        },
+        "label": {
+          "name": "label",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": ""
+            }
+          }
+        },
+        "placeholder": {
+          "name": "placeholder",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": ""
+            }
+          }
+        },
+        "required": {
+          "name": "required",
+          "type": {
+            "name": "boolean"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": false
+            }
+          }
+        },
+        "touched": {
+          "name": "touched",
+          "type": {
+            "name": "boolean"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": false
+            }
+          }
+        },
+        "type": {
+          "name": "type",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "text"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "The control value (the only required signal-forms contract member).",
+          "type": {
+            "name": "string"
+          },
+          "table": {
+            "category": "inputs",
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": ""
+            }
+          }
+        },
+        "touch": {
+          "name": "touch",
+          "description": "Emits when focus leaves the text field, which marks the form's field touched.",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "action": "touch",
+          "table": {
+            "category": "outputs",
+            "type": {
+              "summary": "void"
+            },
+            "defaultValue": {}
+          }
+        },
+        "valueChange": {
+          "name": "valueChange",
+          "description": "The control value (the only required signal-forms contract member).",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "action": "valueChange",
+          "table": {
+            "category": "outputs",
+            "type": {
+              "summary": "(e: string) => void"
+            }
+          }
+        },
+        "describedBy": {
+          "name": "describedBy",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "table": {
+            "category": "methods",
+            "type": {
+              "summary": "() => string | null"
+            },
+            "defaultValue": {}
+          }
+        },
+        "updateValue": {
+          "name": "updateValue",
+          "type": {
+            "name": "other",
+            "value": "void"
+          },
+          "table": {
+            "category": "methods",
+            "type": {
+              "summary": "(event: Event) => void"
+            },
+            "defaultValue": {}
+          }
+        }
+      },
+      "apiDescription": "## Inputs\n\n```\nexport type TextFieldInputs = {\n  /** @default '' */\n  autocomplete?: string;\n  /** @default false */\n  disabled?: boolean;\n  /** @default [] */\n  errors?: readonly ValidationError.WithOptionalFieldTree[];\n  /** @default '' */\n  hint?: string;\n  /** @default '' */\n  label?: string;\n  /** @default '' */\n  placeholder?: string;\n  /** @default false */\n  required?: boolean;\n  /** @default false */\n  touched?: boolean;\n  /** @default text */\n  type?: string;\n  /**\n   * The control value (the only required signal-forms contract member).\n   *\n   * @default ''\n   */\n  value?: string; // two-way: [(value)]\n}\n```\n\n## Outputs\n\n```\nexport type TextFieldOutputs = {\n  /** Emits when focus leaves the text field, which marks the form's field touched. */\n  touch: void;\n  /** The control value (the only required signal-forms contract member). */\n  valueChange: (e: string) => void;\n}\n```",
+      "angularComponentMeta": {
+        "name": "TextField",
+        "selector": "lv-text-field",
+        "standalone": true,
+        "inputs": [
+          "autocomplete",
+          "disabled",
+          "errors",
+          "hint",
+          "label",
+          "placeholder",
+          "required",
+          "touched",
+          "type",
+          "value"
+        ],
+        "outputs": [
+          "touch",
+          "valueChange"
+        ],
+        "enums": []
+      },
+      "renderer": "angular"
+    }
+  }
+}

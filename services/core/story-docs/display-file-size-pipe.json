@@ -1,0 +1,26 @@
+{
+  "components": {
+    "display-file-size-pipe": {
+      "id": "display-file-size-pipe",
+      "name": "Filesizepipe",
+      "path": "./projects/ui/src/lib/file-size.pipe.stories.ts",
+      "stories": {
+        "display-file-size-pipe--default": {
+          "id": "display-file-size-pipe--default",
+          "name": "Default"
+        },
+        "display-file-size-pipe--no-decimals": {
+          "id": "display-file-size-pipe--no-decimals",
+          "name": "No Decimals",
+          "description": "`lvFileSize: 0` for whole numbers. Bytes never have decimals."
+        },
+        "display-file-size-pipe--samples": {
+          "id": "display-file-size-pipe--samples",
+          "name": "Samples",
+          "description": "From bytes to terabytes, in steps of 1024. No value, or an invalid one, gives an empty text."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

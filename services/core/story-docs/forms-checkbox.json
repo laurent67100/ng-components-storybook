@@ -1,0 +1,176 @@
+{
+  "components": {
+    "forms-checkbox": {
+      "id": "forms-checkbox",
+      "name": "LvCheckbox",
+      "path": "./projects/ui/forms/src/checkbox/checkbox.component.stories.ts",
+      "stories": {
+        "forms-checkbox--unchecked": {
+          "id": "forms-checkbox--unchecked",
+          "name": "Unchecked",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvCheckbox } from './checkbox.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvCheckbox],\n  template: `<lv-checkbox />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <lv-checkbox-story ${STORY_FORM_BINDINGS} [label]=\"label\" [fieldLabel]=\"fieldLabel\" [hint]=\"hint\" [indeterminate]=\"indeterminate\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `label`, `fieldLabel`, `hint`, `indeterminate`, `readOnly`, `disabledReason` could not be bound, since LvCheckbox declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvCheckbox } from './checkbox.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvCheckbox],\n  template: `<lv-checkbox />`,\n})\nexport class DemoComponent {}"
+          ],
+          "description": "A click on the box or the text toggles it, and so does Space; the value is a boolean."
+        },
+        "forms-checkbox--checked": {
+          "id": "forms-checkbox--checked",
+          "name": "Checked",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvCheckbox } from './checkbox.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvCheckbox],\n  template: `<lv-checkbox />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <lv-checkbox-story ${STORY_FORM_BINDINGS} [label]=\"label\" [fieldLabel]=\"fieldLabel\" [hint]=\"hint\" [indeterminate]=\"indeterminate\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `label`, `fieldLabel`, `hint`, `indeterminate`, `readOnly`, `disabledReason` could not be bound, since LvCheckbox declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvCheckbox } from './checkbox.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvCheckbox],\n  template: `<lv-checkbox />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "forms-checkbox--mixed": {
+          "id": "forms-checkbox--mixed",
+          "name": "Mixed",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvCheckbox } from './checkbox.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvCheckbox],\n  template: `<lv-checkbox />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <lv-checkbox-story ${STORY_FORM_BINDINGS} [label]=\"label\" [fieldLabel]=\"fieldLabel\" [hint]=\"hint\" [indeterminate]=\"indeterminate\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `label`, `fieldLabel`, `hint`, `indeterminate`, `readOnly`, `disabledReason` could not be bound, since LvCheckbox declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvCheckbox } from './checkbox.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvCheckbox],\n  template: `<lv-checkbox />`,\n})\nexport class DemoComponent {}"
+          ],
+          "description": "The native `indeterminate` property, announced as mixed."
+        },
+        "forms-checkbox--in-a-named-group": {
+          "id": "forms-checkbox--in-a-named-group",
+          "name": "In A Named Group",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvCheckbox } from './checkbox.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvCheckbox],\n  template: `<lv-checkbox />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <lv-checkbox-story ${STORY_FORM_BINDINGS} [label]=\"label\" [fieldLabel]=\"fieldLabel\" [hint]=\"hint\" [indeterminate]=\"indeterminate\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `label`, `fieldLabel`, `hint`, `indeterminate`, `readOnly`, `disabledReason` could not be bound, since LvCheckbox declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvCheckbox } from './checkbox.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvCheckbox],\n  template: `<lv-checkbox />`,\n})\nexport class DemoComponent {}"
+          ],
+          "description": "With its own text and an `lv-label`, the field is a group named by the `lv-label`."
+        },
+        "forms-checkbox--labelled-by-the-field": {
+          "id": "forms-checkbox--labelled-by-the-field",
+          "name": "Labelled By The Field",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvCheckbox } from './checkbox.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvCheckbox],\n  template: `<lv-checkbox />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <lv-checkbox-story ${STORY_FORM_BINDINGS} [label]=\"label\" [fieldLabel]=\"fieldLabel\" [hint]=\"hint\" [indeterminate]=\"indeterminate\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `label`, `fieldLabel`, `hint`, `indeterminate`, `readOnly`, `disabledReason` could not be bound, since LvCheckbox declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvCheckbox } from './checkbox.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvCheckbox],\n  template: `<lv-checkbox />`,\n})\nexport class DemoComponent {}"
+          ],
+          "description": "Without its own text, the `lv-label` names the control, and a click on it toggles."
+        },
+        "forms-checkbox--required": {
+          "id": "forms-checkbox--required",
+          "name": "Required",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvCheckbox } from './checkbox.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvCheckbox],\n  template: `<lv-checkbox />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <lv-checkbox-story ${STORY_FORM_BINDINGS} [label]=\"label\" [fieldLabel]=\"fieldLabel\" [hint]=\"hint\" [indeterminate]=\"indeterminate\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `label`, `fieldLabel`, `hint`, `indeterminate`, `readOnly`, `disabledReason` could not be bound, since LvCheckbox declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvCheckbox } from './checkbox.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvCheckbox],\n  template: `<lv-checkbox />`,\n})\nexport class DemoComponent {}"
+          ],
+          "description": "The marker is visible; screen readers hear \"required\" from the input itself."
+        },
+        "forms-checkbox--invalid": {
+          "id": "forms-checkbox--invalid",
+          "name": "Invalid",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvCheckbox } from './checkbox.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvCheckbox],\n  template: `<lv-checkbox />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <lv-checkbox-story ${STORY_FORM_BINDINGS} [label]=\"label\" [fieldLabel]=\"fieldLabel\" [hint]=\"hint\" [indeterminate]=\"indeterminate\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `label`, `fieldLabel`, `hint`, `indeterminate`, `readOnly`, `disabledReason` could not be bound, since LvCheckbox declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvCheckbox } from './checkbox.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvCheckbox],\n  template: `<lv-checkbox />`,\n})\nexport class DemoComponent {}"
+          ],
+          "description": "Required means checked: leaving it unchecked shows the error."
+        },
+        "forms-checkbox--disabled": {
+          "id": "forms-checkbox--disabled",
+          "name": "Disabled",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvCheckbox } from './checkbox.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvCheckbox],\n  template: `<lv-checkbox />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <lv-checkbox-story ${STORY_FORM_BINDINGS} [label]=\"label\" [fieldLabel]=\"fieldLabel\" [hint]=\"hint\" [indeterminate]=\"indeterminate\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `label`, `fieldLabel`, `hint`, `indeterminate`, `readOnly`, `disabledReason` could not be bound, since LvCheckbox declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvCheckbox } from './checkbox.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvCheckbox],\n  template: `<lv-checkbox />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "forms-checkbox--disabled-unchecked": {
+          "id": "forms-checkbox--disabled-unchecked",
+          "name": "Disabled Unchecked",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvCheckbox } from './checkbox.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvCheckbox],\n  template: `<lv-checkbox />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <lv-checkbox-story ${STORY_FORM_BINDINGS} [label]=\"label\" [fieldLabel]=\"fieldLabel\" [hint]=\"hint\" [indeterminate]=\"indeterminate\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `label`, `fieldLabel`, `hint`, `indeterminate`, `readOnly`, `disabledReason` could not be bound, since LvCheckbox declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvCheckbox } from './checkbox.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvCheckbox],\n  template: `<lv-checkbox />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "forms-checkbox--checked-invalid": {
+          "id": "forms-checkbox--checked-invalid",
+          "name": "Checked Invalid",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvCheckbox } from './checkbox.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvCheckbox],\n  template: `<lv-checkbox />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <lv-checkbox-story ${STORY_FORM_BINDINGS} [label]=\"label\" [fieldLabel]=\"fieldLabel\" [hint]=\"hint\" [indeterminate]=\"indeterminate\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `label`, `fieldLabel`, `hint`, `indeterminate`, `readOnly`, `disabledReason` could not be bound, since LvCheckbox declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvCheckbox } from './checkbox.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvCheckbox],\n  template: `<lv-checkbox />`,\n})\nexport class DemoComponent {}"
+          ],
+          "description": "An error on a checked checkbox, as from a server."
+        },
+        "forms-checkbox--disabled-mixed": {
+          "id": "forms-checkbox--disabled-mixed",
+          "name": "Disabled Mixed",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvCheckbox } from './checkbox.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvCheckbox],\n  template: `<lv-checkbox />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <lv-checkbox-story ${STORY_FORM_BINDINGS} [label]=\"label\" [fieldLabel]=\"fieldLabel\" [hint]=\"hint\" [indeterminate]=\"indeterminate\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `label`, `fieldLabel`, `hint`, `indeterminate`, `readOnly`, `disabledReason` could not be bound, since LvCheckbox declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvCheckbox } from './checkbox.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvCheckbox],\n  template: `<lv-checkbox />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "forms-checkbox--read-only-mixed": {
+          "id": "forms-checkbox--read-only-mixed",
+          "name": "Read Only Mixed",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvCheckbox } from './checkbox.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvCheckbox],\n  template: `<lv-checkbox />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <lv-checkbox-story ${STORY_FORM_BINDINGS} [label]=\"label\" [fieldLabel]=\"fieldLabel\" [hint]=\"hint\" [indeterminate]=\"indeterminate\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `label`, `fieldLabel`, `hint`, `indeterminate`, `readOnly`, `disabledReason` could not be bound, since LvCheckbox declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvCheckbox } from './checkbox.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvCheckbox],\n  template: `<lv-checkbox />`,\n})\nexport class DemoComponent {}"
+          ],
+          "description": "A refused click leaves it mixed."
+        },
+        "forms-checkbox--read-only": {
+          "id": "forms-checkbox--read-only",
+          "name": "Read Only",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvCheckbox } from './checkbox.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvCheckbox],\n  template: `<lv-checkbox />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <lv-checkbox-story ${STORY_FORM_BINDINGS} [label]=\"label\" [fieldLabel]=\"fieldLabel\" [hint]=\"hint\" [indeterminate]=\"indeterminate\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `label`, `fieldLabel`, `hint`, `indeterminate`, `readOnly`, `disabledReason` could not be bound, since LvCheckbox declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvCheckbox } from './checkbox.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvCheckbox],\n  template: `<lv-checkbox />`,\n})\nexport class DemoComponent {}"
+          ],
+          "description": "Read-only refuses pointer and keyboard, which browsers don't do, and is announced."
+        },
+        "forms-checkbox--read-only-unchecked": {
+          "id": "forms-checkbox--read-only-unchecked",
+          "name": "Read Only Unchecked",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvCheckbox } from './checkbox.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvCheckbox],\n  template: `<lv-checkbox />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <lv-checkbox-story ${STORY_FORM_BINDINGS} [label]=\"label\" [fieldLabel]=\"fieldLabel\" [hint]=\"hint\" [indeterminate]=\"indeterminate\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `label`, `fieldLabel`, `hint`, `indeterminate`, `readOnly`, `disabledReason` could not be bound, since LvCheckbox declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvCheckbox } from './checkbox.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvCheckbox],\n  template: `<lv-checkbox />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "forms-checkbox--long-text": {
+          "id": "forms-checkbox--long-text",
+          "name": "Long Text",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvCheckbox } from './checkbox.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvCheckbox],\n  template: `<lv-checkbox />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <lv-checkbox-story ${STORY_FORM_BINDINGS} [label]=\"label\" [fieldLabel]=\"fieldLabel\" [hint]=\"hint\" [indeterminate]=\"indeterminate\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `label`, `fieldLabel`, `hint`, `indeterminate`, `readOnly`, `disabledReason` could not be bound, since LvCheckbox declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvCheckbox } from './checkbox.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvCheckbox],\n  template: `<lv-checkbox />`,\n})\nexport class DemoComponent {}"
+          ],
+          "description": "Long text wraps beside the control."
+        },
+        "forms-checkbox--right-to-left": {
+          "id": "forms-checkbox--right-to-left",
+          "name": "Right To Left",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvCheckbox } from './checkbox.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvCheckbox],\n  template: `<lv-checkbox />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <lv-checkbox-story ${STORY_FORM_BINDINGS} [label]=\"label\" [fieldLabel]=\"fieldLabel\" [hint]=\"hint\" [indeterminate]=\"indeterminate\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `label`, `fieldLabel`, `hint`, `indeterminate`, `readOnly`, `disabledReason` could not be bound, since LvCheckbox declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvCheckbox } from './checkbox.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvCheckbox],\n  template: `<lv-checkbox />`,\n})\nexport class DemoComponent {}"
+          ]
+        },
+        "forms-checkbox--alone": {
+          "id": "forms-checkbox--alone",
+          "name": "Alone",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvCheckbox } from './checkbox.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvCheckbox],\n  template: `<lv-checkbox-alone-story />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `label`, `fieldLabel`, `hint`, `indeterminate`, `readOnly`, `disabledReason` could not be bound, since LvCheckbox declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvCheckbox } from './checkbox.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvCheckbox],\n  template: `<lv-checkbox-alone-story />`,\n})\nexport class DemoComponent {}"
+          ],
+          "description": "Alone, outside a form field, named by its `aria-label`."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

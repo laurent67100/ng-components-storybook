@@ -1,0 +1,194 @@
+{
+  "components": {
+    "forms-slider": {
+      "id": "forms-slider",
+      "name": "LvSlider",
+      "path": "./projects/ui/forms/src/slider/slider.component.stories.ts",
+      "stories": {
+        "forms-slider--default": {
+          "id": "forms-slider--default",
+          "name": "Default",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvSlider } from './slider.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSlider],\n  template: `<lv-slider [displayWith]=\"displayWith\" />`,\n})\nexport class DemoComponent {\n  displayWith = (value: number) => `${Math.round(value * 100)}%`;\n}",
+          "warning": "Incomplete snippet: `` <lv-slider-story ${STORY_FORM_BINDINGS} [displayWith]=\"displayWith\" [label]=\"label\" [hint]=\"hint\" [from]=\"from\" [to]=\"to\" [step]=\"step\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `label`, `hint`, `from`, `to`, `step`, `readOnly`, `disabledReason` could not be bound, since LvSlider declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvSlider } from './slider.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSlider],\n  template: `<lv-slider [displayWith]=\"displayWith\" />`,\n})\nexport class DemoComponent {\n  displayWith = ",
+            {
+              "kind": "field",
+              "arg": "displayWith",
+              "text": "(value: number) => `${Math.round(value * 100)}%`"
+            },
+            ";\n}"
+          ],
+          "description": "`displayWith` words the value in the bubble and for screen readers; the value is a number."
+        },
+        "forms-slider--minimum": {
+          "id": "forms-slider--minimum",
+          "name": "Minimum",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvSlider } from './slider.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSlider],\n  template: `<lv-slider [displayWith]=\"displayWith\" />`,\n})\nexport class DemoComponent {\n  displayWith = (value: number) => `${Math.round(value * 100)}%`;\n}",
+          "warning": "Incomplete snippet: `` <lv-slider-story ${STORY_FORM_BINDINGS} [displayWith]=\"displayWith\" [label]=\"label\" [hint]=\"hint\" [from]=\"from\" [to]=\"to\" [step]=\"step\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `label`, `hint`, `from`, `to`, `step`, `readOnly`, `disabledReason` could not be bound, since LvSlider declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvSlider } from './slider.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSlider],\n  template: `<lv-slider [displayWith]=\"displayWith\" />`,\n})\nexport class DemoComponent {\n  displayWith = ",
+            {
+              "kind": "field",
+              "arg": "displayWith",
+              "text": "(value: number) => `${Math.round(value * 100)}%`"
+            },
+            ";\n}"
+          ],
+          "description": "The bubble stays inside the slider at both ends."
+        },
+        "forms-slider--maximum": {
+          "id": "forms-slider--maximum",
+          "name": "Maximum",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvSlider } from './slider.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSlider],\n  template: `<lv-slider [displayWith]=\"displayWith\" />`,\n})\nexport class DemoComponent {\n  displayWith = (value: number) => `${Math.round(value * 100)}%`;\n}",
+          "warning": "Incomplete snippet: `` <lv-slider-story ${STORY_FORM_BINDINGS} [displayWith]=\"displayWith\" [label]=\"label\" [hint]=\"hint\" [from]=\"from\" [to]=\"to\" [step]=\"step\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `label`, `hint`, `from`, `to`, `step`, `readOnly`, `disabledReason` could not be bound, since LvSlider declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvSlider } from './slider.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSlider],\n  template: `<lv-slider [displayWith]=\"displayWith\" />`,\n})\nexport class DemoComponent {\n  displayWith = ",
+            {
+              "kind": "field",
+              "arg": "displayWith",
+              "text": "(value: number) => `${Math.round(value * 100)}%`"
+            },
+            ";\n}"
+          ]
+        },
+        "forms-slider--without-display-with": {
+          "id": "forms-slider--without-display-with",
+          "name": "Without Display With",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvSlider } from './slider.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSlider],\n  template: `<lv-slider [displayWith]=\"undefined\" />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <lv-slider-story ${STORY_FORM_BINDINGS} [displayWith]=\"displayWith\" [label]=\"label\" [hint]=\"hint\" [from]=\"from\" [to]=\"to\" [step]=\"step\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `label`, `hint`, `from`, `to`, `step`, `readOnly`, `disabledReason` could not be bound, since LvSlider declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvSlider } from './slider.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSlider],\n  template: `<lv-slider [displayWith]=\"",
+            {
+              "kind": "bind",
+              "arg": "displayWith",
+              "text": "undefined"
+            },
+            "\" />`,\n})\nexport class DemoComponent {}"
+          ],
+          "description": "Without `displayWith`, the bubble shows the number."
+        },
+        "forms-slider--focused": {
+          "id": "forms-slider--focused",
+          "name": "Focused",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvSlider } from './slider.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSlider],\n  template: `<lv-slider [displayWith]=\"displayWith\" />`,\n})\nexport class DemoComponent {\n  displayWith = (value: number) => `${Math.round(value * 100)}%`;\n}",
+          "warning": "Incomplete snippet: `` <lv-slider-story ${STORY_FORM_BINDINGS} [displayWith]=\"displayWith\" [label]=\"label\" [hint]=\"hint\" [from]=\"from\" [to]=\"to\" [step]=\"step\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `label`, `hint`, `from`, `to`, `step`, `readOnly`, `disabledReason` could not be bound, since LvSlider declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvSlider } from './slider.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSlider],\n  template: `<lv-slider [displayWith]=\"displayWith\" />`,\n})\nexport class DemoComponent {\n  displayWith = ",
+            {
+              "kind": "field",
+              "arg": "displayWith",
+              "text": "(value: number) => `${Math.round(value * 100)}%`"
+            },
+            ";\n}"
+          ]
+        },
+        "forms-slider--required": {
+          "id": "forms-slider--required",
+          "name": "Required",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvSlider } from './slider.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSlider],\n  template: `<lv-slider [displayWith]=\"displayWith\" />`,\n})\nexport class DemoComponent {\n  displayWith = (value: number) => `${Math.round(value * 100)}%`;\n}",
+          "warning": "Incomplete snippet: `` <lv-slider-story ${STORY_FORM_BINDINGS} [displayWith]=\"displayWith\" [label]=\"label\" [hint]=\"hint\" [from]=\"from\" [to]=\"to\" [step]=\"step\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `label`, `hint`, `from`, `to`, `step`, `readOnly`, `disabledReason` could not be bound, since LvSlider declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvSlider } from './slider.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSlider],\n  template: `<lv-slider [displayWith]=\"displayWith\" />`,\n})\nexport class DemoComponent {\n  displayWith = ",
+            {
+              "kind": "field",
+              "arg": "displayWith",
+              "text": "(value: number) => `${Math.round(value * 100)}%`"
+            },
+            ";\n}"
+          ],
+          "description": "The marker is visible. `required` doesn't apply to a range input, so \"required\" is part of the\nspoken name."
+        },
+        "forms-slider--invalid": {
+          "id": "forms-slider--invalid",
+          "name": "Invalid",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvSlider } from './slider.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSlider],\n  template: `<lv-slider [displayWith]=\"displayWith\" />`,\n})\nexport class DemoComponent {\n  displayWith = (value: number) => `${Math.round(value * 100)}%`;\n}",
+          "warning": "Incomplete snippet: `` <lv-slider-story ${STORY_FORM_BINDINGS} [displayWith]=\"displayWith\" [label]=\"label\" [hint]=\"hint\" [from]=\"from\" [to]=\"to\" [step]=\"step\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `label`, `hint`, `from`, `to`, `step`, `readOnly`, `disabledReason` could not be bound, since LvSlider declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvSlider } from './slider.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSlider],\n  template: `<lv-slider [displayWith]=\"displayWith\" />`,\n})\nexport class DemoComponent {\n  displayWith = ",
+            {
+              "kind": "field",
+              "arg": "displayWith",
+              "text": "(value: number) => `${Math.round(value * 100)}%`"
+            },
+            ";\n}"
+          ]
+        },
+        "forms-slider--disabled": {
+          "id": "forms-slider--disabled",
+          "name": "Disabled",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvSlider } from './slider.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSlider],\n  template: `<lv-slider [displayWith]=\"displayWith\" />`,\n})\nexport class DemoComponent {\n  displayWith = (value: number) => `${Math.round(value * 100)}%`;\n}",
+          "warning": "Incomplete snippet: `` <lv-slider-story ${STORY_FORM_BINDINGS} [displayWith]=\"displayWith\" [label]=\"label\" [hint]=\"hint\" [from]=\"from\" [to]=\"to\" [step]=\"step\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `label`, `hint`, `from`, `to`, `step`, `readOnly`, `disabledReason` could not be bound, since LvSlider declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvSlider } from './slider.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSlider],\n  template: `<lv-slider [displayWith]=\"displayWith\" />`,\n})\nexport class DemoComponent {\n  displayWith = ",
+            {
+              "kind": "field",
+              "arg": "displayWith",
+              "text": "(value: number) => `${Math.round(value * 100)}%`"
+            },
+            ";\n}"
+          ]
+        },
+        "forms-slider--read-only": {
+          "id": "forms-slider--read-only",
+          "name": "Read Only",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvSlider } from './slider.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSlider],\n  template: `<lv-slider [displayWith]=\"displayWith\" />`,\n})\nexport class DemoComponent {\n  displayWith = (value: number) => `${Math.round(value * 100)}%`;\n}",
+          "warning": "Incomplete snippet: `` <lv-slider-story ${STORY_FORM_BINDINGS} [displayWith]=\"displayWith\" [label]=\"label\" [hint]=\"hint\" [from]=\"from\" [to]=\"to\" [step]=\"step\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `label`, `hint`, `from`, `to`, `step`, `readOnly`, `disabledReason` could not be bound, since LvSlider declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvSlider } from './slider.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSlider],\n  template: `<lv-slider [displayWith]=\"displayWith\" />`,\n})\nexport class DemoComponent {\n  displayWith = ",
+            {
+              "kind": "field",
+              "arg": "displayWith",
+              "text": "(value: number) => `${Math.round(value * 100)}%`"
+            },
+            ";\n}"
+          ],
+          "description": "Read-only keeps the fill, with a dashed track and bubble and no hover. It refuses every change,\nwhich browsers don't do, and is announced."
+        },
+        "forms-slider--long-text": {
+          "id": "forms-slider--long-text",
+          "name": "Long Text",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvSlider } from './slider.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSlider],\n  template: `\n    <lv-slider\n      [displayWith]=\"(value: number) =>\n      \\`\\${percent(value)} of the full price, which is more than most of our customers ever get\\`\"\n    />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `` <lv-slider-story ${STORY_FORM_BINDINGS} [displayWith]=\"displayWith\" [label]=\"label\" [hint]=\"hint\" [from]=\"from\" [to]=\"to\" [step]=\"step\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> ``, `percent`, `(value: number) => `${percent(value)} of the full price, which is more than most of our customers ever get`` could not be resolved statically.\nIncomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `label`, `hint`, `from`, `to`, `step`, `readOnly`, `disabledReason` could not be bound, since LvSlider declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvSlider } from './slider.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSlider],\n  template: `\n    <lv-slider\n      [displayWith]=\"",
+            {
+              "kind": "bind",
+              "arg": "displayWith",
+              "text": "(value: number) =>\n      \\`\\${percent(value)} of the full price, which is more than most of our customers ever get\\`"
+            },
+            "\"\n    />`,\n})\nexport class DemoComponent {}"
+          ],
+          "description": "A long text wraps inside the slider's width."
+        },
+        "forms-slider--right-to-left": {
+          "id": "forms-slider--right-to-left",
+          "name": "Right To Left",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvSlider } from './slider.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSlider],\n  template: `<lv-slider [displayWith]=\"displayWith\" />`,\n})\nexport class DemoComponent {\n  displayWith = (value: number) => `${Math.round(value * 100)}%`;\n}",
+          "warning": "Incomplete snippet: `` <lv-slider-story ${STORY_FORM_BINDINGS} [displayWith]=\"displayWith\" [label]=\"label\" [hint]=\"hint\" [from]=\"from\" [to]=\"to\" [step]=\"step\" [readOnly]=\"readOnly\" [disabledReason]=\"disabledReason\" /> `` could not be resolved statically.\nIncomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `label`, `hint`, `from`, `to`, `step`, `readOnly`, `disabledReason` could not be bound, since LvSlider declares no such input.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvSlider } from './slider.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSlider],\n  template: `<lv-slider [displayWith]=\"displayWith\" />`,\n})\nexport class DemoComponent {\n  displayWith = ",
+            {
+              "kind": "field",
+              "arg": "displayWith",
+              "text": "(value: number) => `${Math.round(value * 100)}%`"
+            },
+            ";\n}"
+          ],
+          "description": "The minimum is on the right."
+        },
+        "forms-slider--alone": {
+          "id": "forms-slider--alone",
+          "name": "Alone",
+          "snippet": "import { Component } from '@angular/core';\nimport { LvSlider } from './slider.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSlider],\n  template: `<lv-slider-alone-story />`,\n})\nexport class DemoComponent {}",
+          "warning": "Incomplete snippet: `value`, `required`, `disabled`, `touched`, `errors`, `displayWith`, `label`, `hint`, `from`, `to`, `step`, `readOnly`, `disabledReason` could not be bound, since LvSlider declares no compatible input or output.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { LvSlider } from './slider.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [LvSlider],\n  template: `<lv-slider-alone-story />`,\n})\nexport class DemoComponent {}"
+          ],
+          "description": "Alone, outside a form field, named by its `aria-label`, on the browser's range of 0 to 100."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

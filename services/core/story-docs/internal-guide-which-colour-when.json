@@ -1,0 +1,23 @@
+{
+  "components": {
+    "internal-guide-which-colour-when": {
+      "id": "internal-guide-which-colour-when",
+      "name": "Guide,whichcolourwhen",
+      "path": "./.storybook/guide/colours.stories.ts",
+      "stories": {}
+    }
+  },
+  "nonManifestStories": {
+    "internal-guide-which-colour-when": {
+      "internal-guide-which-colour-when--every-role": {
+        "id": "internal-guide-which-colour-when--every-role",
+        "name": "Every Role"
+      },
+      "internal-guide-which-colour-when--accent-or-accent-fill": {
+        "id": "internal-guide-which-colour-when--accent-or-accent-fill",
+        "name": "Accent Or Accent Fill",
+        "description": "On a light page, whatever the toolbar's Scheme: on a dark one the bright orange is a good link too."
+      }
+    }
+  }
+}

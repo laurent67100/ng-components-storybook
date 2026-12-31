@@ -1,0 +1,520 @@
+{
+  "components": {
+    "forms-textarea": {
+      "id": "forms-textarea",
+      "name": "TextArea",
+      "path": "./projects/ui/src/lib/text-area/text-area.component.stories.ts",
+      "stories": {
+        "forms-textarea--empty": {
+          "id": "forms-textarea--empty",
+          "name": "Empty",
+          "snippet": "import { Component } from '@angular/core';\nimport { TextArea } from './text-area.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [TextArea],\n  template: `\n    <lv-text-area\n      [value]=\"''\"\n      [required]=\"false\"\n      [disabled]=\"false\"\n      [touched]=\"false\"\n      [errors]=\"[]\"\n      [label]=\"'Message'\"\n      [placeholder]=\"'What would you like to say?'\"\n      [hint]=\"''\"\n      [rows]=\"5\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <lv-text-area-story ${STORY_FORM_BINDINGS} [label]=\"label\" [placeholder]=\"placeholder\" [hint]=\"hint\" [rows]=\"rows\" /> `` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { TextArea } from './text-area.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [TextArea],\n  template: `\n    <lv-text-area\n      [value]=\"",
+            {
+              "kind": "bind",
+              "arg": "value",
+              "text": "''"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "false"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"\n      [touched]=\"",
+            {
+              "kind": "bind",
+              "arg": "touched",
+              "text": "false"
+            },
+            "\"\n      [errors]=\"",
+            {
+              "kind": "bind",
+              "arg": "errors",
+              "text": "[]"
+            },
+            "\"\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Message'"
+            },
+            "\"\n      [placeholder]=\"",
+            {
+              "kind": "bind",
+              "arg": "placeholder",
+              "text": "'What would you like to say?'"
+            },
+            "\"\n      [hint]=\"",
+            {
+              "kind": "bind",
+              "arg": "hint",
+              "text": "''"
+            },
+            "\"\n      [rows]=\"",
+            {
+              "kind": "bind",
+              "arg": "rows",
+              "text": "5"
+            },
+            "\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}"
+          ]
+        },
+        "forms-textarea--typing": {
+          "id": "forms-textarea--typing",
+          "name": "Typing",
+          "snippet": "import { Component } from '@angular/core';\nimport { TextArea } from './text-area.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [TextArea],\n  template: `\n    <lv-text-area\n      [value]=\"''\"\n      [required]=\"false\"\n      [disabled]=\"false\"\n      [touched]=\"false\"\n      [errors]=\"[]\"\n      [label]=\"'Message'\"\n      [placeholder]=\"'What would you like to say?'\"\n      [hint]=\"''\"\n      [rows]=\"5\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <lv-text-area-story ${STORY_FORM_BINDINGS} [label]=\"label\" [placeholder]=\"placeholder\" [hint]=\"hint\" [rows]=\"rows\" /> `` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { TextArea } from './text-area.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [TextArea],\n  template: `\n    <lv-text-area\n      [value]=\"",
+            {
+              "kind": "bind",
+              "arg": "value",
+              "text": "''"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "false"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"\n      [touched]=\"",
+            {
+              "kind": "bind",
+              "arg": "touched",
+              "text": "false"
+            },
+            "\"\n      [errors]=\"",
+            {
+              "kind": "bind",
+              "arg": "errors",
+              "text": "[]"
+            },
+            "\"\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Message'"
+            },
+            "\"\n      [placeholder]=\"",
+            {
+              "kind": "bind",
+              "arg": "placeholder",
+              "text": "'What would you like to say?'"
+            },
+            "\"\n      [hint]=\"",
+            {
+              "kind": "bind",
+              "arg": "hint",
+              "text": "''"
+            },
+            "\"\n      [rows]=\"",
+            {
+              "kind": "bind",
+              "arg": "rows",
+              "text": "5"
+            },
+            "\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}"
+          ],
+          "description": "Typing updates the signal form's value."
+        },
+        "forms-textarea--filled": {
+          "id": "forms-textarea--filled",
+          "name": "Filled",
+          "snippet": "import { Component } from '@angular/core';\nimport { TextArea } from './text-area.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [TextArea],\n  template: `\n    <lv-text-area\n      [value]=\"'Hello! I would like to order a print of the lighthouse photo.'\"\n      [required]=\"false\"\n      [disabled]=\"false\"\n      [touched]=\"false\"\n      [errors]=\"[]\"\n      [label]=\"'Message'\"\n      [placeholder]=\"'What would you like to say?'\"\n      [hint]=\"''\"\n      [rows]=\"5\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <lv-text-area-story ${STORY_FORM_BINDINGS} [label]=\"label\" [placeholder]=\"placeholder\" [hint]=\"hint\" [rows]=\"rows\" /> `` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { TextArea } from './text-area.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [TextArea],\n  template: `\n    <lv-text-area\n      [value]=\"",
+            {
+              "kind": "bind",
+              "arg": "value",
+              "text": "'Hello! I would like to order a print of the lighthouse photo.'"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "false"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"\n      [touched]=\"",
+            {
+              "kind": "bind",
+              "arg": "touched",
+              "text": "false"
+            },
+            "\"\n      [errors]=\"",
+            {
+              "kind": "bind",
+              "arg": "errors",
+              "text": "[]"
+            },
+            "\"\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Message'"
+            },
+            "\"\n      [placeholder]=\"",
+            {
+              "kind": "bind",
+              "arg": "placeholder",
+              "text": "'What would you like to say?'"
+            },
+            "\"\n      [hint]=\"",
+            {
+              "kind": "bind",
+              "arg": "hint",
+              "text": "''"
+            },
+            "\"\n      [rows]=\"",
+            {
+              "kind": "bind",
+              "arg": "rows",
+              "text": "5"
+            },
+            "\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}"
+          ]
+        },
+        "forms-textarea--with-hint": {
+          "id": "forms-textarea--with-hint",
+          "name": "With Hint",
+          "snippet": "import { Component } from '@angular/core';\nimport { TextArea } from './text-area.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [TextArea],\n  template: `\n    <lv-text-area\n      [value]=\"''\"\n      [required]=\"false\"\n      [disabled]=\"false\"\n      [touched]=\"false\"\n      [errors]=\"[]\"\n      [label]=\"'Message'\"\n      [placeholder]=\"'What would you like to say?'\"\n      [hint]=\"\\`At least \\${MIN_LENGTH} characters. We reply within two days.\\`\"\n      [rows]=\"5\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <lv-text-area-story ${STORY_FORM_BINDINGS} [label]=\"label\" [placeholder]=\"placeholder\" [hint]=\"hint\" [rows]=\"rows\" /> ``, `MIN_LENGTH`, ``At least ${MIN_LENGTH} characters. We reply within two days.`` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { TextArea } from './text-area.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [TextArea],\n  template: `\n    <lv-text-area\n      [value]=\"",
+            {
+              "kind": "bind",
+              "arg": "value",
+              "text": "''"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "false"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"\n      [touched]=\"",
+            {
+              "kind": "bind",
+              "arg": "touched",
+              "text": "false"
+            },
+            "\"\n      [errors]=\"",
+            {
+              "kind": "bind",
+              "arg": "errors",
+              "text": "[]"
+            },
+            "\"\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Message'"
+            },
+            "\"\n      [placeholder]=\"",
+            {
+              "kind": "bind",
+              "arg": "placeholder",
+              "text": "'What would you like to say?'"
+            },
+            "\"\n      [hint]=\"",
+            {
+              "kind": "bind",
+              "arg": "hint",
+              "text": "\\`At least \\${MIN_LENGTH} characters. We reply within two days.\\`"
+            },
+            "\"\n      [rows]=\"",
+            {
+              "kind": "bind",
+              "arg": "rows",
+              "text": "5"
+            },
+            "\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}"
+          ]
+        },
+        "forms-textarea--required": {
+          "id": "forms-textarea--required",
+          "name": "Required",
+          "snippet": "import { Component } from '@angular/core';\nimport { TextArea } from './text-area.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [TextArea],\n  template: `\n    <lv-text-area\n      [value]=\"''\"\n      [required]=\"true\"\n      [disabled]=\"false\"\n      [touched]=\"false\"\n      [errors]=\"[]\"\n      [label]=\"'Message'\"\n      [placeholder]=\"'What would you like to say?'\"\n      [hint]=\"''\"\n      [rows]=\"5\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <lv-text-area-story ${STORY_FORM_BINDINGS} [label]=\"label\" [placeholder]=\"placeholder\" [hint]=\"hint\" [rows]=\"rows\" /> `` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { TextArea } from './text-area.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [TextArea],\n  template: `\n    <lv-text-area\n      [value]=\"",
+            {
+              "kind": "bind",
+              "arg": "value",
+              "text": "''"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "true"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"\n      [touched]=\"",
+            {
+              "kind": "bind",
+              "arg": "touched",
+              "text": "false"
+            },
+            "\"\n      [errors]=\"",
+            {
+              "kind": "bind",
+              "arg": "errors",
+              "text": "[]"
+            },
+            "\"\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Message'"
+            },
+            "\"\n      [placeholder]=\"",
+            {
+              "kind": "bind",
+              "arg": "placeholder",
+              "text": "'What would you like to say?'"
+            },
+            "\"\n      [hint]=\"",
+            {
+              "kind": "bind",
+              "arg": "hint",
+              "text": "''"
+            },
+            "\"\n      [rows]=\"",
+            {
+              "kind": "bind",
+              "arg": "rows",
+              "text": "5"
+            },
+            "\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}"
+          ]
+        },
+        "forms-textarea--disabled": {
+          "id": "forms-textarea--disabled",
+          "name": "Disabled",
+          "snippet": "import { Component } from '@angular/core';\nimport { TextArea } from './text-area.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [TextArea],\n  template: `\n    <lv-text-area\n      [value]=\"'Hello! I would like to order a print of the lighthouse photo.'\"\n      [required]=\"false\"\n      [disabled]=\"true\"\n      [touched]=\"false\"\n      [errors]=\"[]\"\n      [label]=\"'Message'\"\n      [placeholder]=\"'What would you like to say?'\"\n      [hint]=\"''\"\n      [rows]=\"5\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <lv-text-area-story ${STORY_FORM_BINDINGS} [label]=\"label\" [placeholder]=\"placeholder\" [hint]=\"hint\" [rows]=\"rows\" /> `` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { TextArea } from './text-area.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [TextArea],\n  template: `\n    <lv-text-area\n      [value]=\"",
+            {
+              "kind": "bind",
+              "arg": "value",
+              "text": "'Hello! I would like to order a print of the lighthouse photo.'"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "false"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "true"
+            },
+            "\"\n      [touched]=\"",
+            {
+              "kind": "bind",
+              "arg": "touched",
+              "text": "false"
+            },
+            "\"\n      [errors]=\"",
+            {
+              "kind": "bind",
+              "arg": "errors",
+              "text": "[]"
+            },
+            "\"\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Message'"
+            },
+            "\"\n      [placeholder]=\"",
+            {
+              "kind": "bind",
+              "arg": "placeholder",
+              "text": "'What would you like to say?'"
+            },
+            "\"\n      [hint]=\"",
+            {
+              "kind": "bind",
+              "arg": "hint",
+              "text": "''"
+            },
+            "\"\n      [rows]=\"",
+            {
+              "kind": "bind",
+              "arg": "rows",
+              "text": "5"
+            },
+            "\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}"
+          ],
+          "description": "A disabled field cannot be typed in, and the form value stays as it was."
+        },
+        "forms-textarea--error-after-touch": {
+          "id": "forms-textarea--error-after-touch",
+          "name": "Error After Touch",
+          "snippet": "import { Component } from '@angular/core';\nimport { TextArea } from './text-area.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [TextArea],\n  template: `\n    <lv-text-area\n      [value]=\"'Hi'\"\n      [required]=\"false\"\n      [disabled]=\"false\"\n      [touched]=\"false\"\n      [errors]=\"[]\"\n      [label]=\"'Message'\"\n      [placeholder]=\"'What would you like to say?'\"\n      [hint]=\"''\"\n      [rows]=\"5\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <lv-text-area-story ${STORY_FORM_BINDINGS} [label]=\"label\" [placeholder]=\"placeholder\" [hint]=\"hint\" [rows]=\"rows\" /> `` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { TextArea } from './text-area.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [TextArea],\n  template: `\n    <lv-text-area\n      [value]=\"",
+            {
+              "kind": "bind",
+              "arg": "value",
+              "text": "'Hi'"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "false"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"\n      [touched]=\"",
+            {
+              "kind": "bind",
+              "arg": "touched",
+              "text": "false"
+            },
+            "\"\n      [errors]=\"",
+            {
+              "kind": "bind",
+              "arg": "errors",
+              "text": "[]"
+            },
+            "\"\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Message'"
+            },
+            "\"\n      [placeholder]=\"",
+            {
+              "kind": "bind",
+              "arg": "placeholder",
+              "text": "'What would you like to say?'"
+            },
+            "\"\n      [hint]=\"",
+            {
+              "kind": "bind",
+              "arg": "hint",
+              "text": "''"
+            },
+            "\"\n      [rows]=\"",
+            {
+              "kind": "bind",
+              "arg": "rows",
+              "text": "5"
+            },
+            "\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}"
+          ],
+          "description": "A too-short message shows its error only once touched: not while it is\nfocused or edited, but as soon as focus leaves it."
+        },
+        "forms-textarea--error-after-submit": {
+          "id": "forms-textarea--error-after-submit",
+          "name": "Error After Submit",
+          "snippet": "import { Component } from '@angular/core';\nimport { TextArea } from './text-area.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [TextArea],\n  template: `\n    <lv-text-area\n      [value]=\"'Hi'\"\n      [required]=\"false\"\n      [disabled]=\"false\"\n      [touched]=\"false\"\n      [errors]=\"[]\"\n      [label]=\"'Message'\"\n      [placeholder]=\"'What would you like to say?'\"\n      [hint]=\"''\"\n      [rows]=\"5\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}",
+          "warning": "Incomplete snippet: `` <lv-text-area-story ${STORY_FORM_BINDINGS} [label]=\"label\" [placeholder]=\"placeholder\" [hint]=\"hint\" [rows]=\"rows\" /> `` could not be resolved statically.",
+          "template": [
+            "import { Component } from '@angular/core';\nimport { TextArea } from './text-area.component';\n\n@Component({\n  selector: 'app-demo',\n  imports: [TextArea],\n  template: `\n    <lv-text-area\n      [value]=\"",
+            {
+              "kind": "bind",
+              "arg": "value",
+              "text": "'Hi'"
+            },
+            "\"\n      [required]=\"",
+            {
+              "kind": "bind",
+              "arg": "required",
+              "text": "false"
+            },
+            "\"\n      [disabled]=\"",
+            {
+              "kind": "bind",
+              "arg": "disabled",
+              "text": "false"
+            },
+            "\"\n      [touched]=\"",
+            {
+              "kind": "bind",
+              "arg": "touched",
+              "text": "false"
+            },
+            "\"\n      [errors]=\"",
+            {
+              "kind": "bind",
+              "arg": "errors",
+              "text": "[]"
+            },
+            "\"\n      [label]=\"",
+            {
+              "kind": "bind",
+              "arg": "label",
+              "text": "'Message'"
+            },
+            "\"\n      [placeholder]=\"",
+            {
+              "kind": "bind",
+              "arg": "placeholder",
+              "text": "'What would you like to say?'"
+            },
+            "\"\n      [hint]=\"",
+            {
+              "kind": "bind",
+              "arg": "hint",
+              "text": "''"
+            },
+            "\"\n      [rows]=\"",
+            {
+              "kind": "bind",
+              "arg": "rows",
+              "text": "5"
+            },
+            "\"\n      (touch)=\"touch($event)\"\n      (valueChange)=\"valueChange($event)\"\n    />`,\n})\nexport class DemoComponent {\n  touch(event: unknown) {}\n  valueChange(event: unknown) {}\n}"
+          ],
+          "description": "Submitting the form shows the error of a field that was never visited."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

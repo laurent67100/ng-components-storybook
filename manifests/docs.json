@@ -1,0 +1,77 @@
+{
+  "v": 1,
+  "docs": {
+    "introduction--docs": {
+      "id": "introduction--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/introduction--docs.json#/components/introduction--docs/docs/introduction--docs"
+      },
+      "title": "Introduction",
+      "summary": "Pick one up and try it. These are components of @laurent67100/ng-components, an Angular li..."
+    },
+    "get-started--docs": {
+      "id": "get-started--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/get-started--docs.json#/components/get-started--docs/docs/get-started--docs"
+      },
+      "title": "Get started",
+      "summary": "Get started Install the package, choose a look, and give PhotoCard an image loader. What i..."
+    },
+    "theming-choose-a-look--docs": {
+      "id": "theming-choose-a-look--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/theming-choose-a-look--docs.json#/components/theming-choose-a-look--docs/docs/theming-choose-a-look--docs"
+      },
+      "title": "Theming/Choose a look",
+      "summary": "Same code, any look. A theme sets the colours. A feel sets the shapes. The scheme is light..."
+    },
+    "theming-which-colour-when--docs": {
+      "id": "theming-which-colour-when--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/theming-which-colour-when--docs.json#/components/theming-which-colour-when--docs/docs/theming-which-colour-when--docs"
+      },
+      "title": "Theming/Which colour when",
+      "summary": "Ask what it means, not which colour you like. Every colour here has a job. Pick the job, a..."
+    },
+    "theming-make-your-own--docs": {
+      "id": "theming-make-your-own--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/theming-make-your-own--docs.json#/components/theming-make-your-own--docs/docs/theming-make-your-own--docs"
+      },
+      "title": "Theming/Make your own",
+      "summary": "Eight colours make a theme. Copy this, change the colours and the name, and put it in your..."
+    },
+    "theming-build-your-own-component--docs": {
+      "id": "theming-build-your-own-component--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/theming-build-your-own-component--docs.json#/components/theming-build-your-own-component--docs/docs/theming-build-your-own-component--docs"
+      },
+      "title": "Theming/Build your own component",
+      "summary": "Yours, and it matches. Your app's own components can read the same Tokens as the library's..."
+    },
+    "theming-a-preferences-picker--docs": {
+      "id": "theming-a-preferences-picker--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/theming-a-preferences-picker--docs.json#/components/theming-a-preferences-picker--docs/docs/theming-a-preferences-picker--docs"
+      },
+      "title": "Theming/A preferences picker",
+      "summary": "Let people choose. Use this one: it changes this whole page. Then press \"Show code\" and co..."
+    },
+    "theming-every-token--docs": {
+      "id": "theming-every-token--docs",
+      "name": "Docs",
+      "mdx": {
+        "$ref": "../services/addon-docs/mdx/theming-every-token--docs.json#/components/theming-every-token--docs/docs/theming-every-token--docs"
+      },
+      "title": "Theming/Every Token",
+      "summary": "Every Token. A Token is a CSS custom property that the components read, such as `--lv-acce..."
+    }
+  }
+}
